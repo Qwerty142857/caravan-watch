@@ -172,6 +172,17 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   - **Next:** owner installs `scraper_update_Nov2026.zip` (re-sent with the fixes above + updated
     park_name_aliases.csv) and runs the full month at the end of November.
 
+## End-of-November run (29 Nov 2026)
+- Owner's first Nov run crashed and saved nothing: `combined_full_scraper.py` on the stick (dated 21 Nov,
+  653 KB, made in a separate chat) was an OLD base – Luke's scrapers pasted inline + Sunnyvale, but none of
+  the Oct fixes (Parklink 0, Harrison, Coastfields, Long Ashes, Maguires, Hoburne retry) or the 6 Nov update
+  (no `post_process`, operator sites, cleanup). Crash: Sunnyvale gives `price_number` "" for P.O.A.
+- Sent `scraper_fix_29Nov2026.zip`: the 6 Nov update file + `extra_sites\sunnyvale_scraper.py` (as an
+  OPERATOR_SITE_SCRIPTS entry) + `pd.to_numeric` on price_number in post_process + raw rows saved to
+  `raw_listings_<Mon>_<Year>.csv` before clean-up (`py combined_full_scraper.py --finish` redoes clean-up only).
+- Before trusting a run, check the scraper on the stick is the expected version (ask for the file, or
+  `dir` sizes: 6 Nov update = 516,882 bytes; 29 Nov fix = 519,044).
+
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
   no-year "new" listings) – owner to decide.
