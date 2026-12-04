@@ -202,7 +202,8 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   the "Save £X!" banner (Oakley showed £6,000, real £37,995; 18 of 20 wrong). `small_operators_scraper.py` now uses
   `seal_bay_price()` (strips "Save £…", takes the last `| £… |` figure); fixed file sent to the owner for `extra_sites\`.
   Live data.json corrected by URL and `drop_lookalike_copies` re-run: 15 Harvey Longsons copies of Seal Bay stock
-  now match and were dropped → **10,190** listings; Nov archive rebuilt (note kept).
+  now match and were dropped → **10,190** listings; Nov archive rebuilt (note kept). Owner confirmed the Oakley
+  is 36ft (cove page says 32ft in text, 36ft in spec; scraper reads the text) – set by hand in data.json.
 - Before trusting a run, check the scraper on the stick is the expected version (ask for the file, or
   `dir` sizes: 6 Nov update = 516,882 bytes; 29 Nov fix = 519,044; 2 Dec fix = 520,593).
 
