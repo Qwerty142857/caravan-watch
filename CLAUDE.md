@@ -193,6 +193,11 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   "2 Storey Lodge FE" (make "2", bespoke lodge) – json conversion made make the number 2 and crashed
   caravans/compare pages; website_update.py now keeps TEXT_COLUMNS as strings (copy sent to owner).
   pandas 3 here: run website_update with `pd.set_option('future.infer_string', False)`.
+- Owner then sent merge_postcodes.py + postcode_lookup.csv → final 10,205 listings, 95.1% postcodes. Fixed
+  lookup "Bradgate Park" LE6 0HE → CT9 4LG (Wyldecrest's Kent park; corrected lookup sent to owner) and
+  dropped the Harvey Longsons copy of Wyldecrest's Bradgate Victory Baywood (wrong postcode had hidden it;
+  Wyldecrest copy took its year 2022). Parks list row "Bradgate Park, LE6 0HE, Leicestershire" is still a
+  wrong duplicate of "Bradgate Caravan Park" (CT9 4LG) – part of the parks-list tidy-up.
 - Before trusting a run, check the scraper on the stick is the expected version (ask for the file, or
   `dir` sizes: 6 Nov update = 516,882 bytes; 29 Nov fix = 519,044; 2 Dec fix = 520,593).
 
