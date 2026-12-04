@@ -172,6 +172,35 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   - **Next:** owner installs `scraper_update_Nov2026.zip` (re-sent with the fixes above + updated
     park_name_aliases.csv) and runs the full month at the end of November.
 
+## End-of-November run (29 Nov 2026)
+- Owner's first Nov run crashed and saved nothing: `combined_full_scraper.py` on the stick (dated 21 Nov,
+  653 KB, made in a separate chat) was an OLD base – Luke's scrapers pasted inline + Sunnyvale, but none of
+  the Oct fixes (Parklink 0, Harrison, Coastfields, Long Ashes, Maguires, Hoburne retry) or the 6 Nov update
+  (no `post_process`, operator sites, cleanup). Crash: Sunnyvale gives `price_number` "" for P.O.A.
+- Sent `scraper_fix_29Nov2026.zip`: the 6 Nov update file + `extra_sites\sunnyvale_scraper.py` (as an
+  OPERATOR_SITE_SCRIPTS entry) + `pd.to_numeric` on price_number in post_process + raw rows saved to
+  `raw_listings_<Mon>_<Year>.csv` before clean-up (`py combined_full_scraper.py --finish` redoes clean-up only).
+- Second run (29 Nov–2 Dec, files named **Dec_2026** but it is NOVEMBER's data → archive as 2026-11):
+  16,552 raw → 10,214. All sites fine except Shorefield (timeout, 0). Found 28 sold caravans with SOLD in the
+  title and 2 silly prices (Unity 999,999,999; Ladram 719,950). Sent `scraper_fix_2Dec2026.zip`
+  (520,593 bytes): title-SOLD rule + prices >£650k blanked in post_process, Shorefield uses fetch_with_retry,
+  new `rerun_sites.py "<site name>"` (re-scrapes named sites into the raw file, then `finish_from_raw`).
+  Raw→finish here without make_model_cleanup gives 10,226 (cleanup lets cross-site dedup match ~150 more).
+- Owner re-ran Shorefield (66 found) → final `combined_all_listings_Dec_2026.csv` 10,207. Owner's uploaded
+  data.json was the OLD October one (website_update not run), so website_update.py (owner's copy) is now run
+  HERE: scratchpad `build_nov.sh` used stand-ins for merge_postcodes.py/postcode_lookup.csv (not available) →
+  94.6% postcodes (live had 95.4%). Asked owner for those two files to finish. Dropped Pure Leisure
+  "2 Storey Lodge FE" (make "2", bespoke lodge) – json conversion made make the number 2 and crashed
+  caravans/compare pages; website_update.py now keeps TEXT_COLUMNS as strings (copy sent to owner).
+  pandas 3 here: run website_update with `pd.set_option('future.infer_string', False)`.
+- Owner then sent merge_postcodes.py + postcode_lookup.csv → final 10,205 listings, 95.1% postcodes. Fixed
+  lookup "Bradgate Park" LE6 0HE → CT9 4LG (Wyldecrest's Kent park; corrected lookup sent to owner) and
+  dropped the Harvey Longsons copy of Wyldecrest's Bradgate Victory Baywood (wrong postcode had hidden it;
+  Wyldecrest copy took its year 2022). Parks list row "Bradgate Park, LE6 0HE, Leicestershire" is still a
+  wrong duplicate of "Bradgate Caravan Park" (CT9 4LG) – part of the parks-list tidy-up.
+- Before trusting a run, check the scraper on the stick is the expected version (ask for the file, or
+  `dir` sizes: 6 Nov update = 516,882 bytes; 29 Nov fix = 519,044; 2 Dec fix = 520,593).
+
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
   no-year "new" listings) – owner to decide.
