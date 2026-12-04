@@ -186,6 +186,13 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   (520,593 bytes): title-SOLD rule + prices >£650k blanked in post_process, Shorefield uses fetch_with_retry,
   new `rerun_sites.py "<site name>"` (re-scrapes named sites into the raw file, then `finish_from_raw`).
   Raw→finish here without make_model_cleanup gives 10,226 (cleanup lets cross-site dedup match ~150 more).
+- Owner re-ran Shorefield (66 found) → final `combined_all_listings_Dec_2026.csv` 10,207. Owner's uploaded
+  data.json was the OLD October one (website_update not run), so website_update.py (owner's copy) is now run
+  HERE: scratchpad `build_nov.sh` used stand-ins for merge_postcodes.py/postcode_lookup.csv (not available) →
+  94.6% postcodes (live had 95.4%). Asked owner for those two files to finish. Dropped Pure Leisure
+  "2 Storey Lodge FE" (make "2", bespoke lodge) – json conversion made make the number 2 and crashed
+  caravans/compare pages; website_update.py now keeps TEXT_COLUMNS as strings (copy sent to owner).
+  pandas 3 here: run website_update with `pd.set_option('future.infer_string', False)`.
 - Before trusting a run, check the scraper on the stick is the expected version (ask for the file, or
   `dir` sizes: 6 Nov update = 516,882 bytes; 29 Nov fix = 519,044; 2 Dec fix = 520,593).
 

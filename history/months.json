@@ -1,5 +1,18 @@
 [
   {
+    "month": "2026-11",
+    "label": "November 2026",
+    "file": "history/listings_2026-11.csv",
+    "listings": 10206,
+    "parks": 980,
+    "sites": 84,
+    "median_price": 47995,
+    "average_age": 5.5,
+    "with_postcode": 94.6,
+    "file_kb": 1634,
+    "note": "Scraped 29 November to 2 December. From this month the operators' own websites are read directly (Haven, Unity, Wyldecrest, Sunnyvale and others), the same caravan on several websites is counted once, sold adverts and park homes are left out, and lodges by the main manufacturers are included - so compare with October with care."
+  },
+  {
     "month": "2026-10",
     "label": "October 2026",
     "file": "history/listings_2026-10.csv",
