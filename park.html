@@ -812,7 +812,16 @@ function listingsForPark(p, allListings, allParks) {
     return distinctWords(name).some(w => mine.has(w));
   };
 
-  const found = allListings.filter(d => key(d) === target || normPark(d.canonical_park) === target || samePostcode(d));
+  // December 2026: an advert can name its park exactly like a different park on
+  // the list (McCarthy's "Castle View Holiday Park" at Carnforth vs the Gwynedd
+  // park of that name). When the listing's standard park name says which park
+  // it really is, it only shows there.
+  const elsewhere = d => {
+    const c = normPark(d.canonical_park);
+    return c && c !== target && knownNames.has(c);
+  };
+  const found = allListings.filter(d => normPark(d.canonical_park) === target ||
+    (!elsewhere(d) && (key(d) === target || samePostcode(d))));
   if (found.length) return found;
 
   return allListings.filter(d => {
