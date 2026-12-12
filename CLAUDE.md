@@ -21,7 +21,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~10k rows, list of objects) |
-| `parks.json` / `parks_for_website.csv` | Master parks list (3,363 parks): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
+| `parks.json` / `parks_for_website.csv` | Master parks list (3,448 parks): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug, Sep, Oct 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
 | `build_places.py` | `python build_places.py data.json` – sets each listing's `county`/`region` (park → postcode district → town → county in advert; same outlines as the pages). Run by `website_update.py` |
@@ -229,7 +229,7 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   (CSV + new_parks_diagnostics.zip) to check results and overlap with other sources.
 - 27 Site Fees parks with no website (+ Sunnydene, added with none) to check by hand before the December run –
   tab "Check before next run"; a reminder is scheduled in the chat for 27 Dec 2026.
-- Branch `claude/parks-list-tidy-dec2026` holds all of this; not live (commit/push waiting for the owner's OK).
+- Published 12 Dec 2026 (branch `claude/parks-list-tidy-dec2026`, merged to main): parks list now 3,448 parks.
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
