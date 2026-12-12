@@ -205,7 +205,31 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   now match and were dropped → **10,190** listings; Nov archive rebuilt (note kept). Owner confirmed the Oakley
   is 36ft (cove page says 32ft in text, 36ft in spec; scraper reads the text) – set by hand in data.json.
 - Before trusting a run, check the scraper on the stick is the expected version (ask for the file, or
-  `dir` sizes: 6 Nov update = 516,882 bytes; 29 Nov fix = 519,044; 2 Dec fix = 520,593).
+  `dir` sizes: 6 Nov update = 516,882 bytes; 29 Nov fix = 519,044; 2 Dec fix = 520,593;
+  12 Dec new park websites = 520,971).
+
+## Site Fees check and parks-list tidy (12 Dec 2026)
+- Compared our parks list with sitefees.co.uk (973 park pages, 44 operators). Results in the owner's Sheet
+  "Site Fees vs Static Caravan Watch – parks and operators check" (claude.ai/artifact/LB1VenrWRCgggF8yMGuBgt):
+  tabs Changes to our parks list / Missing parks / Check before next run / Operators / All Site Fees parks.
+- Fixed: Sandy Bay (NE63 9YD) is Parkdean's Ashington park (chain was "Sandy Bay Preesall"); the Kent row
+  CT21 4NF was really Sandy Bay Preesall → FY6 0HG. CF64 5XS left only on Bay Caravan Park (Sully); Ryan Bay →
+  DG9 8QP; Riverside Leisure Hexham → NE46 3RY. Removed 9 duplicate rows (Ryan Bay CP, CF64 5XS copies, Riverside
+  Leisure Ltd, Parc Farm CP, Flask Inn, FfermHendre Wen, Beachbank). Renamed 7 old names (Newhouse→Kingdom Park,
+  Glentrool→Galloway Forest, Floods Ferry→Knightsbridge, Threapland→Forest Views, Cable Gap→Sandy Beach, Beach
+  Road→Castle View, Rhynys→Woodland Falls). Holgates Ribble Valley chain → Holgates. Lakeview Manor was BS23 4TE,
+  really Dunkeswell EX14 4SH (row and its 5 listings fixed).
+- Added 94 parks (data_source "sitefees.co.uk check (Dec 2026)", lat/long from postcodes.io, county/region from
+  build_places outlines; Coldstream region set to Scotland by hand). 33 existing listings linked to them.
+- New scraper `extra_sites\new_parks_scraper.py` (general reader for 89 park websites: finds "for sale" pages,
+  reads price blocks / one-home pages / WordPress & WooCommerce data, keeps only park-specific rows on group
+  sites via must_mention, saves pages to diagnostics\new_parks + site_report.csv). Entry "New park websites
+  (Dec 2026)" added to OPERATOR_SITE_SCRIPTS. `run_new_park_sites.py` runs it alone (+ post_process). Sent as
+  `new_park_websites_12Dec2026.zip`; written blind (tested on stand-in pages) – waiting for the owner's first run
+  (CSV + new_parks_diagnostics.zip) to check results and overlap with other sources.
+- 27 Site Fees parks with no website (+ Sunnydene, added with none) to check by hand before the December run –
+  tab "Check before next run"; a reminder is scheduled in the chat for 27 Dec 2026.
+- Branch `claude/parks-list-tidy-dec2026` holds all of this; not live (commit/push waiting for the owner's OK).
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
