@@ -216416,7 +216416,7 @@
     "year_assumed": null,
     "location": "Sunnyvale Caravan Park (Kinmel Bay)",
     "park": "Sunnyvale Caravan Park (Kinmel Bay)",
-    "postcode": "CF64 5XS",
+    "postcode": "LL18 5AS",
     "availability": "New",
     "property_type": null,
     "price_display": "No price listed",
@@ -216425,9 +216425,9 @@
     "date_scraped": "2026-12-02",
     "listing_url": "https://www.lloydscaravans.co.uk/Caravan/New_2023_Atlas_Abode_2_Bedrooms_619-3761/",
     "is_twin": "False",
-    "canonical_park": "Sunnyvale Caravan Park (Kinmel Bay)",
-    "county": "Vale of Glamorgan",
-    "region": "South Wales"
+    "canonical_park": "Sunnyvale Caravan Park",
+    "county": "Conwy",
+    "region": "North Wales"
   },
   {
     "name": "2026 ABI Hamilton",

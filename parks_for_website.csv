@@ -380,7 +380,7 @@ Sandhills Holiday Park,BH23 4AL,https://www.parkholidays.com,https://www.staticc
 Sandhills Holiday Park Coastal Retreat,BH23 4AL,https://www.parkholidays.com/holidays/parks/dorset/sandhills,https://www.staticcaravanparks.co.uk/parks/dorset/sandhills-holiday-village,01425 274 584,,,False,original 643-park reference table,"Bournemouth, Christchurch and Poole",Christchurch,South West,yes,listings,Park Holidays
 Sandhills Holiday Park Whitecliff Bay,PO35 5QB,https://www.parkholidays.com,https://www.staticcaravanparks.co.uk/parks/isle-of-wight/sandhills-holiday-park,01983 872 277,,,False,original 643-park reference table,Isle of Wight,Bembridge,South East,yes,listings,Park Holidays
 Sandy Balls Holiday Village,SP6 2JZ,https://www.awayresorts.co.uk,https://www.staticcaravanparks.co.uk/parks/hampshire/sandy-balls-holiday-centre,01245 653 042,,,False,original 643-park reference table,Hampshire,Godshill,South East,no,listings,Away Resorts
-Sandy Bay Holiday Park,NE63 9YD,https://www.sandybaypreesall.co.uk,https://www.staticcaravanparks.co.uk/parks/kent/sandy-bay-caravan-park,01303 873214,,,False,original 643-park reference table,Northumberland,Newbiggin by the Sea,North East,no,listings,Sandy Bay Preesall
+Sandy Bay Holiday Park,NE63 9YD,https://www.parkdeanresorts.co.uk,,,,,False,original 643-park reference table,Northumberland,Newbiggin by the Sea,North East,no,listings,Parkdean
 Sandy Glade Holiday Park,TA8 2QX,https://www.johnfowlerholidays.com,https://www.staticcaravanparks.co.uk/parks/somerset/sandy-glade-holiday-park,01271 866 766,,,False,original 643-park reference table,Somerset,Berrow,South West,yes,listings,John Fowler Holidays
 Sandyholme,DT2 8HZ,https://wdlh.co.uk,https://www.staticcaravanparks.co.uk/parks/dorset/sandyholme-holiday-park,01305 852 677,,,False,original 643-park reference table,Dorset,Owermoigne,South West,no,listings,WDLH
 Sandylands Holiday Park,KA21 5JN,https://www.parkdeanresorts.co.uk/location/scotland/sandylands/#!#park-content,https://www.staticcaravanparks.co.uk/parks/scotland/sandylands-holiday-park,0843 309 2571,,,True,original 643-park reference table,North Ayrshire,North Ayrshire,Scotland,yes,listings,Parkdean
@@ -749,7 +749,7 @@ Hollybush Farm,ME12 3QR,https://www.meadowbay.com,https://www.staticcaravanparks
 Marlie Farm Holiday Village,TN28 8UE,https://www.parkholidays.com,https://www.staticcaravanparks.co.uk/parks/kent/marlie-farm-holiday-village,08458 159751,,,,master_parks_working.csv (Confirmed - part of existing scraper coverage),Kent,New Romney,South East,no,enquire,Park Holidays
 Nutts Farm Caravan Park,ME12 4QT,https://www.prioryhill.co.uk,https://www.staticcaravanparks.co.uk/parks/kent/nutts-farm-caravan-park,01795 510 267,,,,master_parks_working.csv (Confirmed - ukparks.com directory),Kent,Leysdown,South East,yes,listings not scraped,
 Priory Hill Holiday Park,ME12 4QT,https://www.prioryhill.co.uk,https://www.staticcaravanparks.co.uk/parks/kent/priory-hill-holiday-park,01795 510267,,,,master_parks_working.csv (Confirmed - ukparks.com directory),Kent,Leysdown,South East,yes,listings not scraped,
-Sandy Bay Caravan Park,CT21 4NF,https://www.sandybaypreesall.co.uk,https://www.staticcaravanparks.co.uk/parks/kent/sandy-bay-caravan-park,01303 873214,,,,master_parks_working.csv (Confirmed - for sale content found),Kent,Hythe,South East,no,enquire,Sandy Bay Preesall
+Sandy Bay Caravan Park,FY6 0HG,https://sandybaypreesall.co.uk,,,,,,master_parks_working.csv (Confirmed - for sale content found),Lancashire,Preesall,North West,no,enquire,Sandy Bay Preesall
 Seacliff Holiday Estate,ME12 3QS,https://www.seacliffhe.co.uk,https://www.staticcaravanparks.co.uk/parks/kent/seacliff-holiday-estate,,,,,master_parks_working.csv (Confirmed - multi-park operator),Kent,Minster-on-Sea,South East,no,enquire,
 Moss Wood Caravan Park,LA2 0ES,https://www.mosswood.co.uk,https://www.staticcaravanparks.co.uk/parks/lancashire/moss-wood-caravan-park,01524 791041,,,,master_parks_working.csv (Confirmed - ukparks.com directory),Lancashire,Cockerham,North West,no,listings not scraped,
 Bank Lane Caravan Park,PR4 1TB,http://www.banklanecaravanpark.co.uk/,https://www.staticcaravanparks.co.uk/parks/lancashire/bank-lane-caravan-park,01772 633513,,,,master_parks_working.csv (Found (in original directory)),Lancashire,Bryning-with-Warton,North West,no,blocked,
@@ -1505,7 +1505,7 @@ Hill Of Oaks Lodge and Caravan Park,LA12 8NR,https://www.hillofoaks.co.uk,,,,,,c
 Pixley End Country Park,HR8 2RA,http://www.maguirepropertymanagement.co.uk/index.htm,,,,,,classify_new_batch.py (not in original reference table),"Herefordshire, County of",Pixley,Central England,no,enquire,
 Polstead Country Park,TN15 7PB,https://www.polsteadcountrypark.com,,,,,,classify_new_batch.py (not in original reference table),Kent,Stansted,South East,no,enquire,
 Elm Farm Country Park,CO16 0JF,https://www.elmfarmcountrypark.co.uk,,,,,,classify_new_batch.py (not in original reference table),Essex,Thorpe-le-Soken,General East,no,enquire,
-Riverside Leisure Hexham,G2 7AT,https://www.riverside-leisure.co.uk,,,,,,classify_new_batch.py (not in original reference table),Glasgow City,Glasgow City,Scotland,yes,enquire,
+Riverside Leisure Hexham,NE46 3RY,https://www.riverside-leisure.co.uk,,,,,,classify_new_batch.py (not in original reference table),Northumberland,Hexham,North East,yes,enquire,
 Cobbleacre Park,NR10 5NL,https://www.cobbleacre.co.uk,,,,,,classify_new_batch.py (not in original reference table),Norfolk,Hevingham,General East,no,listings not scraped,
 Lighthouse Park Newquay,GL51 0TF,http://www.lightparkhomes.co.uk,,,,,,classify_new_batch.py (not in original reference table),Gloucestershire,Staverton,South West,no,listings not scraped,
 Leonards Cove,TQ6 0NR,http://www.leonardscove.co.uk,,,,,,classify_new_batch.py (not in original reference table),Devon,Stoke Fleming,South West,no,listings,
@@ -1567,7 +1567,6 @@ Kingsley Holiday Park,LL22 7PR,https://lyonsholidayparks.co.uk/parks/north-wales
 Woodlands Hall Holiday Park,LL15 2AN,https://lyonsholidayparks.co.uk/parks/north-wales/woodlands-hall/,,,,,,reconciled from raw listings - never in reference/classification data,Wales,,,,listings,Lyons Holiday Parks
 Winkups Holiday Park,LL22 9EN,https://lyonsholidayparks.co.uk/parks/north-wales/winkups/,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,Lyons Holiday Parks
 Oakfield Holiday Park,LL18 5LH,https://lyonsholidayparks.co.uk/parks/north-wales/oakfield/,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,Lyons Holiday Parks
-Sunnyvale Caravan Park (Kinmel Bay),CF64 5XS,,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Penmarlam Holiday Park,PL23 1LZ,,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Newbus Grange Country Retreat,DL2 1PE,,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Mouswald Lodge Park,DG1 4JS,,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
@@ -1614,7 +1613,6 @@ Coast Road,TA8 2QS,https://www.parklink.uk,,,,,,reconciled from raw listings - n
 Messingham Lakes,DN17 3PP,https://www.parklink.uk,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Sunnyvale Caravan and Lodge site,LL18 5AS,https://www.parklink.uk,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Flower Of May Holiday Park,YO11 3NU,https://www.parklink.uk,,,,,,reconciled from raw listings - never in reference/classification data,Yorkshire,,,,listings,
-Sandy Bay Holiday Park,CF64 5XS,,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Park Lane Holiday Homes,CH47 8XX,https://www.parklink.uk,,,,,,reconciled from raw listings - never in reference/classification data,Cheshire,,,,listings,
 Shawhall,L40 8HJ,https://www.parklink.uk,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Yorkshire Hussar Inn Holiday Caravan Park,HG3 3NR,,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
@@ -1625,10 +1623,9 @@ Wareham Forest Lodge Retreat,BH16 6LA,https://www.darwinescapes.co.uk/parks/ware
 Riverside Leisure Park,NE71 6NJ,,,,,,,reconciled from raw listings - never in reference/classification data,Northumberland,Wooler,North East,no,listings,
 Tall Trees Holiday Park,LA6 3NZ,,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Nursery,YO7 3PG,,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
-Gwynfair Caravan Park (Trearddur Bay),CF64 5XS,,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Groesffordd Caravan Park (Glan Conwy),LL28 5NT,,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Juliots Well Lodge Retreat,PL32 9RF,,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
-Ryan Bay Holiday Park,CF64 5XS,,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
+Ryan Bay Holiday Park,DG9 8QP,https://ryanbayholidaypark.co.uk,,,,,,reconciled from raw listings - never in reference/classification data,Dumfries and Galloway,Cairnryan,Scotland,,listings,
 Poulton Plaiz Leisure Park,FY6 8AR,,,,,,,reconciled from raw listings - never in reference/classification data,Lancashire,,,,listings,
 Goetre Retreat Caravan Park,SY15 6NW,,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Seaward Holiday Park,DG6 4TJ,,,,,,,reconciled from raw listings - never in reference/classification data,Scotland,,,,listings,
@@ -2445,7 +2442,6 @@ Orchard Park,NE45 5BA,,,,,,,master_parks_working.csv (no website on file),Northu
 Poplars Riverside Caravan Park,NE47 6BY,,,,,,,master_parks_working.csv (no website on file),Northumberland,Haydon,North East,no,no website found,
 Procter Steads,NE66 3TF,,,,,,,master_parks_working.csv (no website on file),Northumberland,Craster,North East,yes,no website found,
 Riverside Caravan Park,NE65 0UD,,,,,,,master_parks_working.csv (no website on file),Northumberland,Warkworth,North East,no,no website found,
-Riverside Leisure Ltd,NE46 3RY,,,,,,,master_parks_working.csv (no website on file),Northumberland,Hexham,North East,no,no website found,
 Salutation Caravan Park,TD15 2NL,,,,,,,master_parks_working.csv (no website on file),Northumberland,Norham,North East,yes,no website found,
 Seaton Caravan Park,NE66 3BH,,,,,,,master_parks_working.csv (no website on file),Northumberland,Longhoughton,North East,yes,no website found,
 Silver Carrs Caravan Park,NE65 0JR,,,,,,,master_parks_working.csv (no website on file),Northumberland,Hauxley,North East,no,no website found,
@@ -2622,7 +2618,6 @@ River Tilt Park,PH18 5TE,,,,,,,master_parks_working.csv (no website on file),Sco
 Rorsay Caravan Site,PH38 4NB,,,,,,,master_parks_working.csv (no website on file),Scotland,Highland,Scotland,no,no website found,
 Roseland Lodge Park,PA20 9EH,,,,,,,master_parks_working.csv (no website on file),Scotland,Argyll and Bute,Scotland,no,no website found,
 Rosetta Caravan Park,EH45 8PG,,,,,,,master_parks_working.csv (no website on file),Scotland,Scottish Borders,Scotland,no,no website found,
-Ryan Bay Caravan Park,DG9 8QP,,,,,,,master_parks_working.csv (no website on file),Scotland,Dumfries and Galloway,Scotland,no,no website found,
 Rye,CH8 9JS,,,,,,,master_parks_working.csv (no website on file),Scotland,Llanasa,North Wales,no,no website found,
 Sand Braes Caravan Park,KA27 8RE,,,,,,,master_parks_working.csv (no website on file),Scotland,North Ayrshire,Scotland,yes,no website found,
 Sandhead Caravan Park,DG9 9JN,,,,,,,master_parks_working.csv (no website on file),Scotland,,,,no website found,
