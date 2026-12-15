@@ -207,7 +207,7 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
 - Before trusting a run, check the scraper on the stick is the expected version (ask for the file, or
   `dir` sizes: 6 Nov update = 516,882 bytes; 29 Nov fix = 519,044; 2 Dec fix = 520,593;
   12 Dec new park websites = 520,971). `extra_sites\new_parks_scraper.py`: first version 42,814 bytes,
-  12 Dec fix = 77,265.
+  12 Dec fix = 77,265; 15 Dec (135 sites) = 89,915.
 
 ## Site Fees check and parks-list tidy (12 Dec 2026)
 - Compared our parks list with sitefees.co.uk (973 park pages, 44 operators). Results in the owner's Sheet
@@ -266,6 +266,36 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   match the Gwynedd park – add an alias (park_name_aliases.csv) or check after the run. Sunnyvale Holiday Park
   (Saundersfoot SA69 9BP) is not on the parks list.
 - Published 15 Dec 2026 (branch `claude/new-park-listings-dec2026`, merged to main): 10,381 listings live.
+
+## Listing-site parks: own websites checked (15 Dec 2026)
+- Grouped the four big listing sites' listings (MHC 1,689, myholidayparks 884, Parklink 875, Harvey Longsons 499 =
+  3,947 on 412 parks) by park in the owner's Sheet "Listing-site homes by park – what we could read directly"
+  (claude.ai/artifact/6XQwFKxRfjdGVHZsrtjUDA): ~1,050 on 53 Parkdean parks (blocked); ~2,230 on parks whose own or
+  operator's site we already read (listing-site extras/copies/misplaced); 436 on 93 parks whose own/group website we
+  didn't read -> `check_aggregator_parks.py` (79 websites, uses new_parks_scraper.py; sent as
+  `park_website_check_15Dec2026.zip`). Owner ran it on his LAPTOP (no Python before: installed Python 3.15 + `py -m pip
+  install requests beautifulsoup4`): 578 rows, 56 parks; saved pages replayed here after fixes.
+- Group websites found: Inspire Leisure (inspireleisure.com, WooCommerce categories = park) sells Spring Willows,
+  Heathergate (so not "agents only"), Springhouse, Nostell Priory, Holderness; Hill Brothers (hill-brothers.com) is
+  Coquet View's site but lists ~10 parks' stock, none priced at Coquet View (`strict_park` setting); Hagans Leisure =
+  Ryan Bay; Landscove Coastal Retreats = Landscove + Riviera Bay; Plough Leisure = Golden Leas + Plough. Church Farm
+  (Aldeburgh) left out: one flat page whose prices don't line up.
+- Reader fixes (also re-checked on the 12 Dec pages): badge words as models ("Full", "Private", "Just Added", "See"),
+  advert words cut ("Manor blends traditional"), "-Price reduced!", plot codes, park name as model -> page address,
+  maker from the address ("swift-ardennes"; "love-hazelwood" read as Atlas), "St David" from addresses, finance
+  deposits / "site fees at just £X" / "for sale online for £X" not prices, a home's own page sets the price when the
+  card's price isn't on it ("Was" prices, Watermill's misaligned list) but not from its "Also view" part, WooCommerce
+  categories = park and "Sold" (Northwood: 8 of its 12 live listings were in its shop's Sold section), "listing-
+  locations-*" classes, banner cards with no make/model, residential/park-home addresses, one page showing the same
+  cards twice (Leonards Cove), category titles judged by their own title. 48 of the 79 sites added to SITES (135 now).
+- Result: 585 listings from parks' own websites after clean-up (the 12 Dec set re-read too); 72 listing-site copies of
+  the same homes dropped (Parklink 31, MHC 20, myholidayparks 13, Harvey Longsons 8; same park/make/model, price within
+  20%, year ±1). data.json 10,381 -> **10,696**. Branch `claude/park-websites-check-dec2026` (not live yet).
+- No listings from: Seaview Gorran Haven/Juliots Well (SW Holiday Parks), Springfield/Woodleigh (site refused),
+  Highfield, Premier Leisure Parks, Maesmawr, Clifftop/Glororum, Kingfisher Caravan Park, Cliffe Country, Cheverton
+  Copse, Cenarth Falls, Fishguard Bay (lodges with no make), Riverview, Blackadder, Largo Leisure (refused), Coast View,
+  Scarborough Lodge Retreat, James Park Estates, Golden Beach, Meadow Lakes (503), Freshwater Beach, Natland, Newport,
+  Bodafon (refused), Whitehill, Oakwood Retreat, Hoey's, Amroth Castle.
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
