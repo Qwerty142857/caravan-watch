@@ -265,6 +265,7 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
 - Next month the scraper's own post_process will name McCarthy's park "Castle View Holiday Park" again and
   match the Gwynedd park – add an alias (park_name_aliases.csv) or check after the run. Sunnyvale Holiday Park
   (Saundersfoot SA69 9BP) is not on the parks list.
+- Published 15 Dec 2026 (branch `claude/new-park-listings-dec2026`, merged to main): 10,381 listings live.
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
