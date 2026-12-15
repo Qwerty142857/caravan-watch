@@ -290,12 +290,38 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   cards twice (Leonards Cove), category titles judged by their own title. 48 of the 79 sites added to SITES (135 now).
 - Result: 585 listings from parks' own websites after clean-up (the 12 Dec set re-read too); 72 listing-site copies of
   the same homes dropped (Parklink 31, MHC 20, myholidayparks 13, Harvey Longsons 8; same park/make/model, price within
-  20%, year ±1). data.json 10,381 -> **10,696**. Branch `claude/park-websites-check-dec2026` (not live yet).
+  20%, year ±1). data.json 10,381 -> **10,696**. Published 15 Dec 2026 (PR #27, merged to main).
 - No listings from: Seaview Gorran Haven/Juliots Well (SW Holiday Parks), Springfield/Woodleigh (site refused),
   Highfield, Premier Leisure Parks, Maesmawr, Clifftop/Glororum, Kingfisher Caravan Park, Cliffe Country, Cheverton
   Copse, Cenarth Falls, Fishguard Bay (lodges with no make), Riverview, Blackadder, Largo Leisure (refused), Coast View,
   Scarborough Lodge Retreat, James Park Estates, Golden Beach, Meadow Lakes (503), Freshwater Beach, Natland, Newport,
   Bodafon (refused), Whitehill, Oakwood Retreat, Hoey's, Amroth Castle.
+
+## Operator groups added to the parks list (15 Dec 2026)
+- Owner asked for Inspire Leisure and the other groups found by the park-website work to be chains. Set from the groups'
+  own pages saved in the diagnostics (park menus, shop categories, postcodes on adverts) – 44 rows of `parks.json`/CSV
+  (script `/home/claude/work/chains/apply_chains.py`, scratch only):
+  - New chains: **Inspire Leisure** (Spring Willows, Heathergate, Springhouse, Nostell Priory, Holderness; Spring Willows
+    and Heathergate each have two rows), **Hill Brothers** (hill-brothers.com, Morecambe: Beacon Fell View, Castledene,
+    Coquet View, Forest of Pendle, Glasson Marina, Park Lane CH47 8XX, River Dane, Shaw Hall), Crow's Nest Holidays (Crows
+    Nest, Jasmine Park, Robin Hood YO62), Culligan Parks (Cot House, Cullen Bay), Holidays and Horses (Bank Farm DY12,
+    Coppice Gate, Lodge Coppice), Landscove Coastal Retreats (Landscove, Riviera Bay), Prestige Country Parks (Allerthorpe
+    Golf, Moor Valley, Malton Grange), Berwyns Caravan Parks (Parc Farm, Minafon), Hagans Leisure (Ryan Bay, Causeway
+    Coast NI), Somerset Leisure (Westbrook Farm, Happy Days TA8 2SF).
+  - Added to existing chains: Acorn Leisure + Misty Waters, Ty Bont; Lusso Parks + Hoddom Castle, Riverview Holiday Park
+    TD9 0TF (Newcastleton – was chain "Riverview" with Monifieth's website riverview.co.uk); Stewart's Resort Group +
+    Glenesk; James Park Estates + Plough Leisure (its site's footer lists JPE's parks); South West Holiday Parks + Coast
+    View, Juliots Well Lodge Retreat, Seaview International (duplicate rows); Pennant Park Wayfind Escapes → **Arden Parks**
+    ("now part of the Arden Parks family"; Arden's own shop doesn't carry Pennant's homes, so no double count).
+  - Empty or wrong websites on those rows set to the group's park page ("no website found" → "listings not scraped");
+    Beacon Fell View pointed at hagansleisure.co.uk, Park Lane/Shaw Hall/Heathergate Boutique at parklink.uk.
+  - map.html `CHAIN_HOME_OVERRIDES` gained 7 groups whose parks don't share one website.
+- Left out (not confirmed): Golden Leas (same postcode/website as Plough in our list but 21 listing-site adverts of its own
+  and not on Plough's site); Hill Brothers' Riverside, Hawthorne Sands, Fox Hunter, Lighthouse View, Links View (no clear
+  row – "The Foxhunter Park" CT12 is Kent); Prestige's Brickyard Lakes (YO17 6UP, not our Lincolnshire "Brickyard Farm"),
+  Wild Rose (Gilberdyke HU15 2SB, not Harrison's Cumbria park), Galtres/Manor Country Park/Vale of York (not in list);
+  Culligan's Scalby Close, Crow's Nest's Lebberston (not in list); Seacote/Seven Acres and Hoey Parks/Hesket (no pages).
+  Riverview Caravan Park (Monifieth) stays chain "Riverview" (its group's Woodlands/Calvine parks aren't in our list).
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
