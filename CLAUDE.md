@@ -20,7 +20,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `map.html` | Park search by region/county/chain – reads `parks.json`, `counties.json`, `regions.json`, `towns.json`, `postcodes.json` |
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
-| `data.json` | This month's listings (~10k rows, list of objects) |
+| `data.json` | This month's listings (~10.4k rows, list of objects) |
 | `parks.json` / `parks_for_website.csv` | Master parks list (3,448 parks): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug, Sep, Oct 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
@@ -206,7 +206,8 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   is 36ft (cove page says 32ft in text, 36ft in spec; scraper reads the text) – set by hand in data.json.
 - Before trusting a run, check the scraper on the stick is the expected version (ask for the file, or
   `dir` sizes: 6 Nov update = 516,882 bytes; 29 Nov fix = 519,044; 2 Dec fix = 520,593;
-  12 Dec new park websites = 520,971).
+  12 Dec new park websites = 520,971). `extra_sites\new_parks_scraper.py`: first version 42,814 bytes,
+  12 Dec fix = 77,265.
 
 ## Site Fees check and parks-list tidy (12 Dec 2026)
 - Compared our parks list with sitefees.co.uk (973 park pages, 44 operators). Results in the owner's Sheet
@@ -230,6 +231,41 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
 - 27 Site Fees parks with no website (+ Sunnydene, added with none) to check by hand before the December run –
   tab "Check before next run"; a reminder is scheduled in the chat for 27 Dec 2026.
 - Published 12 Dec 2026 (branch `claude/parks-list-tidy-dec2026`, merged to main): parks list now 3,448 parks.
+
+## New park websites – first results (12 Dec 2026)
+- Owner ran `run_new_park_sites.py` (first version): 298 raw rows, 239 after clean-up, plus
+  `new_parks_diagnostics.zip` (every page it read). Many junk/double rows, so the scraper was improved and
+  re-run HERE against those saved pages (replay of the diagnostics: no web access needed). Fixes: card + own page
+  of one home counted once (also when two pages show it as cards), price filters / "Key facts" / "Find out
+  more" / category pages ("Caravans with Hot Tubs", "lodge prices run from") not read as homes, links to
+  arrange-a-viewing / email-protection / images ignored, a "Find out more" link shared by different homes is
+  nobody's own page (Maes Mynan: the bespoke YourRetreats "Solhare Lodge" had taken Omar from the next card),
+  "All rights reserved" ≠ Reserved, acf "sold: none" ≠ sold, years > next year ignored, model tidying
+  ("Henley 28′", "SAFFRON DELUXE", "Park Lane", "Hemsworth Lodge – 3 Bedroom"), maker guessed from the model.
+  Site list: The Cove dropped (Holgates already scraped), Coppice Gate covered by Holidays and Horses, Cot
+  House / Newbridge / Seacote / Robin Hood / Stewart's / Bank Farm get the group's other parks.
+- Result: **198 listings on 38 of the new parks** (163 caravans, 35 lodges), 87 sites tried, 35 with listings.
+  Overlap with other sources was small: 7 aggregator copies dropped in favour of the parks' own sites (Hoddom
+  Castle 2 Parklink; Lakeview Manor 1 Parkmove + 4 myholidayparks, same homes at older prices – within 20%;
+  the kept copy took their year/size). Coldstream (9 myholidayparks), Newbridge (4), Riverside TD9 (6) and
+  Allerthorpe (1 Parkmove) aggregator listings are different homes and stay. Live data.json: **10,381**.
+  History archive NOT changed (Dec gets added from the full end-of-month run).
+- Sites that refused or were down on the owner's run (no listings possible): connection errors – Oban, Great
+  Birchwood, Pendle View, Hoey Parks (Hesket), Glan Ceirw, Fairview, Oak View Lodges; 503 – Carnmoggas, Oak
+  Tree, Grouse Hill, Manorbier Bay, Park Avenue; 403 – Milton of Fonab, Seaview Leysdown; 404 home page –
+  Station Lodge, Coachman; 500 – Troutbeck. A Chrome (nodriver) retry for these was offered, not built
+  (must not try to get round challenge pages). Most other empty sites publish no prices.
+- Also fixed: McCarthy's "Castle View Holiday Park" listings (Carnforth LA6 1FE) were linked by name to the
+  Gwynedd park renamed Castle View on 12 Dec → canonical_park "Castle View Caravan Park"; park.html now keeps a
+  listing off a same-named park's page when its canonical_park names a different listed park (140 listings
+  affected, e.g. Bradgate, Seaview Sennen, Oaklands). 2 Sunnyvale (SA69 9BP) rows had park "Sunnyvale" (matched
+  the Conwy park) → "Sunnyvale Holiday Park". build_places.py: when a border park's point falls in a Scottish
+  county but an English region (Coldstream), the county decides the country – so Coldstream stays Scotland.
+  Ryan Bay's 5 listings now Dumfries and Galloway (was Vale of Glamorgan from the old postcode).
+- Next month the scraper's own post_process will name McCarthy's park "Castle View Holiday Park" again and
+  match the Gwynedd park – add an alias (park_name_aliases.csv) or check after the run. Sunnyvale Holiday Park
+  (Saundersfoot SA69 9BP) is not on the parks list.
+- Published 15 Dec 2026 (branch `claude/new-park-listings-dec2026`, merged to main): 10,381 listings live.
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have

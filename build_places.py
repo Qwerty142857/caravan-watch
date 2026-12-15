@@ -228,8 +228,19 @@ class Places:
             return None, None, None
         key = (round(lon, 4), round(lat, 4))
         if key not in self._cache:
-            self._cache[key] = (self.county_of(lon, lat), self.region_of(lon, lat))
+            county, region = self.county_of(lon, lat), self.region_of(lon, lat)
+            if county and region:
+                # a park right on a border (Coldstream, on the Tweed) can fall inside a Scottish
+                # county's outline but an English region's: the county decides the country
+                home = self.region_of(*self.county_centre(county))
+                if home and _country(home) != _country(region):
+                    region = home
+            self._cache[key] = (county, region)
         return (*self._cache[key], how)
+
+
+def _country(region):
+    return "Scotland" if region == "Scotland" else "Wales" if region in ("North Wales", "South Wales") else "England"
 
 
 def add_places(rows, website_dir=HERE):
