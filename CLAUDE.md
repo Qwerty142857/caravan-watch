@@ -59,6 +59,10 @@ given to the owner as `Caravan_Watch_Complete_Nov2026.zip`, with a README). The 
 1. Check per-site counts against last month (`history/months.json`, previous `data.json`); look for sites
    at 0 or sharply down, junk rows, missing fields. Fix scraper code if needed and send the owner the
    updated file(s) plus a small re-run program for just those sites.
+   From the Dec 2026 run also ask for `sources_check_<Mon>_<Year>\` (zipped) and `park_website_rows_<Mon>_<Year>.csv`
+   (see "Listing websites as back-up" below): check `copies_removed.csv`, the homes read from newly tried park
+   websites (junk? right park?), then add the good websites to the reader's SITES (hand-tuned) and any new groups
+   to the parks list; tell the owner what was added.
 2. Postcodes + `data.json` + archive: same steps as `website_update.py` (it can be copied in and run here
    against a checkout).
 3. Test (below), commit, and publish when the owner says "make it live".
@@ -206,8 +210,9 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   is 36ft (cove page says 32ft in text, 36ft in spec; scraper reads the text) – set by hand in data.json.
 - Before trusting a run, check the scraper on the stick is the expected version (ask for the file, or
   `dir` sizes: 6 Nov update = 516,882 bytes; 29 Nov fix = 519,044; 2 Dec fix = 520,593;
-  12 Dec new park websites = 520,971). `extra_sites\new_parks_scraper.py`: first version 42,814 bytes,
-  12 Dec fix = 77,265; 15 Dec (135 sites) = 89,915.
+  12 Dec new park websites = 520,971; 15 Dec listing sites as back-up = 526,088 + `sources_check.py` 47,684).
+  `extra_sites\new_parks_scraper.py`: first version 42,814 bytes, 12 Dec fix = 77,265; 15 Dec (135 sites) = 89,915;
+  15 Dec group websites (136 sites) = 93,403.
 
 ## Site Fees check and parks-list tidy (12 Dec 2026)
 - Compared our parks list with sitefees.co.uk (973 park pages, 44 operators). Results in the owner's Sheet
@@ -322,6 +327,45 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   Wild Rose (Gilberdyke HU15 2SB, not Harrison's Cumbria park), Galtres/Manor Country Park/Vale of York (not in list);
   Culligan's Scalby Close, Crow's Nest's Lebberston (not in list); Seacote/Seven Acres and Hoey Parks/Hesket (no pages).
   Riverview Caravan Park (Monifieth) stays chain "Riverview" (its group's Woodlands/Calvine parks aren't in our list).
+
+## Listing websites as back-up (15 Dec 2026) - from the end-of-December run
+- Owner's plan: parks'/operators' own websites are the primary source; listing websites are a back-up and a check;
+  homes only they have are fetched from the park's own website where possible (not Parkdean); only then are the
+  listing websites' leftovers kept; tell the owner about new websites/groups to build in. Sent as
+  `listing_sites_as_backup_15Dec2026.zip` (combined_full_scraper.py, new `sources_check.py`, parks_for_website.csv as
+  live, extra_sites\new_parks_scraper.py, README). Code only on the owner's stick/zip (scratch copy
+  `/home/claude/work/sources/`, offline test harness `sources/test/harness.py` + `replay_sites.py`).
+- `combined_full_scraper.py`: `BACKUP_SOURCES` = My Holiday Caravan, Parklink, Myholidayparks, Harvey Longsons,
+  Caravan4you, Parkmove, Private Sale Caravans (dealers Ideal/Lloyds/NWC/I&S Davies count as primary). main() runs
+  stage 1 (everything else) then stage 2 (those), saves raw, then `_sources_stage3` -> post_process ->
+  `_sources_stage4`; `--finish` does the same. `COPY_LOG` records every cross-site copy the clean-up drops (exact
+  dedup, lookalike, MHC-of-Haven) for the report. `_operator_rows()` split out of `_run_operator_site`.
+- `sources_check.py`: parks matched by name / alias / postcode (a postcode whose park shares a word wins over a
+  same-name park elsewhere) / distinctive words, never guessing between same-named parks; rows with the same
+  postcode and a shared distinctive word are one "place" (duplicate rows: Brynteg x3, Amble Links x3).
+  A park counts as read if an operator (rank <= 1) had homes there, its own website was read (this or last month,
+  or it's in the reader's SITES), or its group's main website (most of the chain's parks) was read.
+  Stage 3: parks with listing-site homes, not read, not Parkdean (`CANT_READ_*`), with an own website (not a
+  listing/directory host; `DONT_TRY_HOSTS` = Church Farm) -> general reader, grouped by shared website OR same chain
+  (others + must_mention + strict_park; group starts at the chain's main website); up to 150 sites; rows saved
+  to `park_website_rows_<tag>.csv` (reused by --finish). Stage 4 removes listing-site copies: same place, make,
+  model first word, price within 20%, year +-1, size ok (one copy per park advert per listing site); same chain
+  other park, whole model, price within 1%, same year (listing site gave the wrong park); same caravan on two
+  listing sites (price within 2%, broker kept). `KEEP_BACKUP_EXTRAS_ON_READ_PARKS = True` (owner can choose).
+  Report folder: summary.txt, copies_removed.csv, listing_site_homes.csv, parks_to_look_at.csv,
+  new_websites_to_add.csv (with "possible group" where our parks share a website), park_websites_tried.csv.
+- Reader changes in the same zip: Hill Brothers group entry (Coquet View + 7 parks, strict_park; each home's park
+  from WordPress `listing-locations`, now also carried to the page copy of the home for strict sites, as are shop
+  categories); Prestige + Moor Valley/Malton Grange, Somerset Leisure + Happy Days, Acorn + Misty Waters/Ty Bont,
+  Lusso + Riverview, Berwyns + Minafon (the Malton is at Minafon, was put on Parc Farm), Hagans + Causeway Coast
+  (NI), Crow's Nest + Jasmine (must_mention now keeps Lebberston out), Plough's site -> Plough Leisure (not Golden
+  Leas); "Model"/"Bedroom(s)" cut from model ends. Replay of all 136 sites: +73 homes, nothing else changed.
+- Tests (offline, saved pages): live data + today's 72 copies -> 9,850 (with or without postcodes on listing-site
+  rows); with the 15 Dec websites taken out of SITES, stage 3 found 53 websites / 364 homes by itself (15 Dec by
+  hand: 396). **The live data.json (10,696) holds ~850 double counts** - mostly listing-site copies of Park
+  Holidays, Away Resorts, Lyons, Meadow Bay etc. that the scraper's clean-up missed because postcodes are only
+  added later by website_update (e.g. Harvey Longsons "Chantry Country and Leisure Park" Delta Sienna 2022 =
+  Park Holidays "Chantry"; myholidayparks' Clacton-area homes at Seawick). Offered to clean the live data now.
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
