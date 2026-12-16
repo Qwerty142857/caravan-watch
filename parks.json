@@ -1972,8 +1972,8 @@
     "region_fallback_used": "no",
     "status": "listings",
     "chain": "Verdant Leisure",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.922916,
+    "Longitude": -2.367013
   },
   {
     "park_name": "Cockerham Sands",
@@ -2561,8 +2561,8 @@
     "region_fallback_used": "no",
     "status": "listings",
     "chain": "Verdant Leisure",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.558306,
+    "Longitude": -3.573177
   },
   {
     "park_name": "Eryl Hall Holiday Park",
@@ -6057,8 +6057,8 @@
     "region_fallback_used": "no",
     "status": "listings",
     "chain": "Morris Leisure",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.718474,
+    "Longitude": -2.806529
   },
   {
     "park_name": "Oyster Bay Coastal  Country Retreat",
@@ -6722,8 +6722,8 @@
     "region_fallback_used": "no",
     "status": "listings",
     "chain": "Verdant Leisure",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.976527,
+    "Longitude": -3.334616
   },
   {
     "park_name": "Quex Holiday Park - Birchington",
@@ -7463,8 +7463,8 @@
     "region_fallback_used": "no",
     "status": "listings",
     "chain": "Park Holidays",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 53.340406,
+    "Longitude": -3.338319
   },
   {
     "park_name": "Seaview Holiday Park",
@@ -7596,8 +7596,8 @@
     "region_fallback_used": "no",
     "status": "listings",
     "chain": "Morris Leisure",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.718474,
+    "Longitude": -2.806529
   },
   {
     "park_name": "Silver Ridge",
@@ -8014,8 +8014,8 @@
     "region_fallback_used": "no",
     "status": "listings",
     "chain": "Parkdean",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.873785,
+    "Longitude": -3.597579
   },
   {
     "park_name": "Southview Holiday Park",
@@ -8375,8 +8375,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": "Argyll Holidays",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.077017,
+    "Longitude": -4.989161
   },
   {
     "park_name": "Suffolk Sands Holiday Park",
@@ -17115,8 +17115,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.337581,
+    "Longitude": -1.631245
   },
   {
     "park_name": "Coquet View Holiday Park",
@@ -17153,8 +17153,8 @@
     "region_fallback_used": "no",
     "status": "listings not scraped",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.302462,
+    "Longitude": -1.9154
   },
   {
     "park_name": "Heathergate Country Park",
@@ -17191,8 +17191,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.548159,
+    "Longitude": -2.022361
   },
   {
     "park_name": "Kaims Country Park",
@@ -17210,8 +17210,8 @@
     "region_fallback_used": "no",
     "status": "listings",
     "chain": "Maguires Country Parks",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.583821,
+    "Longitude": -1.759181
   },
   {
     "park_name": "Low Haber Caravan Park",
@@ -17248,8 +17248,8 @@
     "region_fallback_used": "no",
     "status": "listings not scraped",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.582216,
+    "Longitude": -1.655819
   },
   {
     "park_name": "Seldom Seen Caravan Park",
@@ -17267,8 +17267,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.968779,
+    "Longitude": -2.44198
   },
   {
     "park_name": "South Meadows",
@@ -17286,8 +17286,8 @@
     "region_fallback_used": "no",
     "status": "listings not scraped",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.591812,
+    "Longitude": -1.818821
   },
   {
     "park_name": "Yont The Cleugh Caravan Park",
@@ -17305,8 +17305,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.922335,
+    "Longitude": -2.471442
   },
   {
     "park_name": "Milestone Caravan Park",
@@ -17324,8 +17324,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 53.146434,
+    "Longitude": -0.807381
   },
   {
     "park_name": "Bluewood Park",
@@ -17343,8 +17343,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 51.900538,
+    "Longitude": -1.619863
   },
   {
     "park_name": "Three TTT Water Sports",
@@ -17362,8 +17362,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 51.728755,
+    "Longitude": -1.44634
   },
   {
     "park_name": "Chesterfield Country Park",
@@ -17381,8 +17381,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": "Shorewood",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.922916,
+    "Longitude": -2.367013
   },
   {
     "park_name": "Riverview Caravan Park",
@@ -17400,8 +17400,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": "Riverview",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.479966,
+    "Longitude": -2.811478
   },
   {
     "park_name": "Seaton Estate Holiday Park",
@@ -17419,8 +17419,8 @@
     "region_fallback_used": "no",
     "status": "listings",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.572176,
+    "Longitude": -2.55585
   },
   {
     "park_name": "Aberlour Gardens Caravan And Camping Par",
@@ -17438,8 +17438,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.473317,
+    "Longitude": -3.200846
   },
   {
     "park_name": "Aboyne Loch Caravan Park",
@@ -17457,8 +17457,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.085073,
+    "Longitude": -2.762926
   },
   {
     "park_name": "Angecroft Caravan Park",
@@ -17476,8 +17476,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.410918,
+    "Longitude": -3.141672
   },
   {
     "park_name": "Anwoth Caravan Park",
@@ -17495,8 +17495,8 @@
     "region_fallback_used": "yes",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.881045,
+    "Longitude": -4.18881
   },
   {
     "park_name": "Ardlui Holiday Home Park",
@@ -17514,8 +17514,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.304102,
+    "Longitude": -4.7205
   },
   {
     "park_name": "Ardmillan Castle Caravan Park",
@@ -17533,8 +17533,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.214045,
+    "Longitude": -4.881161
   },
   {
     "park_name": "Argyll Caravan Park",
@@ -17552,8 +17552,8 @@
     "region_fallback_used": "yes",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.199646,
+    "Longitude": -5.111126
   },
   {
     "park_name": "Auchnahillin Caravan and Camping Centre",
@@ -17590,8 +17590,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.264199,
+    "Longitude": -2.621652
   },
   {
     "park_name": "Ballater Caravan Park",
@@ -17609,8 +17609,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.045553,
+    "Longitude": -3.041236
   },
   {
     "park_name": "Banff Links Caravan Park",
@@ -17628,8 +17628,8 @@
     "region_fallback_used": "yes",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.6692,
+    "Longitude": -2.557967
   },
   {
     "park_name": "Barlochan Caravan Park",
@@ -17647,8 +17647,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.895007,
+    "Longitude": -3.842525
   },
   {
     "park_name": "Barnsoul Farm and Wild Life Area",
@@ -17666,8 +17666,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.080738,
+    "Longitude": -3.761004
   },
   {
     "park_name": "Barrhill Holiday Park",
@@ -17685,8 +17685,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.112198,
+    "Longitude": -4.794485
   },
   {
     "park_name": "Beech Hedge Caravan Park",
@@ -17704,8 +17704,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.521507,
+    "Longitude": -3.367132
   },
   {
     "park_name": "Belhaven Bay Caravan Park",
@@ -17723,8 +17723,8 @@
     "region_fallback_used": "yes",
     "status": "listings not scraped",
     "chain": "Meadowhead",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.995241,
+    "Longitude": -2.550793
   },
   {
     "park_name": "Bellochantuy Beach Holiday Park",
@@ -17742,8 +17742,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.526934,
+    "Longitude": -5.705256
   },
   {
     "park_name": "Bennane Shore Holiday Park",
@@ -17761,8 +17761,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.163334,
+    "Longitude": -4.945102
   },
   {
     "park_name": "Black Rock Caravan and Camping Park",
@@ -17780,8 +17780,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.663286,
+    "Longitude": -4.336968
   },
   {
     "park_name": "Blackadder Holiday Park",
@@ -17799,8 +17799,8 @@
     "region_fallback_used": "no",
     "status": "listings",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.707807,
+    "Longitude": -2.46286
   },
   {
     "park_name": "Blair Castle Caravan Park",
@@ -17818,8 +17818,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.768176,
+    "Longitude": -3.844056
   },
   {
     "park_name": "Boat of Garten Holiday Park",
@@ -17837,8 +17837,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.248895,
+    "Longitude": -3.758115
   },
   {
     "park_name": "Brighouse Bay Holiday Park",
@@ -17875,8 +17875,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.026654,
+    "Longitude": -3.14621
   },
   {
     "park_name": "Bunchrew Caravan Park",
@@ -17894,8 +17894,8 @@
     "region_fallback_used": "yes",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.481592,
+    "Longitude": -4.306561
   },
   {
     "park_name": "Burrowhead Holiday Village",
@@ -17913,8 +17913,8 @@
     "region_fallback_used": "yes",
     "status": "listings not scraped",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.680561,
+    "Longitude": -4.404249
   },
   {
     "park_name": "By The Way Hostel and Campsite",
@@ -17932,8 +17932,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.43584,
+    "Longitude": -4.710945
   },
   {
     "park_name": "Cairnryan Holiday Park",
@@ -17951,8 +17951,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.968985,
+    "Longitude": -5.017052
   },
   {
     "park_name": "Cairnsmill Caravan Park",
@@ -17970,8 +17970,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.317753,
+    "Longitude": -2.805981
   },
   {
     "park_name": "Callander Holiday Park",
@@ -17989,8 +17989,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.237328,
+    "Longitude": -4.236317
   },
   {
     "park_name": "Carradale Bay Caravan Park",
@@ -18008,8 +18008,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.58637,
+    "Longitude": -5.49424
   },
   {
     "park_name": "Carry Farm",
@@ -18027,8 +18027,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.852694,
+    "Longitude": -5.232409
   },
   {
     "park_name": "Castle Bay Caravan Park",
@@ -18065,8 +18065,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.8915,
+    "Longitude": -4.379423
   },
   {
     "park_name": "Castle Point Caravan Park",
@@ -18084,8 +18084,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.860298,
+    "Longitude": -3.785257
   },
   {
     "park_name": "Castle Sween Caravan Park",
@@ -18103,8 +18103,8 @@
     "region_fallback_used": "yes",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.960611,
+    "Longitude": -5.644585
   },
   {
     "park_name": "Castlewigg Caravan Park",
@@ -18122,8 +18122,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": "YHL Parks",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.755786,
+    "Longitude": -4.436496
   },
   {
     "park_name": "Clashwhannon Caravan Park",
@@ -18141,8 +18141,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.693769,
+    "Longitude": -4.89863
   },
   {
     "park_name": "Clayton Caravan Park",
@@ -18160,8 +18160,8 @@
     "region_fallback_used": "no",
     "status": "listings",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.353657,
+    "Longitude": -2.924107
   },
   {
     "park_name": "Cloak Caravan Park",
@@ -18179,8 +18179,8 @@
     "region_fallback_used": "no",
     "status": "listings not scraped",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.904571,
+    "Longitude": -2.215539
   },
   {
     "park_name": "Cloch Caravans Holiday Park",
@@ -18198,8 +18198,8 @@
     "region_fallback_used": "yes",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.94388,
+    "Longitude": -4.872113
   },
   {
     "park_name": "Comrie Holiday Park Ltd",
@@ -18217,8 +18217,8 @@
     "region_fallback_used": "no",
     "status": "listings not scraped",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.376,
+    "Longitude": -3.982549
   },
   {
     "park_name": "Craigtoun Meadows Holiday Park",
@@ -18236,8 +18236,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.324831,
+    "Longitude": -2.837354
   },
   {
     "park_name": "Croyburnfoot Leisure Park",
@@ -18255,8 +18255,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.379082,
+    "Longitude": -4.759049
   },
   {
     "park_name": "Cruachan Farm Caravan and Camping Park",
@@ -18274,8 +18274,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.497165,
+    "Longitude": -4.244527
   },
   {
     "park_name": "Cullen Bay Holiday Park",
@@ -18293,8 +18293,8 @@
     "region_fallback_used": "yes",
     "status": "blocked",
     "chain": "Culligan Parks",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.692824,
+    "Longitude": -2.813249
   },
   {
     "park_name": "Culzean Bay Holiday Park",
@@ -18312,8 +18312,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.379082,
+    "Longitude": -4.759049
   },
   {
     "park_name": "D J Dunabie Caravans Ltd",
@@ -18350,8 +18350,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.15847,
+    "Longitude": -3.878592
   },
   {
     "park_name": "Dankeith Leisure Park",
@@ -18369,8 +18369,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.563851,
+    "Longitude": -4.556441
   },
   {
     "park_name": "Dee Valley Caravan Park",
@@ -18388,8 +18388,8 @@
     "region_fallback_used": "no",
     "status": "listings not scraped",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.079733,
+    "Longitude": -2.341875
   },
   {
     "park_name": "Dornoch Caravan and Camping Park",
@@ -18407,8 +18407,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.877296,
+    "Longitude": -4.021196
   },
   {
     "park_name": "Dovecot Caravan Park",
@@ -18426,8 +18426,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.791498,
+    "Longitude": -2.585252
   },
   {
     "park_name": "Dutch House Caravan Park",
@@ -18445,8 +18445,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.516759,
+    "Longitude": -4.599676
   },
   {
     "park_name": "Elie Holiday Park",
@@ -18464,8 +18464,8 @@
     "region_fallback_used": "yes",
     "status": "listings not scraped",
     "chain": "Abbeyford",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.194107,
+    "Longitude": -2.862108
   },
   {
     "park_name": "Feughside Caravan Park",
@@ -18483,8 +18483,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.030017,
+    "Longitude": -2.59664
   },
   {
     "park_name": "Gilsland Caravan Park",
@@ -18502,8 +18502,8 @@
     "region_fallback_used": "yes",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.049465,
+    "Longitude": -2.733751
   },
   {
     "park_name": "Glenview Caravan Park",
@@ -18521,8 +18521,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.208128,
+    "Longitude": -3.001981
   },
   {
     "park_name": "Honey Cottage Caravan Park",
@@ -18540,8 +18540,8 @@
     "region_fallback_used": "no",
     "status": "listings not scraped",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.435508,
+    "Longitude": -3.118817
   },
   {
     "park_name": "Huntly Castle Caravan Park",
@@ -18559,8 +18559,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.451315,
+    "Longitude": -2.791867
   },
   {
     "park_name": "Jedwater Caravan Park",
@@ -18578,8 +18578,8 @@
     "region_fallback_used": "no",
     "status": "no sales found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.432272,
+    "Longitude": -2.533491
   },
   {
     "park_name": "Kilrenny Mill Caravan Park",
@@ -18597,8 +18597,8 @@
     "region_fallback_used": "yes",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.230566,
+    "Longitude": -2.678917
   },
   {
     "park_name": "Lilliardsedge Caravan Park",
@@ -18616,8 +18616,8 @@
     "region_fallback_used": "no",
     "status": "listings",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.529367,
+    "Longitude": -2.59448
   },
   {
     "park_name": "Linnhe Lochside Holidays",
@@ -18635,8 +18635,8 @@
     "region_fallback_used": "yes",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.847373,
+    "Longitude": -5.161627
   },
   {
     "park_name": "Loch Awe Holiday Park",
@@ -18654,8 +18654,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.41795,
+    "Longitude": -5.190603
   },
   {
     "park_name": "Lossiemouth Bay Caravan Park",
@@ -18673,8 +18673,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": "Park Holidays",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.714123,
+    "Longitude": -3.282999
   },
   {
     "park_name": "Maryport Caravan Site",
@@ -18730,8 +18730,8 @@
     "region_fallback_used": "no",
     "status": "listings not scraped",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.513874,
+    "Longitude": -4.067303
   },
   {
     "park_name": "Riverside Caravan Park",
@@ -18768,8 +18768,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.999808,
+    "Longitude": -4.775608
   },
   {
     "park_name": "Rothiemurchus Camp and Caravan Park",
@@ -18787,8 +18787,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.179685,
+    "Longitude": -3.758218
   },
   {
     "park_name": "Sauchope Links Park",
@@ -18806,8 +18806,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": "Largo Leisure",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.261857,
+    "Longitude": -2.612202
   },
   {
     "park_name": "St Andrews Holiday Park",
@@ -18825,8 +18825,8 @@
     "region_fallback_used": "no",
     "status": "listings not scraped",
     "chain": "Abbeyford",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.330222,
+    "Longitude": -2.773884
   },
   {
     "park_name": "St Monans Holiday Park",
@@ -18844,8 +18844,8 @@
     "region_fallback_used": "no",
     "status": "listings not scraped",
     "chain": "Abbeyford",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.207679,
+    "Longitude": -2.759917
   },
   {
     "park_name": "Tayview Caravan Park",
@@ -18863,8 +18863,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.47978,
+    "Longitude": -2.81516
   },
   {
     "park_name": "Thirlestane Castle Caravan and Camping Park",
@@ -18882,8 +18882,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.722296,
+    "Longitude": -2.743649
   },
   {
     "park_name": "Tralee Bay Holiday Park",
@@ -18901,8 +18901,8 @@
     "region_fallback_used": "no",
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.498892,
+    "Longitude": -5.417075
   },
   {
     "park_name": "Whitehills Caravan Park",
@@ -18920,8 +18920,8 @@
     "region_fallback_used": "yes",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.679899,
+    "Longitude": -2.569886
   },
   {
     "park_name": "Pentre Ucha Caravan Park",
@@ -18939,8 +18939,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.806425,
+    "Longitude": -3.364141
   },
   {
     "park_name": "Ashlea Pools Country Park",
@@ -18958,8 +18958,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.391411,
+    "Longitude": -2.911896
   },
   {
     "park_name": "Beaconsfield Farm Holiday Park",
@@ -18977,8 +18977,8 @@
     "region_fallback_used": "no",
     "status": "enquire",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.757064,
+    "Longitude": -2.716038
   },
   {
     "park_name": "Bromdon Caravan Park",
@@ -18996,8 +18996,8 @@
     "region_fallback_used": "no",
     "status": "listings not scraped",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.426063,
+    "Longitude": -2.577584
   },
   {
     "park_name": "Denn Farm",
@@ -23005,8 +23005,8 @@
     "region_fallback_used": "no",
     "status": "listings not scraped",
     "chain": "Berwyns Caravan Parks",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.824658,
+    "Longitude": -3.406432
   },
   {
     "park_name": "Minffordd Caravan Park",
@@ -32296,8 +32296,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 50.872732,
+    "Longitude": -4.493395
   },
   {
     "park_name": "Porthilly Caravan Park",
@@ -43278,8 +43278,8 @@
     "region_fallback_used": "yes",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 53.354491,
+    "Longitude": 0.251028
   },
   {
     "park_name": "The Haven Caravan Park",
@@ -47800,8 +47800,8 @@
     "region_fallback_used": "yes",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.748151,
+    "Longitude": -4.939796
   },
   {
     "park_name": "Forsay Caravan Site",
@@ -47819,8 +47819,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.83856,
+    "Longitude": -5.767134
   },
   {
     "park_name": "Free Church Site",
@@ -48731,8 +48731,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.873785,
+    "Longitude": -3.597579
   },
   {
     "park_name": "Littlewood Caravan Park",
@@ -48750,8 +48750,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.721812,
+    "Longitude": -2.482063
   },
   {
     "park_name": "Loch Earn Leisure Park",
@@ -48788,8 +48788,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.077017,
+    "Longitude": -4.989161
   },
   {
     "park_name": "Loch Eck Country Lodges",
@@ -48807,8 +48807,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.077017,
+    "Longitude": -4.989161
   },
   {
     "park_name": "Loch Ken Holiday Park",
@@ -49016,8 +49016,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.856033,
+    "Longitude": -4.880838
   },
   {
     "park_name": "Mains of Taymouth Village",
@@ -49035,8 +49035,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.587796,
+    "Longitude": -4.002406
   },
   {
     "park_name": "Middlemuir Caravan Park",
@@ -49301,8 +49301,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.14137,
+    "Longitude": -3.124225
   },
   {
     "park_name": "Old Mill Caravan Park",
@@ -49320,8 +49320,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.591522,
+    "Longitude": -3.715109
   },
   {
     "park_name": "Park Avenue Caravan Park",
@@ -49339,8 +49339,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.540752,
+    "Longitude": -5.125421
   },
   {
     "park_name": "Park of Brandedleys",
@@ -49358,8 +49358,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.0325,
+    "Longitude": -3.831241
   },
   {
     "park_name": "Peninver Sands Holiday Park",
@@ -49377,8 +49377,8 @@
     "region_fallback_used": "yes",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.467283,
+    "Longitude": -5.547611
   },
   {
     "park_name": "Penpont Caravan and Camping Park",
@@ -49396,8 +49396,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.232118,
+    "Longitude": -3.809659
   },
   {
     "park_name": "Pentire Haven Holiday Park",
@@ -49415,8 +49415,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 50.872732,
+    "Longitude": -4.493395
   },
   {
     "park_name": "Peterhead Lido Caravan Park",
@@ -49434,8 +49434,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.495411,
+    "Longitude": -1.79762
   },
   {
     "park_name": "Pitgurdy Holiday Park",
@@ -49453,8 +49453,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.89472,
+    "Longitude": -4.043383
   },
   {
     "park_name": "Point Sands Caravan Park",
@@ -49472,8 +49472,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.675709,
+    "Longitude": -5.646655
   },
   {
     "park_name": "Port Ban",
@@ -49491,8 +49491,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.8196,
+    "Longitude": -5.649996
   },
   {
     "park_name": "PortnaCloich Caravan Site",
@@ -49510,8 +49510,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.028273,
+    "Longitude": -5.629677
   },
   {
     "park_name": "Portsoy Links Caravan Park",
@@ -49529,8 +49529,8 @@
     "region_fallback_used": "yes",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.682005,
+    "Longitude": -2.686616
   },
   {
     "park_name": "Powfoot Lakes Caravan Park",
@@ -49548,8 +49548,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.978279,
+    "Longitude": -3.343658
   },
   {
     "park_name": "Prestwick Holiday Park",
@@ -49567,8 +49567,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.517118,
+    "Longitude": -4.624097
   },
   {
     "park_name": "Queen Elizabeth Caravan Park",
@@ -49586,8 +49586,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.96871,
+    "Longitude": -2.205431
   },
   {
     "park_name": "Queensberry Bay Caravan Park Ltd",
@@ -49605,8 +49605,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.976527,
+    "Longitude": -3.334616
   },
   {
     "park_name": "Queensland Holiday Park",
@@ -49624,8 +49624,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.112198,
+    "Longitude": -4.794485
   },
   {
     "park_name": "Red Gates Caravan Park",
@@ -49643,8 +49643,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.332603,
+    "Longitude": -4.812019
   },
   {
     "park_name": "Red Lion Caravan Park",
@@ -49662,8 +49662,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.55189,
+    "Longitude": -2.603815
   },
   {
     "park_name": "River Tilt Park",
@@ -49681,8 +49681,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.765558,
+    "Longitude": -3.839379
   },
   {
     "park_name": "Rorsay Caravan Site",
@@ -49700,8 +49700,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.83856,
+    "Longitude": -5.767134
   },
   {
     "park_name": "Roseland Lodge Park",
@@ -49719,8 +49719,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.835696,
+    "Longitude": -5.045456
   },
   {
     "park_name": "Rosetta Caravan Park",
@@ -49738,8 +49738,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.660272,
+    "Longitude": -3.203346
   },
   {
     "park_name": "Rye",
@@ -49757,8 +49757,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 53.340406,
+    "Longitude": -3.338319
   },
   {
     "park_name": "Sand Braes Caravan Park",
@@ -49776,8 +49776,8 @@
     "region_fallback_used": "yes",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.500416,
+    "Longitude": -5.093508
   },
   {
     "park_name": "Sandhead Caravan Park",
@@ -49814,8 +49814,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.067638,
+    "Longitude": -3.188609
   },
   {
     "park_name": "Sands Holiday Centre",
@@ -49833,8 +49833,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.740612,
+    "Longitude": -5.76505
   },
   {
     "park_name": "Sands Of Luce Caravan Park",
@@ -49852,8 +49852,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.812861,
+    "Longitude": -4.962306
   },
   {
     "park_name": "Sandyhills Bay Leisure Park",
@@ -49871,8 +49871,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.880216,
+    "Longitude": -3.731127
   },
   {
     "park_name": "Scone Palace Caravan Park",
@@ -49890,8 +49890,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.42568,
+    "Longitude": -3.429535
   },
   {
     "park_name": "Scoutscroft Leisure Centre",
@@ -49909,8 +49909,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.888439,
+    "Longitude": -2.15063
   },
   {
     "park_name": "Seven Acres Park",
@@ -49928,8 +49928,8 @@
     "region_fallback_used": null,
     "status": "blocked",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.501932,
+    "Longitude": -5.095749
   },
   {
     "park_name": "Silver Ladies Caravan Park",
@@ -49947,8 +49947,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.029569,
+    "Longitude": -2.515612
   },
   {
     "park_name": "Skelmorlie Mains Caravan Park",
@@ -49966,8 +49966,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.856033,
+    "Longitude": -4.880838
   },
   {
     "park_name": "Solway Park",
@@ -49985,8 +49985,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.873785,
+    "Longitude": -3.597579
   },
   {
     "park_name": "South Links Holiday Caravan Park",
@@ -50004,8 +50004,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.709354,
+    "Longitude": -2.452617
   },
   {
     "park_name": "Speyside Gardens Caravan Park",
@@ -50023,8 +50023,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.473317,
+    "Longitude": -3.200846
   },
   {
     "park_name": "Springwood Estate",
@@ -50042,8 +50042,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.589944,
+    "Longitude": -2.449555
   },
   {
     "park_name": "St Caravan Park",
@@ -50061,8 +50061,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.517118,
+    "Longitude": -4.624097
   },
   {
     "park_name": "St Catherine Caravan Park",
@@ -50080,8 +50080,8 @@
     "region_fallback_used": "yes",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.223329,
+    "Longitude": -5.030225
   },
   {
     "park_name": "St Cyrus Park",
@@ -50099,8 +50099,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.791839,
+    "Longitude": -2.392731
   },
   {
     "park_name": "St Fillans Caravan Park",
@@ -50118,8 +50118,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.393273,
+    "Longitude": -4.109337
   },
   {
     "park_name": "Station Caravan Park",
@@ -50137,8 +50137,8 @@
     "region_fallback_used": "yes",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.707998,
+    "Longitude": -3.435105
   },
   {
     "park_name": "Stewartfield Caravan Park",
@@ -50156,8 +50156,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.030017,
+    "Longitude": -2.59664
   },
   {
     "park_name": "Stonehaven Recreation Ground Club",
@@ -50175,8 +50175,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.96871,
+    "Longitude": -2.205431
   },
   {
     "park_name": "Straiton Caravan Park Ltd",
@@ -50194,8 +50194,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.883606,
+    "Longitude": -3.168252
   },
   {
     "park_name": "Strathavon Caravan Park",
@@ -50213,8 +50213,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.247135,
+    "Longitude": -4.855593
   },
   {
     "park_name": "Stratheck Country Park Ltd",
@@ -50232,8 +50232,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.077017,
+    "Longitude": -4.989161
   },
   {
     "park_name": "Strathlene Caravan Site",
@@ -50251,8 +50251,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.685539,
+    "Longitude": -2.93669
   },
   {
     "park_name": "Stucreoch Caravan Park",
@@ -50270,8 +50270,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.152507,
+    "Longitude": -5.11071
   },
   {
     "park_name": "Sunnymeade Caravan Park",
@@ -50289,8 +50289,8 @@
     "region_fallback_used": "yes",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.843435,
+    "Longitude": -5.107559
   },
   {
     "park_name": "Tantallon Caravan Park",
@@ -50308,8 +50308,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.055794,
+    "Longitude": -2.691015
   },
   {
     "park_name": "Tarland Camping and Caravanning Club Site",
@@ -50327,8 +50327,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.130703,
+    "Longitude": -2.877635
   },
   {
     "park_name": "Taymouth Holiday Centre",
@@ -50346,8 +50346,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.587796,
+    "Longitude": -4.002406
   },
   {
     "park_name": "Tayock Holiday Park",
@@ -50365,8 +50365,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.721812,
+    "Longitude": -2.482063
   },
   {
     "park_name": "The Erigmore Estate",
@@ -50384,8 +50384,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.558306,
+    "Longitude": -3.573177
   },
   {
     "park_name": "The Monks Muir Caravan Park",
@@ -50403,8 +50403,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.978766,
+    "Longitude": -2.717877
   },
   {
     "park_name": "The Ranch Holiday Park",
@@ -50422,8 +50422,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.356214,
+    "Longitude": -4.70602
   },
   {
     "park_name": "The Woods Caravan Park",
@@ -50441,8 +50441,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.14234,
+    "Longitude": -3.776398
   },
   {
     "park_name": "Thorntonloch Caravan Park",
@@ -50460,8 +50460,8 @@
     "region_fallback_used": "yes",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.961505,
+    "Longitude": -2.401768
   },
   {
     "park_name": "Turnberry Holiday Park",
@@ -50479,8 +50479,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.291054,
+    "Longitude": -4.831448
   },
   {
     "park_name": "Turriff Caravan Park",
@@ -50498,8 +50498,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.532427,
+    "Longitude": -2.456776
   },
   {
     "park_name": "Tweedside Caravan Park",
@@ -50517,8 +50517,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.618775,
+    "Longitude": -3.053897
   },
   {
     "park_name": "Twenty Shilling Wood Caravan Park",
@@ -50536,8 +50536,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.373992,
+    "Longitude": -4.013455
   },
   {
     "park_name": "Wairds Caravan Park",
@@ -50555,8 +50555,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.795644,
+    "Longitude": -2.328694
   },
   {
     "park_name": "Walled Garden Caravan and Camping Park",
@@ -50574,8 +50574,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.296584,
+    "Longitude": -4.662494
   },
   {
     "park_name": "West Barr Holiday Park",
@@ -50593,8 +50593,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.782122,
+    "Longitude": -4.616502
   },
   {
     "park_name": "West Beach Caravan Park",
@@ -50612,8 +50612,8 @@
     "region_fallback_used": "yes",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.707998,
+    "Longitude": -3.435105
   },
   {
     "park_name": "West Loch Tarbert Holiday Park",
@@ -50631,8 +50631,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.833037,
+    "Longitude": -5.453317
   },
   {
     "park_name": "West Lodge Caravan Park",
@@ -50650,8 +50650,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 56.379095,
+    "Longitude": -3.976685
   },
   {
     "park_name": "Westbourne Caravan Park",
@@ -50669,8 +50669,8 @@
     "region_fallback_used": "yes",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 55.748151,
+    "Longitude": -4.939796
   },
   {
     "park_name": "Wester Bonnyton Farm",
@@ -50688,8 +50688,8 @@
     "region_fallback_used": "yes",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.663977,
+    "Longitude": -2.427857
   },
   {
     "park_name": "Whitecairn Farm Caravan Park",
@@ -50707,8 +50707,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.895652,
+    "Longitude": -4.795807
   },
   {
     "park_name": "Wig Bay Holiday Park",
@@ -50726,8 +50726,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 54.942334,
+    "Longitude": -5.072805
   },
   {
     "park_name": "Woodlea Caravan Park",
@@ -50745,8 +50745,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 57.592047,
+    "Longitude": -2.314669
   },
   {
     "park_name": "Churchfield Caravan Park",
@@ -50764,8 +50764,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.510652,
+    "Longitude": -2.387954
   },
   {
     "park_name": "Lakeside Country Park",
@@ -50783,8 +50783,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.385998,
+    "Longitude": -2.455123
   },
   {
     "park_name": "The Wingfield Caravan Park",
@@ -50802,8 +50802,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.731212,
+    "Longitude": -2.841506
   },
   {
     "park_name": "Chorley Caravan Park",
@@ -50821,8 +50821,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.447429,
+    "Longitude": -2.447855
   },
   {
     "park_name": "Fron Heulog Caravan Park",
@@ -50840,8 +50840,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.753946,
+    "Longitude": -3.412066
   },
   {
     "park_name": "Glendower Caravan Park",
@@ -50859,8 +50859,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.824658,
+    "Longitude": -3.406432
   },
   {
     "park_name": "Hawk Lake Caravan Park",
@@ -50878,8 +50878,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.873096,
+    "Longitude": -2.631406
   },
   {
     "park_name": "Henstent Caravan Park",
@@ -50897,8 +50897,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.822218,
+    "Longitude": -3.402969
   },
   {
     "park_name": "Hollins Park Estates Ltd",
@@ -50916,8 +50916,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.511167,
+    "Longitude": -2.384569
   },
   {
     "park_name": "Lodge Coppice Caravan Park",
@@ -50935,8 +50935,8 @@
     "region_fallback_used": "no",
     "status": "listings not scraped",
     "chain": "Holidays and Horses",
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.376406,
+    "Longitude": -2.445505
   },
   {
     "park_name": "Mile Bank Farm",
@@ -50954,8 +50954,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.979107,
+    "Longitude": -2.674014
   },
   {
     "park_name": "Oxon Hall Holiday Home Park",
@@ -50973,8 +50973,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.718474,
+    "Longitude": -2.806529
   },
   {
     "park_name": "Oxon Pool Holiday Home Park",
@@ -50992,8 +50992,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.718474,
+    "Longitude": -2.806529
   },
   {
     "park_name": "Poollview Park",
@@ -51011,8 +51011,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.627763,
+    "Longitude": -2.517373
   },
   {
     "park_name": "Rhea Hall Caravan Park",
@@ -51030,8 +51030,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.451806,
+    "Longitude": -2.375914
   },
   {
     "park_name": "Riverside Caravan Park",
@@ -51049,8 +51049,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.526074,
+    "Longitude": -2.413133
   },
   {
     "park_name": "Royal Hill Camping Site",
@@ -51068,8 +51068,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.750571,
+    "Longitude": -2.963693
   },
   {
     "park_name": "Russells Caravan Park",
@@ -51087,8 +51087,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.511167,
+    "Longitude": -2.384569
   },
   {
     "park_name": "Severn Valley Caravan Site",
@@ -51106,8 +51106,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.511167,
+    "Longitude": -2.384569
   },
   {
     "park_name": "Sumerhill Caravan Park",
@@ -51125,8 +51125,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.511167,
+    "Longitude": -2.384569
   },
   {
     "park_name": "Sunny View Caravan Park",
@@ -51144,8 +51144,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.553883,
+    "Longitude": -3.421048
   },
   {
     "park_name": "Sutton Wharf Caravan Park",
@@ -51163,8 +51163,8 @@
     "region_fallback_used": "no",
     "status": "no website found",
     "chain": null,
-    "Latitude": null,
-    "Longitude": null
+    "Latitude": 52.611228,
+    "Longitude": -2.430534
   },
   {
     "park_name": "Telford Naturist Park",

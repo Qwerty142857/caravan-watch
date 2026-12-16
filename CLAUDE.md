@@ -374,6 +374,14 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   Owner chose to KEEP the ~1,700 listing-site homes not shown on read parks' own websites
   (`KEEP_BACKUP_EXTRAS_ON_READ_PARKS = True` stays).
 
+## Park coordinates filled in (16 Dec 2026)
+- 207 GB parks (161 in Scotland) had no Latitude/Longitude, so map.html left them off the map and out of its total
+  (3,161 shown of 3,448; the other 80 are NI/BT, left out on purpose). Coordinates added from postcodes.io (bulk
+  lookup, unit postcode). LN12 1QH (The Dunes Holiday Estate, Mablethorpe) was terminated Jun 2026 - its last known
+  point is used; the park's current postcode needs checking. Map total now **3,368**.
+- Owner's parks check spreadsheet (caravan_parks_check.xlsx: all parks, no-website / shared-postcode flags, possible
+  duplicates, manual check list) was made in the same session; scripts in scratch only.
+
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
   no-year "new" listings) – owner to decide.
