@@ -43263,25 +43263,6 @@
     "Longitude": 0.331051
   },
   {
-    "park_name": "The Dunes Holiday Estate",
-    "postcode": "LN12 1QH",
-    "website": null,
-    "staticcaravanparks_url": null,
-    "telephone": null,
-    "no_pitches": null,
-    "pitch_fees": null,
-    "season_pitches_box_found": null,
-    "data_source": "master_parks_working.csv (no website on file)",
-    "county": "Lincolnshire",
-    "town": "Mablethorpe and Sutton",
-    "region": "Central England",
-    "region_fallback_used": "yes",
-    "status": "no website found",
-    "chain": null,
-    "Latitude": 53.354491,
-    "Longitude": 0.251028
-  },
-  {
     "park_name": "The Haven Caravan Park",
     "postcode": "PE25 2RJ",
     "website": null,
