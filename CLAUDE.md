@@ -21,7 +21,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~10.4k rows, list of objects) |
-| `parks.json` / `parks_for_website.csv` | Master parks list (3,448 parks): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
+| `parks.json` / `parks_for_website.csv` | Master parks list (3,447 parks): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug, Sep, Oct 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
 | `build_places.py` | `python build_places.py data.json` – sets each listing's `county`/`region` (park → postcode district → town → county in advert; same outlines as the pages). Run by `website_update.py` |
@@ -373,6 +373,15 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   only the copy had; no park/operator advert removed. data.json 10,696 -> **9,850**; history archive not changed.
   Owner chose to KEEP the ~1,700 listing-site homes not shown on read parks' own websites
   (`KEEP_BACKUP_EXTRAS_ON_READ_PARKS = True` stays).
+
+## Park coordinates filled in (16 Dec 2026)
+- 207 GB parks (161 in Scotland) had no Latitude/Longitude, so map.html left them off the map and out of its total
+  (3,161 shown of 3,448; the other 80 are NI/BT, left out on purpose). Coordinates added from postcodes.io (bulk
+  lookup, unit postcode). LN12 1QH (The Dunes Holiday Estate, Mablethorpe) was terminated Jun 2026 - its last known
+  point was used at first; then the owner removed the park (no website, phone or listings - no way to contact it).
+  Parks list now **3,447**; map total **3,367**.
+- Owner's parks check spreadsheet (caravan_parks_check.xlsx: all parks, no-website / shared-postcode flags, possible
+  duplicates, manual check list) was made in the same session; scripts in scratch only.
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
