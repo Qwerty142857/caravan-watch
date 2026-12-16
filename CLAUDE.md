@@ -365,7 +365,14 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   hand: 396). **The live data.json (10,696) holds ~850 double counts** - mostly listing-site copies of Park
   Holidays, Away Resorts, Lyons, Meadow Bay etc. that the scraper's clean-up missed because postcodes are only
   added later by website_update (e.g. Harvey Longsons "Chantry Country and Leisure Park" Delta Sienna 2022 =
-  Park Holidays "Chantry"; myholidayparks' Clacton-area homes at Seawick). Offered to clean the live data now.
+  Park Holidays "Chantry"; myholidayparks' Clacton-area homes at Seawick).
+- **Live clean-up (16 Dec 2026, owner's go-ahead):** stage 4 (`final_check`) run on the live data.json alone (no
+  post_process re-run; scratch `/home/claude/work/live_dedup/run.py`): 846 listing-site copies removed (Harvey
+  Longsons 241, Parklink 229, myholidayparks 197, MHC 109, Caravan4you 62, Private Sale 5, Parkmove 3; 676 same park,
+  106 another park of the same group, 63 on two listing sites); 220 kept adverts took a year/size/bedrooms/postcode
+  only the copy had; no park/operator advert removed. data.json 10,696 -> **9,850**; history archive not changed.
+  Owner chose to KEEP the ~1,700 listing-site homes not shown on read parks' own websites
+  (`KEEP_BACKUP_EXTRAS_ON_READ_PARKS = True` stays).
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
