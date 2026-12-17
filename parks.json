@@ -9806,7 +9806,7 @@
   {
     "park_name": "White Rose Holiday Park",
     "postcode": "YO7 3BA",
-    "website": "https://harrisonholidays.com",
+    "website": "https://harrisonholidays.com/our-parks/white-rose-holiday-park/",
     "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/yorkshire/white-rose-leisure-park",
     "telephone": "01845 501215",
     "no_pitches": null,
@@ -36121,7 +36121,7 @@
   {
     "park_name": "Brightlingsea Leisure Village",
     "postcode": "CO7 0LW",
-    "website": "https://justlodges.com/parks/brightlingsea-leisure-village",
+    "website": "https://countrywideparkhomes.co.uk/holiday-parks/brightlingsea-coastal-park-holiday-park/",
     "staticcaravanparks_url": null,
     "telephone": null,
     "no_pitches": null,
@@ -36159,7 +36159,7 @@
   {
     "park_name": "Elm Farm Caravan Park",
     "postcode": "CO16 0JE",
-    "website": "https://www.hottubhideaways.com/lodges/east-of-england/essex-hideaways/elm-farm-country-park",
+    "website": "https://www.elmfarmcountrypark.co.uk/",
     "staticcaravanparks_url": null,
     "telephone": null,
     "no_pitches": null,
@@ -42655,25 +42655,6 @@
     "Longitude": 1.712897
   },
   {
-    "park_name": "Haveringland Hall Park",
-    "postcode": "NR10 4PN",
-    "website": "https://hoseasons.co.uk/accom/haveringland-hall-hvhl",
-    "staticcaravanparks_url": null,
-    "telephone": null,
-    "no_pitches": null,
-    "pitch_fees": null,
-    "season_pitches_box_found": null,
-    "data_source": "master_parks_working.csv (no website on file)",
-    "county": "Norfolk",
-    "town": "Haveringland",
-    "region": "General East",
-    "region_fallback_used": "no",
-    "status": "listings not scraped",
-    "chain": null,
-    "Latitude": 52.746987,
-    "Longitude": 1.188859
-  },
-  {
     "park_name": "High Sand Creek Caravan Park",
     "postcode": "NR23 1QF",
     "website": null,
@@ -42748,25 +42729,6 @@
     "chain": null,
     "Latitude": 52.823764,
     "Longitude": 1.528018
-  },
-  {
-    "park_name": "Merryhill Leisure",
-    "postcode": "NR9 5AT",
-    "website": "https://www.pitchup.com/campsites/England/East_Anglia/Norfolk/Norwich/merryhill-country-park",
-    "staticcaravanparks_url": null,
-    "telephone": null,
-    "no_pitches": null,
-    "pitch_fees": null,
-    "season_pitches_box_found": null,
-    "data_source": "master_parks_working.csv (no website on file)",
-    "county": "Norfolk",
-    "town": "Honingham",
-    "region": "General East",
-    "region_fallback_used": "no",
-    "status": "listings not scraped",
-    "chain": null,
-    "Latitude": 52.672563,
-    "Longitude": 1.138133
   },
   {
     "park_name": "Norfolk Broads Caravan Park",
@@ -49953,7 +49915,7 @@
   {
     "park_name": "Aspen Country Park",
     "postcode": "IP28 6TT",
-    "website": "https://hoseasons.co.uk/accom/aspen-country-park-forn",
+    "website": "https://aspenlodgeescape.co.uk/",
     "staticcaravanparks_url": null,
     "telephone": null,
     "no_pitches": 27.0,
@@ -59943,25 +59905,6 @@
     "chain": null,
     "Latitude": 54.484927,
     "Longitude": -0.590402
-  },
-  {
-    "park_name": "White Rose Club Ltd",
-    "postcode": "YO60 7QZ",
-    "website": "https://www.whiteroseclub.com",
-    "staticcaravanparks_url": null,
-    "telephone": null,
-    "no_pitches": null,
-    "pitch_fees": null,
-    "season_pitches_box_found": null,
-    "data_source": "master_parks_working.csv (no website on file)",
-    "county": "Yorkshire",
-    "town": "Flaxton",
-    "region": "Yorkshire and Humber",
-    "region_fallback_used": "no",
-    "status": "listings not scraped",
-    "chain": null,
-    "Latitude": 54.049416,
-    "Longitude": -0.985187
   },
   {
     "park_name": "Wold View Holiday Park",
