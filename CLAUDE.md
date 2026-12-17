@@ -21,7 +21,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~10.4k rows, list of objects) |
-| `parks.json` / `parks_for_website.csv` | Master parks list (3,254 parks on 17 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
+| `parks.json` / `parks_for_website.csv` | Master parks list (3,251 parks on 17 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug, Sep, Oct 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
 | `build_places.py` | `python build_places.py data.json` – sets each listing's `county`/`region` (park → postcode district → town → county in advert; same outlines as the pages). Run by `website_update.py` |
@@ -407,6 +407,10 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   Scratby Caravan Park (NR1 3HN, a Norwich postcode) -> Scratby Hall Caravan Park NR29 3SR with new coordinates;
   Woodland Leisure Park -> Woodland Holiday Park. Tingdene North Denes Park = North Denes Caravan Park (NR32 1UX).
   No listings were linked to the removed rows.
+- Owner's corrections (17 Dec): removed White Rose Club Ltd (YO60 7QZ, a naturist reserve - not to be listed) and
+  Haveringland Hall + Merryhill (residential). Owner's websites: Heron Lakes heron-lakes.co.uk, Elm Farm
+  elmfarmcountrypark.co.uk, Brightlingsea (Countrywide Park Homes page), Aspen aspenlodgeescape.co.uk, White Rose
+  Holiday Park (YO7 3BA) Harrison's park page. Booking-site links are a stop-gap: the owner finds the real site.
 - **Shorewood Leisure** chain (owner, 17 Dec): Top View, North Bay, Witton Castle, Aldbrough, The White House (YO15 3QN),
   Hornsea, plus Percy Wood and Chesterfield (already chain "Shorewood", websites on shorewoodlg.co.uk). Owner's website
   addresses used; names left as they are because listings are linked by name. CHAIN_HOME_OVERRIDES -> shorewoodlg.co.uk.

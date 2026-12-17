@@ -515,7 +515,7 @@ West Mersea Holiday Park Coastal Holiday Park,CO5 8DA,https://www.parkholidays.c
 Weymouth Bay Holiday Park,DT3 6BQ,https://www.haven.com/parks/dorset/weymouth-bay,https://www.staticcaravanparks.co.uk/parks/dorset/weymouth-bay-holiday-park,01305 832271,,,False,original 643-park reference table,Dorset,Weymouth,South West,no,listings,Haven
 White Acres Holiday Park,TR8 4LW,https://www.parkdeanresorts.co.uk/location/cornwall/white-acres/,https://www.staticcaravanparks.co.uk/parks/cornwall/white-acres-country-park,01726862100,,,True,original 643-park reference table,Cornwall,Colan,South West,no,listings,Parkdean
 White Cross Bay Leisure Park,LA23 1LF,https://www.parkdeanresorts.co.uk/location/lake-district/white-cross-bay/,https://www.staticcaravanparks.co.uk/parks/cumbria/white-cross-bay,01539 443 937,,,False,original 643-park reference table,Westmorland and Furness,Lakes,North West,no,listings,Parkdean
-White Rose Holiday Park,YO7 3BA,https://harrisonholidays.com,https://www.staticcaravanparks.co.uk/parks/yorkshire/white-rose-leisure-park,01845 501215,,,False,original 643-park reference table,North Yorkshire,Hutton-Sessay,Yorkshire and Humber,no,listings,Harrison Holidays
+White Rose Holiday Park,YO7 3BA,https://harrisonholidays.com/our-parks/white-rose-holiday-park/,https://www.staticcaravanparks.co.uk/parks/yorkshire/white-rose-leisure-park,01845 501215,,,False,original 643-park reference table,North Yorkshire,Hutton-Sessay,Yorkshire and Humber,no,listings,Harrison Holidays
 Whitecliff Bay Holiday Park,PO35 5PL,https://www.awayresorts.co.uk,https://www.staticcaravanparks.co.uk/parks/isle-of-wight/whitecliff-bay-holiday-park,01983 872 671,,,False,original 643-park reference table,Isle of Wight,Bembridge,South East,no,listings,Away Resorts
 Whiteford Bay,SA3 1DE,https://www.premierleisureparks.com,https://www.staticcaravanparks.co.uk/parks/wales/whiteford-bay-leisure-park,01792 386 242,,,False,original 643-park reference table,Swansea,"Llangennith, Llanmadoc and Cheriton",South Wales,no,listings,Premier Leisure Parks
 Whitehill Country Park,TQ4 7PF,http://www.whitehillcaravans.com,https://www.staticcaravanparks.co.uk/parks/northern-ireland/whitehill-caravan-park,02828 885533,,,True,original 643-park reference table,Torbay,"Torbay, unparished area",South West,no,listings,
@@ -1900,9 +1900,9 @@ Tree Tops Caravan Park,BH20 5BE,,,,,,,master_parks_working.csv (no website on fi
 Ulwell Cottage Caravan Park,BH19 3DG,,,,,,,master_parks_working.csv (no website on file),Dorset,Swanage,South West,no,no website found,
 Waterside Holiday Park and Spa,DT3 6PP,,,,,,,master_parks_working.csv (no website on file),Dorset,Weymouth,South West,no,no website found,
 Wilksworth Farm Caravan Park,BH21 4HW,,,,,,,master_parks_working.csv (no website on file),Dorset,Holt,South West,no,no website found,
-Brightlingsea Leisure Village,CO7 0LW,https://justlodges.com/parks/brightlingsea-leisure-village,,,,,,master_parks_working.csv (no website on file),Essex,Brightlingsea,General East,yes,listings not scraped,
+Brightlingsea Leisure Village,CO7 0LW,https://countrywideparkhomes.co.uk/holiday-parks/brightlingsea-coastal-park-holiday-park/,,,,,,master_parks_working.csv (no website on file),Essex,Brightlingsea,General East,yes,listings not scraped,
 Creeksea Place Caravan Park,CM0 8PJ,,,01621 782387,,,,master_parks_working.csv (no website on file),Essex,Burnham-on-Crouch,General East,yes,no website found,
-Elm Farm Caravan Park,CO16 0JE,https://www.hottubhideaways.com/lodges/east-of-england/essex-hideaways/elm-farm-country-park,,,,,,master_parks_working.csv (no website on file),Essex,Thorpe-le-Soken,General East,no,listings not scraped,
+Elm Farm Caravan Park,CO16 0JE,https://www.elmfarmcountrypark.co.uk/,,,,,,master_parks_working.csv (no website on file),Essex,Thorpe-le-Soken,General East,no,listings not scraped,
 Gosfield Lake Resort,CO9 1UD,https://gosfieldlake.campmanager.com,,01787 475043,,,,master_parks_working.csv (no website on file),Essex,Gosfield,General East,no,listings not scraped,
 Grange Farm Park,CO2 8AL,http://www.grangefarmpark.co.uk,,,,,,classify_new_batch.py (not in original reference table),Essex,"Colchester, unparished area",General East,no,no sales found,
 Herbage Country Park,CM9 6RW,,,01245 226947,,,,master_parks_working.csv (no website on file),Essex,Woodham Walter,General East,no,no website found,
@@ -2244,12 +2244,10 @@ Elm Beach Caravan Park,NR30 5HG,,,01493 721630,,,,master_parks_working.csv (no w
 Fritton Lake Country World,NR31 9HA,,,01493 484008,,,,master_parks_working.csv (no website on file),Norfolk,Fritton and St. Olaves,General East,no,no website found,
 Grasmere Caravan Park,NR30 5DH,,,01493 720382,,,,master_parks_working.csv (no website on file),Norfolk,Caister-on-Sea,General East,no,no website found,
 Green Farm Caravan Park,NR29 3NW,,,01493 730440,,,,master_parks_working.csv (no website on file),Norfolk,Ormesby St. Margaret with Scratby,General East,no,no website found,
-Haveringland Hall Park,NR10 4PN,https://hoseasons.co.uk/accom/haveringland-hall-hvhl,,,,,,master_parks_working.csv (no website on file),Norfolk,Haveringland,General East,no,listings not scraped,
 High Sand Creek Caravan Park,NR23 1QF,,,01328 830235,,,,master_parks_working.csv (no website on file),Norfolk,Stiffkey,General East,yes,no website found,
 Little Lakeland Caravan Park,IP20 0EL,,,01986 788646,,,,master_parks_working.csv (no website on file),Norfolk,Wortwell,General East,no,no website found,
 Long Beach Caravan Park,NR29 4JD,,,01493 730023,,,,master_parks_working.csv (no website on file),Norfolk,Winterton-on-Sea,General East,yes,no website found,
 Manor Caravan Park,NR12 0AN,,,01692 652228,,,,master_parks_working.csv (no website on file),Norfolk,Happisburgh,General East,yes,no website found,
-Merryhill Leisure,NR9 5AT,https://www.pitchup.com/campsites/England/East_Anglia/Norfolk/Norwich/merryhill-country-park,,,,,,master_parks_working.csv (no website on file),Norfolk,Honingham,General East,no,listings not scraped,
 Norfolk Broads Caravan Park,NR29 5JB,,,01692 670238,,,,master_parks_working.csv (no website on file),Norfolk,Potter Heigham,General East,no,no website found,
 Pinecones Caravan & Camping,PE31 6WL,,,01485 544224,,,,master_parks_working.csv (no website on file),Norfolk,Dersingham,General East,no,no website found,
 Poplars Caravan and Chalet Park,NR27 9PL,,,01263 512892,,,,master_parks_working.csv (no website on file),Norfolk,Runton,General East,yes,no website found,
@@ -2628,7 +2626,7 @@ Stableford Caravan Park,ST5 5JT,,,,,,,master_parks_working.csv (no website on fi
 Stationfields,B79 7JU,,,,,,,master_parks_working.csv (no website on file),Staffordshire,"Tamworth, unparished area",Central England,no,no website found,
 Sunnybank Mobile Homes Park,ST19 9QH,,,,,,,master_parks_working.csv (no website on file),Staffordshire,"Lapley, Stretton and Wheaton Aston",Central England,no,no website found,
 The Star Caravan and Camping Park,ST10 3DW,,,,,,,master_parks_working.csv (no website on file),Staffordshire,Cotton,Central England,no,no website found,
-Aspen Country Park,IP28 6TT,https://hoseasons.co.uk/accom/aspen-country-park-forn,,,27.0,,,master_parks_working.csv (no website on file),Suffolk,Fornham St. Genevieve,General East,no,listings not scraped,
+Aspen Country Park,IP28 6TT,https://aspenlodgeescape.co.uk/,,,27.0,,,master_parks_working.csv (no website on file),Suffolk,Fornham St. Genevieve,General East,no,listings not scraped,
 Heathland Beach Caravan Park,NR33 7PJ,,,01502 740337,,,,master_parks_working.csv (no website on file),Suffolk,Kessingland,General East,no,no website found,
 Moon and Sixpence Caravan Park,IP12 4PP,,,01473 736650,,,,master_parks_working.csv (no website on file),Suffolk,Martlesham,General East,no,no website found,
 Southwold Caravan Park,IP18 6ND,https://www.southwoldcamping.com,,01502 722486,,,,master_parks_working.csv (no website on file),Suffolk,Southwold,General East,no,listings not scraped,
@@ -3154,7 +3152,6 @@ Upper Carr Caravan Park,YO18 7JP,,,01751 473115,,,,master_parks_working.csv (no 
 Upwood Holiday Park,BD22 9SS,,,01535 644242,,,,master_parks_working.csv (no website on file),Yorkshire,Oxenhope,Yorkshire and Humber,no,no website found,
 Welford Field Caravan Park,YO25 8DF,,,01262 468213,,,,master_parks_working.csv (no website on file),Yorkshire,Atwick,Yorkshire and Humber,no,no website found,
 Whitby Bay Holiday Park,YO22 4JX,,,01947 602664,,,,master_parks_working.csv (no website on file),Yorkshire,Hawsker-cum-Stainsacre,Yorkshire and Humber,no,no website found,
-White Rose Club Ltd,YO60 7QZ,https://www.whiteroseclub.com,,,,,,master_parks_working.csv (no website on file),Yorkshire,Flaxton,Yorkshire and Humber,no,listings not scraped,
 Wold View Holiday Park,YO41 1HU,,,01759 371329,,,,master_parks_working.csv (no website on file),Yorkshire,Stamford Bridge,Yorkshire and Humber,no,no website found,
 Woodcarr Park,DN9 1PN,,,01427 873487,,,,master_parks_working.csv (no website on file),Yorkshire,Belton,Yorkshire and Humber,no,no website found,
 Wrens of Ryedale Touring Park,YO62 7SD,,,01439 771260,,,,master_parks_working.csv (no website on file),Yorkshire,Harome,Yorkshire and Humber,no,no website found,
