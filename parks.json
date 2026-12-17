@@ -59301,7 +59301,7 @@
   {
     "park_name": "Heron Lakes Luxury Lodge Park",
     "postcode": "HU17 9SL",
-    "website": null,
+    "website": "https://www.heron-lakes.co.uk",
     "staticcaravanparks_url": null,
     "telephone": "07578 288446",
     "no_pitches": null,
@@ -59312,7 +59312,7 @@
     "town": "Routh",
     "region": "Yorkshire and Humber",
     "region_fallback_used": "no",
-    "status": "no website found",
+    "status": "listings not scraped",
     "chain": null,
     "Latitude": 53.868507,
     "Longitude": -0.346536
