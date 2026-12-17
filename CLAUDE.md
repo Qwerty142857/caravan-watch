@@ -21,7 +21,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~10.4k rows, list of objects) |
-| `parks.json` / `parks_for_website.csv` | Master parks list (3,339 parks on 17 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
+| `parks.json` / `parks_for_website.csv` | Master parks list (3,254 parks on 17 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug, Sep, Oct 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
 | `build_places.py` | `python build_places.py data.json` – sets each listing's `county`/`region` (park → postcode district → town → county in advert; same outlines as the pages). Run by `website_update.py` |
@@ -402,6 +402,11 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   (HU11 4UL) = Larkham's Cowden Holiday Park - its 16 listings moved to Cowden Holiday Park / HU11 4UD in data.json;
   Boroughbridge Club site name/county fixed. Removed real-but-uncontactable parks include Sunnydene, The Pines at
   Runswick Bay, Stoupe Cross, Highgate Howe, Park Rose Village, Railings, Headlands (list in the owner's sheet).
+- Done: General East (126 checked: 85 removed - 17 duplicates, 20 not found, 25 not holiday parks (mostly residential
+  park-home estates), 23 no website or phone; 41 kept - 6 with a website, 5 with only a booking-site link, 30 phone only).
+  Scratby Caravan Park (NR1 3HN, a Norwich postcode) -> Scratby Hall Caravan Park NR29 3SR with new coordinates;
+  Woodland Leisure Park -> Woodland Holiday Park. Tingdene North Denes Park = North Denes Caravan Park (NR32 1UX).
+  No listings were linked to the removed rows.
 - **Shorewood Leisure** chain (owner, 17 Dec): Top View, North Bay, Witton Castle, Aldbrough, The White House (YO15 3QN),
   Hornsea, plus Percy Wood and Chesterfield (already chain "Shorewood", websites on shorewoodlg.co.uk). Owner's website
   addresses used; names left as they are because listings are linked by name. CHAIN_HOME_OVERRIDES -> shorewoodlg.co.uk.
