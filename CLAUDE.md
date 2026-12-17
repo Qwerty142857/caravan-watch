@@ -21,7 +21,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~10.4k rows, list of objects) |
-| `parks.json` / `parks_for_website.csv` | Master parks list (3,402 parks on 17 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
+| `parks.json` / `parks_for_website.csv` | Master parks list (3,339 parks on 17 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug, Sep, Oct 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
 | `build_places.py` | `python build_places.py data.json` – sets each listing's `county`/`region` (park → postcode district → town → county in advert; same outlines as the pages). Run by `website_update.py` |
@@ -397,6 +397,11 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   postcode fixes) -> apply/apply_region.py (edits parks.json/CSV keeping formats).
 - Done: North East (65 checked: 45 removed, 20 kept - 16 phone only). Also Kingfisher Leisure Park -> Verdant Leisure,
   Beadnell Bay Caravan Park Ltd postcode NE67 5BX -> NE67 5BN (5BX is the Camping & Caravanning Club site).
+- Done: Yorkshire and Humber (109 checked: 63 removed - 15 duplicates, 12 not found, 8 not holiday parks, 3 closed,
+  25 no website or phone; 46 kept, most phone only). Tarn Caravan Park = Partington's "Tarn House"; Cowden Caravan Park
+  (HU11 4UL) = Larkham's Cowden Holiday Park - its 16 listings moved to Cowden Holiday Park / HU11 4UD in data.json;
+  Boroughbridge Club site name/county fixed. Removed real-but-uncontactable parks include Sunnydene, The Pines at
+  Runswick Bay, Stoupe Cross, Highgate Howe, Park Rose Village, Railings, Headlands (list in the owner's sheet).
 - **Shorewood Leisure** chain (owner, 17 Dec): Top View, North Bay, Witton Castle, Aldbrough, The White House (YO15 3QN),
   Hornsea, plus Percy Wood and Chesterfield (already chain "Shorewood", websites on shorewoodlg.co.uk). Owner's website
   addresses used; names left as they are because listings are linked by name. CHAIN_HOME_OVERRIDES -> shorewoodlg.co.uk.
