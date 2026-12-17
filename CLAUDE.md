@@ -21,7 +21,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~10.4k rows, list of objects) |
-| `parks.json` / `parks_for_website.csv` | Master parks list (3,033 parks on 17 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
+| `parks.json` / `parks_for_website.csv` | Master parks list (2,974 parks on 17 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug, Sep, Oct 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
 | `build_places.py` | `python build_places.py data.json` – sets each listing's `county`/`region` (park → postcode district → town → county in advert; same outlines as the pages). Run by `website_update.py` |
@@ -427,6 +427,16 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   Holiday Park (chain Lyons Holiday Parks), Tyddyn Du, Tan-y-Fron, Pant Y Neuadd, Waenfach, Pen Y Garth Lodge Park
   (chain Bala Holiday Parks) and others. Listings relinked: Lyons Winkups Caravan Park (LL22 9EL) -> Lyons Winkups
   Holiday Park LL22 9EN; Sunnyvale -> Sunnyvale Caravan and Lodge site; Lyndale/Mounds listings now linked.
+- Done: Scotland (200 checked - the 197 red parks plus 3 with no region that the map puts in Scotland: 59 removed -
+  34 duplicates or probable duplicates (e.g. Loch Eck/Stratheck Country Park = Stratheck Holiday Park, Crosslaw =
+  Coldingham Bay, Faskally Home Farm = Faskally Woods, Mouswald Lodge Park = Mouswald Caravan Park), 16 not found,
+  6 not holiday parks (residential: Grampian Mobile Homes, Cherrytree, Nivensknowe, Beechtree, Annsmuir, Burnbank),
+  2 closed (Brownmuir, Mossband), 1 with no contact (Headiton Holidays); 141 kept - 24 with a website, 24 with only a
+  booking/directory link, 93 phone only). Renamed to current names: Peterhead Lido -> Marina Bay Holiday Park, Lovat
+  Bridge -> Beauly Holiday Park, Free Church Site -> Portmahomack Caravan Site, Scone Palace -> Scone Camping and
+  Caravanning Club Site, Nether Craig -> Nethercraig Holiday Park (postcode PH11 8HN), Springwood Estate -> Springwood
+  Holiday Park and others; chains added: Argyll Holidays (Hunters Quay, St Catherine's, Springwood), Park Holidays
+  (Turnberry), Wyldecrest (St Cyrus). Seaward Holiday Park now has region Scotland. No listings needed relinking.
 - **Shorewood Leisure** chain (owner, 17 Dec): Top View, North Bay, Witton Castle, Aldbrough, The White House (YO15 3QN),
   Hornsea, plus Percy Wood and Chesterfield (already chain "Shorewood", websites on shorewoodlg.co.uk). Owner's website
   addresses used; names left as they are because listings are linked by name. CHAIN_HOME_OVERRIDES -> shorewoodlg.co.uk.
