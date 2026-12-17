@@ -21,7 +21,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~10.4k rows, list of objects) |
-| `parks.json` / `parks_for_website.csv` | Master parks list (3,251 parks on 17 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
+| `parks.json` / `parks_for_website.csv` | Master parks list (3,122 parks on 17 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug, Sep, Oct 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
 | `build_places.py` | `python build_places.py data.json` – sets each listing's `county`/`region` (park → postcode district → town → county in advert; same outlines as the pages). Run by `website_update.py` |
@@ -411,6 +411,15 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   Haveringland Hall + Merryhill (residential). Owner's websites: Heron Lakes heron-lakes.co.uk, Elm Farm
   elmfarmcountrypark.co.uk, Brightlingsea (Countrywide Park Homes page), Aspen aspenlodgeescape.co.uk, White Rose
   Holiday Park (YO7 3BA) Harrison's park page. Booking-site links are a stop-gap: the owner finds the real site.
+- Done: Central England (238 checked: 129 removed - 29 duplicates, 65 not found, 28 not holiday parks (residential
+  park-home estates, Telford Naturist Park - naturist sites are never listed), 1 closed (Woodend Farm), 6 no website or
+  phone; 109 kept - 10 with a website, 32 with only a booking/directory link, 67 phone only). Renamed to current names:
+  Hopping Farm -> Bakewell Camping and Caravanning Club Site, The Star -> Alton, The Star C&CC Site, Sterretts -> Symonds
+  Yat Caravan Park, Frisby Lakes Lodge Park, Sycamore Lakes Park, Golden Sands Ingoldmells, Sealands Holiday Home Park,
+  Garden City Park, Highfields and The Haven, Poolview, Royal Hill, Gumburn Leisure Park, Peachley Touring, Seaways/
+  Seafields/Mill Hill Caravan Park + Pine Trees (chain Blue Anchor Leisure), Saltmarshe Castle Park (chain Wyldecrest;
+  its 4 listings' canonical_park updated). Postcodes fixed: Hawk Lake SY4 5GE, Long Acres WR11 7RP (new coordinates).
+  Lincolnshire-coast parks sharing a postcode were matched to the listed park with a website before removing.
 - **Shorewood Leisure** chain (owner, 17 Dec): Top View, North Bay, Witton Castle, Aldbrough, The White House (YO15 3QN),
   Hornsea, plus Percy Wood and Chesterfield (already chain "Shorewood", websites on shorewoodlg.co.uk). Owner's website
   addresses used; names left as they are because listings are linked by name. CHAIN_HOME_OVERRIDES -> shorewoodlg.co.uk.
