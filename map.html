@@ -524,6 +524,13 @@
     color: var(--muted);
   }
 
+  .park-card .contact-tag {
+    margin: 6px 0 0;
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--teal);
+  }
+
   .park-card .postcode {
     font-weight: 600;
     letter-spacing: 0.02em;
@@ -1049,6 +1056,7 @@ Promise.all([
         name: p['park_name'],
         postcode: p['postcode'],
         website: p['website'],
+        telephone: p['telephone'],
         lat: lat,
         lng: lon,
       });
@@ -1060,6 +1068,7 @@ Promise.all([
         name: p['park_name'],
         postcode: p['postcode'],
         website: p['website'],
+        telephone: p['telephone'],
         town: p['town'],
         county: p['county'],
         region: p['region'],
@@ -1085,6 +1094,7 @@ Promise.all([
         name: p['park_name'],
         postcode: p['postcode'],
         website: p['website'],
+        telephone: p['telephone'],
         lat: hasCoords ? p['Latitude'] : null,
         lng: hasCoords ? p['Longitude'] : null,
       });
@@ -1321,6 +1331,7 @@ const CHAIN_HOME_OVERRIDES = {
   'Holidays and Horses': 'https://holidaysandhorses.co.uk/',
   'Landscove Coastal Retreats': 'https://landscovecoastalretreats.co.uk/',
   'Somerset Leisure': 'https://somersetleisure.co.uk/',
+  'Shorewood Leisure': 'https://shorewoodlg.co.uk/',
   'South West Holiday Parks': 'https://southwestholidayparks.co.uk/',
 };
 
@@ -1713,11 +1724,19 @@ function drawParkGrid(parks) {
   }
   noMatch.style.display = 'none';
   parks.forEach(p => {
+    // Two kinds of park: those with a website (the card opens it) and
+    // "phone only" parks with no website, whose card opens our park page,
+    // which shows the phone number.
     const a = document.createElement('a');
     a.className = 'park-card' + (p.focus ? ' focus' : '');
-    a.href = p.website;
-    a.target = '_blank';
-    a.rel = 'noopener';
+    const phone = String(p.telephone || '').trim();
+    if (p.website) {
+      a.href = p.website;
+      a.target = '_blank';
+      a.rel = 'noopener';
+    } else {
+      a.href = 'park.html?park=' + encodeURIComponent(p.name) + '&pc=' + encodeURIComponent(p.postcode || '');
+    }
 
     const nameEl = document.createElement('p');
     nameEl.className = 'name';
@@ -1742,6 +1761,12 @@ function drawParkGrid(parks) {
     }
     a.appendChild(nameEl);
     a.appendChild(meta);
+    if (!p.website) {
+      const tag = document.createElement('p');
+      tag.className = 'contact-tag';
+      tag.textContent = phone ? 'Phone only \u00b7 ' + phone : 'No contact details yet';
+      a.appendChild(tag);
+    }
     parkGrid.appendChild(a);
   });
 }

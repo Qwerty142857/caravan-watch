@@ -692,6 +692,9 @@ function render(p) {
     ? '<a href="' + encodeURI(p.website) + '" target="_blank" rel="noopener">' +
       escapeHtml(prettyHost(p.website)) + ' \u2197</a>'
     : none('No website on file'));
+  // Parks come in two kinds: with a website, or "phone only" (no website but a phone number).
+  c += row('Category', p.website ? 'Park with a website'
+    : (phone ? 'Phone only (no website)' : none('No contact details yet')));
   contactRows.innerHTML = c;
 
   // ---- pitch fees ----
