@@ -21,7 +21,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~10.4k rows, list of objects) |
-| `parks.json` / `parks_for_website.csv` | Master parks list (3,447 parks): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
+| `parks.json` / `parks_for_website.csv` | Master parks list (3,402 parks on 17 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug, Sep, Oct 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
 | `build_places.py` | `python build_places.py data.json` – sets each listing's `county`/`region` (park → postcode district → town → county in advert; same outlines as the pages). Run by `website_update.py` |
@@ -382,6 +382,24 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   Parks list now **3,447**; map total **3,367**.
 - Owner's parks check spreadsheet (caravan_parks_check.xlsx: all parks, no-website / shared-postcode flags, possible
   duplicates, manual check list) was made in the same session; scripts in scratch only.
+
+## Red-park clean-up, region by region (from 17 Dec 2026)
+- "Red" parks = no website and no phone in parks.json (1,706 on 16 Dec). Each is searched online, results in the
+  owner's spreadsheet (caravan_parks_check.xlsx, tab "Online checks"). **Owner's rules:** remove a duplicate row (the
+  copy without a website), anything that is not a holiday park (residential park homes, cottages, a petrol station...),
+  parks that can't be found, closed parks, and parks with neither a website nor a phone number. Keep parks with a phone
+  but no website as **"Phone only"**. Only websites confirmed by more than one directory are added; a website seen on one
+  directory only is used just when the park has no phone at all.
+- Site: map.html cards for parks with no website open park.html and show "Phone only · <number>" (or "No contact details
+  yet"); park.html shows a Category row (Park with a website / Phone only). The category is worked out from website and
+  telephone, there is no field for it.
+- Scripts in scratch: research/<region>.tsv (one row per park checked) + optional <region>_extra.json (renames, chain,
+  postcode fixes) -> apply/apply_region.py (edits parks.json/CSV keeping formats).
+- Done: North East (65 checked: 45 removed, 20 kept - 16 phone only). Also Kingfisher Leisure Park -> Verdant Leisure,
+  Beadnell Bay Caravan Park Ltd postcode NE67 5BX -> NE67 5BN (5BX is the Camping & Caravanning Club site).
+- **Shorewood Leisure** chain (owner, 17 Dec): Top View, North Bay, Witton Castle, Aldbrough, The White House (YO15 3QN),
+  Hornsea, plus Percy Wood and Chesterfield (already chain "Shorewood", websites on shorewoodlg.co.uk). Owner's website
+  addresses used; names left as they are because listings are linked by name. CHAIN_HOME_OVERRIDES -> shorewoodlg.co.uk.
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
