@@ -21,7 +21,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~10.4k rows, list of objects) |
-| `parks.json` / `parks_for_website.csv` | Master parks list (3,122 parks on 17 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
+| `parks.json` / `parks_for_website.csv` | Master parks list (3,033 parks on 17 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug, Sep, Oct 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
 | `build_places.py` | `python build_places.py data.json` – sets each listing's `county`/`region` (park → postcode district → town → county in advert; same outlines as the pages). Run by `website_update.py` |
@@ -420,6 +420,13 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   Seafields/Mill Hill Caravan Park + Pine Trees (chain Blue Anchor Leisure), Saltmarshe Castle Park (chain Wyldecrest;
   its 4 listings' canonical_park updated). Postcodes fixed: Hawk Lake SY4 5GE, Long Acres WR11 7RP (new coordinates).
   Lincolnshire-coast parks sharing a postcode were matched to the listed park with a website before removing.
+- Done: North Wales (228 checked: 89 removed - 32 duplicates or probable duplicates, 50 not found (e.g. the five at
+  LL73 8PN, Traeth Bychan), 7 not holiday parks (Pant Mawr LL46 2SS over-50s park homes, holiday-cottage sites such
+  as Natures Point and Cromlech Manor Farm, Moel-Y-Berth cafe, "Private Land"); 139 kept - 18 with a website, 43 with
+  only a booking/directory link, 78 phone only). Renamed to current names: Mounds/Lyndale -> Lyons Mounds/Lyndale
+  Holiday Park (chain Lyons Holiday Parks), Tyddyn Du, Tan-y-Fron, Pant Y Neuadd, Waenfach, Pen Y Garth Lodge Park
+  (chain Bala Holiday Parks) and others. Listings relinked: Lyons Winkups Caravan Park (LL22 9EL) -> Lyons Winkups
+  Holiday Park LL22 9EN; Sunnyvale -> Sunnyvale Caravan and Lodge site; Lyndale/Mounds listings now linked.
 - **Shorewood Leisure** chain (owner, 17 Dec): Top View, North Bay, Witton Castle, Aldbrough, The White House (YO15 3QN),
   Hornsea, plus Percy Wood and Chesterfield (already chain "Shorewood", websites on shorewoodlg.co.uk). Owner's website
   addresses used; names left as they are because listings are linked by name. CHAIN_HOME_OVERRIDES -> shorewoodlg.co.uk.
