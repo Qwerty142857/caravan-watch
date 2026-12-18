@@ -21,7 +21,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~10.4k rows, list of objects) |
-| `parks.json` / `parks_for_website.csv` | Master parks list (2,897 parks on 18 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
+| `parks.json` / `parks_for_website.csv` | Master parks list (2,808 parks on 18 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug, Sep, Oct 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
 | `build_places.py` | `python build_places.py data.json` – sets each listing's `county`/`region` (park → postcode district → town → county in advert; same outlines as the pages). Run by `website_update.py` |
@@ -448,6 +448,17 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   Sandgate Farm -> Sandgate Country Park, Oak Head, Docker Holiday Park, Herdwick Croft Holiday Park (chain Lovat Parks)
   and others; Edenside postcode CA17 4PG. Region North West set on Poulton Plaiz, Sunset Park, Redwell, Crook O'Lune,
   Ings Mill, Glenfield. Listings relinked: Twyn Ghyll Leisure Park's 21 -> canonical_park "Ribble Valley Holiday Park".
+- Done: South West (179 checked - the 171 red parks plus 8 with no region in Cornwall/Somerset/Glos: 89 removed -
+  35 duplicates or probable duplicates (e.g. Priestway = Swanage Coastal Park, Haven Caravan Park DT3 6BQ = Weymouth Bay,
+  Waterside DT3 6PP = Bowleaze Cove, Peppermint Park = Golden Sands, Maribou = Seven Bays Park, Chiverton Park = St Agnes
+  Holiday Park, Newquay View Resort = Newquay Bay Resort), 13 not found, 20 not holiday parks (residential park home
+  estates such as Stour Park, Pinehurst, Rydon Park, Wildwood, St Johns Priory, Golden Sands Hayle, Sun Valley TR9 6RN;
+  the company name Shorefield Ltd; Craig Cahoons Watersports), 5 closed (Lookout, Pentire Haven, The Chase, Sunnybank,
+  Wear Farm), 16 with no website or phone; 90 kept - 16 with a website, 7 with only a booking/directory link, 67 phone
+  only). Trennance Holiday Park renamed Trenance Holiday Park. Region South West set on Hoburne Cotswold Reach (chain
+  Hoburne, its own page), Retreat Caravan Park (Burnham-on-Sea), Fairways Holiday Park. Listings relinked to
+  canonical_park: Springfield Holiday Park -> Springfield Retreat Lodge Park, Juliots Well Lodge Retreat -> Juliots Well
+  Holiday Park, Oxenleaze Farm -> Oxenleaze Farm Caravans, Penmarlam Holiday Park -> Penmarlam Lodge Retreat.
 - **Shorewood Leisure** chain (owner, 17 Dec): Top View, North Bay, Witton Castle, Aldbrough, The White House (YO15 3QN),
   Hornsea, plus Percy Wood and Chesterfield (already chain "Shorewood", websites on shorewoodlg.co.uk). Owner's website
   addresses used; names left as they are because listings are linked by name. CHAIN_HOME_OVERRIDES -> shorewoodlg.co.uk.
