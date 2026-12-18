@@ -34770,6 +34770,25 @@
     "Longitude": 1.196624
   },
   {
+    "park_name": "Westlands Country Park",
+    "postcode": "CT6 7LE",
+    "website": null,
+    "staticcaravanparks_url": null,
+    "telephone": "01273 372605",
+    "no_pitches": null,
+    "pitch_fees": null,
+    "season_pitches_box_found": null,
+    "data_source": "reconciled from raw listings - never in reference/classification data",
+    "county": "Kent",
+    "town": "Herne Bay",
+    "region": "South East",
+    "region_fallback_used": null,
+    "status": "listings",
+    "chain": null,
+    "Latitude": 51.337739,
+    "Longitude": 1.119062
+  },
+  {
     "park_name": "Willow Trees Holiday Park",
     "postcode": "ME12 3QR",
     "website": "https://www.pitchup.com/campsites/England/South_East/Kent/Sheerness/willow-trees-holiday-park",
