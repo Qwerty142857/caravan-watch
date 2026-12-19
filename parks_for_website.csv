@@ -2242,7 +2242,9 @@ Brynrodyn Caravan Park,SY24 5NR,,,0844 5617257,,,,master_parks_working.csv (no w
 Caer Mynydd Caravan Park,LL16 4TL,,,01745 550302,,,,master_parks_working.csv (no website on file),Wales,Llanrhaeadr-yng-Nghinmeirch,North Wales,no,no website found,
 Caethle Farm Caravan Park,LL36 9HS,https://salopleisure.co.uk/caethle-caravan-park,,,,,,master_parks_working.csv (no website on file),Wales,Tywyn,North Wales,no,listings not scraped,
 Cefn Maelan Caravan Park,LL40 2LT,,,01341 423338,,,,master_parks_working.csv (no website on file),Wales,Dolgellau,North Wales,no,no website found,
-The Cliff Caravan Park,LL65 2UR,https://www.angleseycaravanparks.co.uk/caravan_parks/the-cliff-caravan-park/,,,,,,master_parks_working.csv (no website on file),Isle of Anglesey,Trearddur,North Wales,,listings not scraped,Anglesey Caravan Parks
+The Cliff Caravan Park,LL65 2UR,https://www.angleseycaravanparks.co.uk/caravan_parks/the-cliff-caravan-park/,,07763 165779,,,,master_parks_working.csv (no website on file),Isle of Anglesey,Trearddur,North Wales,,listings not scraped,Anglesey Caravan Parks
+The Cliff Touring Park,LL65 2UR,https://www.angleseycaravanparks.co.uk/caravan_parks/the-cliff-touring-park/,,07763 165779,,,,"Anglesey Caravan Parks website (owner, 19 Dec 2026)",Isle of Anglesey,Trearddur,North Wales,,listings not scraped,Anglesey Caravan Parks
+Porthdafarch South Caravan Park,LL65 2LS,https://www.angleseycaravanparks.co.uk/caravan_parks/porthdafarch-south-caravan-park/,,01407 860634,,,,"Anglesey Caravan Parks website (owner, 19 Dec 2026)",Isle of Anglesey,Holyhead,North Wales,,listings not scraped,Anglesey Caravan Parks
 Craig Y Mor Caravan Park,LL22 8HG,https://yourparks.co.uk/park/craig-y-mor,,,,,,master_parks_working.csv (no website on file),Wales,Llanddulas and Rhyd-y-Foel,North Wales,no,listings not scraped,
 Cringoed Holiday Park,SY19 7DR,,,01650 521237,,,,master_parks_working.csv (no website on file),Wales,Llanbrynmair,North Wales,no,no website found,
 Cross Park Holiday Park,SA68 0RN,,,01834 811244,,,,master_parks_working.csv (no website on file),Wales,East Williamston,South Wales,no,no website found,

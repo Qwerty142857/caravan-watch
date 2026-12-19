@@ -21,7 +21,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~10.4k rows, list of objects) |
-| `parks.json` / `parks_for_website.csv` | Master parks list (2,632 parks on 19 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
+| `parks.json` / `parks_for_website.csv` | Master parks list (2,634 parks on 19 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug, Sep, Oct 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
 | `build_places.py` | `python build_places.py data.json` – sets each listing's `county`/`region` (park → postcode district → town → county in advert; same outlines as the pages). Run by `website_update.py` |
@@ -493,7 +493,14 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
 - **Anglesey Caravan Parks** chain (owner, 19 Dec): The Cliff Caravan Park LL65 2UR (was "Cliff Caravan Park",
   no region) and Valley of the Rocks Caravan Park LL65 2LL (phone 01407 765787 from one directory), each linked to its
   page on angleseycaravanparks.co.uk; chain home added to map.html CHAIN_HOME_OVERRIDES. The group also runs
-  Porthdafarch South and The Cliff Touring Park, which are not in our list yet (no postcode found).
+  Porthdafarch South and The Cliff Touring Park - both added later the same day (below).
+- Anglesey Caravan Parks, part 2 (19 Dec): added The Cliff Touring Park (LL65 2UR, next to The Cliff, seasonal
+  touring, 07763 165779) and Porthdafarch South Caravan Park (LL65 2LS, sales 01407 860634; position from the
+  group site's map). The Cliff phone 07763 165779. data.json: 2 homes added BY HAND from
+  angleseycaravanparks.co.uk/for-sale/ (Willerby Avonmore 3 bed GBP45,000; Pemberton Abingdon 2024 38x12 GBP60,000,
+  both at The Cliff; a sold Willerby Winchester left out). The scraper does not read this site yet: the next monthly
+  data.json will drop them unless the site is added to the reader's SITES (cards are a JS slider; text in img alt
+  and the card caption "Price: ...").
 - **Shorewood Leisure** chain (owner, 17 Dec): Top View, North Bay, Witton Castle, Aldbrough, The White House (YO15 3QN),
   Hornsea, plus Percy Wood and Chesterfield (already chain "Shorewood", websites on shorewoodlg.co.uk). Owner's website
   addresses used; names left as they are because listings are linked by name. CHAIN_HOME_OVERRIDES -> shorewoodlg.co.uk.
