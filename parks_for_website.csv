@@ -2242,7 +2242,7 @@ Brynrodyn Caravan Park,SY24 5NR,,,0844 5617257,,,,master_parks_working.csv (no w
 Caer Mynydd Caravan Park,LL16 4TL,,,01745 550302,,,,master_parks_working.csv (no website on file),Wales,Llanrhaeadr-yng-Nghinmeirch,North Wales,no,no website found,
 Caethle Farm Caravan Park,LL36 9HS,https://salopleisure.co.uk/caethle-caravan-park,,,,,,master_parks_working.csv (no website on file),Wales,Tywyn,North Wales,no,listings not scraped,
 Cefn Maelan Caravan Park,LL40 2LT,,,01341 423338,,,,master_parks_working.csv (no website on file),Wales,Dolgellau,North Wales,no,no website found,
-Cliff Caravan Park,LL65 2UR,,,,,,,master_parks_working.csv (no website on file),Wales,,,,no website found,
+The Cliff Caravan Park,LL65 2UR,https://www.angleseycaravanparks.co.uk/caravan_parks/the-cliff-caravan-park/,,,,,,master_parks_working.csv (no website on file),Isle of Anglesey,Trearddur,North Wales,,listings not scraped,Anglesey Caravan Parks
 Craig Y Mor Caravan Park,LL22 8HG,https://yourparks.co.uk/park/craig-y-mor,,,,,,master_parks_working.csv (no website on file),Wales,Llanddulas and Rhyd-y-Foel,North Wales,no,listings not scraped,
 Cringoed Holiday Park,SY19 7DR,,,01650 521237,,,,master_parks_working.csv (no website on file),Wales,Llanbrynmair,North Wales,no,no website found,
 Cross Park Holiday Park,SA68 0RN,,,01834 811244,,,,master_parks_working.csv (no website on file),Wales,East Williamston,South Wales,no,no website found,
@@ -2439,7 +2439,7 @@ Tyn Don,LL53 7LG,https://yourparks.co.uk/park/tyn-don-caravan-park,,,,,,master_p
 Tynllwyn Caravan and Camping Park,LL36 9RD,,,01654 710370,,,,master_parks_working.csv (no website on file),Wales,Bryn-crug,North Wales,no,no website found,
 Tytandderwen Caravan Park,LL23 7EP,,,07950 663124,,,,master_parks_working.csv (no website on file),Wales,Llangywer,North Wales,no,no website found,
 Vaenol Farm Caravan Park,LL36 9HS,https://www.pitchup.com/campsites/Wales/North-Wales/Gwynedd/Tywyn/vaenol-farm-caravan-park,,,,,,master_parks_working.csv (no website on file),Wales,Tywyn,North Wales,no,listings not scraped,
-Valley Of Rocks Caravan Park,LL65 2LL,https://park4night.com/en/place/505140,,,,,,master_parks_working.csv (no website on file),Wales,Holyhead,North Wales,no,listings not scraped,
+Valley of the Rocks Caravan Park,LL65 2LL,https://www.angleseycaravanparks.co.uk/caravan_parks/valley-of-the-rocks-caravan-park/,,01407 765787,,,,master_parks_working.csv (no website on file),Wales,Holyhead,North Wales,no,listings not scraped,Anglesey Caravan Parks
 Vanner Caravan and Camping Site,LL40 2HE,,,01341 422854,,,,master_parks_working.csv (no website on file),Wales,Llanelltyd,North Wales,no,no website found,
 Waenfach Caravan Park,LL36 9SB,https://www.waenfach.com,,01654 711052,,,,master_parks_working.csv (no website on file),Wales,Llanegryn,North Wales,no,listings not scraped,
 Walton Court Caravan and Camping Site,LD8 2PY,,,01544 350259,,,,master_parks_working.csv (no website on file),Wales,Old Radnor,South Wales,no,no website found,

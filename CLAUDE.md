@@ -490,6 +490,10 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   Park, The Skerries Holiday Park. Bryansford postcode BT33 0BT. Chain Milne Holiday Parks (milneholidayparks.com) on
   Mourneview, Shanlieve, Cranfield Bay, Silvercove. Note the map leaves out Northern Ireland (BT postcodes) on purpose.
   All regions have now had their red parks checked.
+- **Anglesey Caravan Parks** chain (owner, 19 Dec): The Cliff Caravan Park LL65 2UR (was "Cliff Caravan Park",
+  no region) and Valley of the Rocks Caravan Park LL65 2LL (phone 01407 765787 from one directory), each linked to its
+  page on angleseycaravanparks.co.uk; chain home added to map.html CHAIN_HOME_OVERRIDES. The group also runs
+  Porthdafarch South and The Cliff Touring Park, which are not in our list yet (no postcode found).
 - **Shorewood Leisure** chain (owner, 17 Dec): Top View, North Bay, Witton Castle, Aldbrough, The White House (YO15 3QN),
   Hornsea, plus Percy Wood and Chesterfield (already chain "Shorewood", websites on shorewoodlg.co.uk). Owner's website
   addresses used; names left as they are because listings are linked by name. CHAIN_HOME_OVERRIDES -> shorewoodlg.co.uk.
