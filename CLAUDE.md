@@ -21,7 +21,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~10.4k rows, list of objects) |
-| `parks.json` / `parks_for_website.csv` | Master parks list (2,634 parks on 19 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
+| `parks.json` / `parks_for_website.csv` | Master parks list (2,632 parks on 19 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug, Sep, Oct 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
 | `build_places.py` | `python build_places.py data.json` – sets each listing's `county`/`region` (park → postcode district → town → county in advert; same outlines as the pages). Run by `website_update.py` |
@@ -481,7 +481,7 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   Troedrhiwgam Caravan Park kept (no website or phone, but a caravan for sale there) with its myholidaycaravan link.
   Not yet done: 3 no-region parks with county "Wales" that are really North Wales (Kingsley LL22 7PR, Woodlands Hall
   LL15 2AN, Cliff Caravan Park LL65 2UR). Kingsley and Woodlands Hall look like second copies of the Lyons parks
-  already listed; Cliff Caravan Park has no contact details. Troedrhiwgam later given phone 07947 355867 by the owner
+  already listed - both removed 19 Dec at the owner's request; Cliff Caravan Park is now The Cliff (Anglesey Caravan Parks). Troedrhiwgam later given phone 07947 355867 by the owner
   (now phone only).
 - Done: Northern Ireland (52 red parks checked: 19 removed - 6 duplicates (e.g. Hayes = Causeway Coast Holiday Park,
   Loch Side = Loughside, Kirkistown = Cloughey, Mill and Walkers = Dunroamin), 10 not found, 2 not holiday parks (Lough
