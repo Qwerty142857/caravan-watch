@@ -132038,9 +132038,9 @@
     "date_scraped": "2026-12-01",
     "listing_url": "https://www.myholidaycaravan.co.uk/uk-sites/northumberland/golden-sands-holiday-park/AD17567",
     "is_twin": "False",
-    "canonical_park": "Golden Sands Holiday Park",
-    "county": "Lincolnshire",
-    "region": "Central England"
+    "canonical_park": "Golden Sands Holiday Park Northumberland",
+    "county": "Northumberland",
+    "region": "North East"
   },
   {
     "name": "Willerby, Mistral",
@@ -132061,9 +132061,9 @@
     "date_scraped": "2026-12-01",
     "listing_url": "https://www.myholidaycaravan.co.uk/uk-sites/northumberland/golden-sands-holiday-park/AD16702",
     "is_twin": "False",
-    "canonical_park": "Golden Sands Holiday Park",
-    "county": "Lincolnshire",
-    "region": "Central England"
+    "canonical_park": "Golden Sands Holiday Park Northumberland",
+    "county": "Northumberland",
+    "region": "North East"
   },
   {
     "name": "Atlas, Chorus",
@@ -132084,9 +132084,9 @@
     "date_scraped": "2026-12-01",
     "listing_url": "https://www.myholidaycaravan.co.uk/uk-sites/northumberland/golden-sands-holiday-park/AD17569",
     "is_twin": "False",
-    "canonical_park": "Golden Sands Holiday Park",
-    "county": "Lincolnshire",
-    "region": "Central England"
+    "canonical_park": "Golden Sands Holiday Park Northumberland",
+    "county": "Northumberland",
+    "region": "North East"
   },
   {
     "name": "Willerby, Ashford",
@@ -132107,9 +132107,9 @@
     "date_scraped": "2026-12-01",
     "listing_url": "https://www.myholidaycaravan.co.uk/uk-sites/northumberland/golden-sands-holiday-park/AD17568",
     "is_twin": "False",
-    "canonical_park": "Golden Sands Holiday Park",
-    "county": "Lincolnshire",
-    "region": "Central England"
+    "canonical_park": "Golden Sands Holiday Park Northumberland",
+    "county": "Northumberland",
+    "region": "North East"
   },
   {
     "name": "Willerby, Malton",
@@ -158157,7 +158157,7 @@
     "year_assumed": null,
     "location": "Riverside Warkworth, Warkworth, Northumberland",
     "park": "Riverside Warkworth",
-    "postcode": "NE65 9AD",
+    "postcode": "NE65 0UD",
     "availability": "For Sale",
     "property_type": null,
     "price_display": "£19,995",
