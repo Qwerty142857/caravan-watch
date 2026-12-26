@@ -505,6 +505,16 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   Hornsea, plus Percy Wood and Chesterfield (already chain "Shorewood", websites on shorewoodlg.co.uk). Owner's website
   addresses used; names left as they are because listings are linked by name. CHAIN_HOME_OVERRIDES -> shorewoodlg.co.uk.
 
+## Before the end-of-December run (26 Dec 2026)
+- The scraper names files by the date it finishes, so November's run (29 Nov-2 Dec) was labelled Dec_2026, the same as
+  December's. Owner asked for it to be renamed Nov_2026 (on the stick). `sources_check.py` also finds "last month" by
+  skipping files with the current label, so without the rename it would have skipped November.
+- Sent `get_ready_for_december.zip`: `get_ready_for_december.py` (renames November's files without overwriting; checks file
+  versions, extra_sites programs, Python add-ons; saves `ready_check.txt`) + current parks_for_website.csv (597,053
+  bytes, 2,632 parks; the 15 Dec zip had 3,448). No scraper code changed since 15 Dec.
+- After the run check: park_name_aliases.csv may still point to parks renamed/removed 16-19 Dec (never sent here; ask for
+  it); McCarthy's "Castle View"; the 2 Anglesey Caravan Parks homes (not scraped, re-add by hand if still for sale).
+
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
   no-year "new" listings) – owner to decide.
