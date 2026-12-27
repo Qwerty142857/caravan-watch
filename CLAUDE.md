@@ -22,7 +22,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~10.4k rows, list of objects) |
 | `parks.json` / `parks_for_website.csv` | Master parks list (2,632 parks on 19 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
-| `history/` | Condensed monthly archive (Aug, Sep, Oct 2026 so far) + `months.json` summary |
+| `history/` | Condensed monthly archive (Aug to Dec 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
 | `build_places.py` | `python build_places.py data.json` – sets each listing's `county`/`region` (park → postcode district → town → county in advert; same outlines as the pages). Run by `website_update.py` |
 | `build_postcodes.py`, `build_towns.py`, `build_county_map.py` | One-off builders for the map data files |
@@ -521,6 +521,29 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   phone 01670 860256. data.json: 4 MHC Golden Sands NE61 5LF listings (location says Northumberland) relinked from
   Haven's Lincolnshire Golden Sands; Riverside's Parklink listing moved to NE65 0UD. "Clifftop and Stone Close"
   (NE68 7XY, 2 Parklink listings, no chain) is still a duplicate row of Clifftop Holiday Park.
+
+## End-of-December run (26-27 Dec 2026)
+- Owner's run: 16,184 raw -> 10,100. John Fowler and Ladram Bay gave 0 (both sites rebuilt) and myholidayparks (new page layout)
+  had no makes/sizes. All three were re-read from here (addresses allowed on the environment) with the new
+  `redesigned_sites_scraper.py` (functions `scrape_john_fowler`, `scrape_ladram_bay`, `scrape_myholidayparks`; sent to the owner
+  for `extra_sites\`): 69, 15 and 713 homes. **Not wired into `combined_full_scraper.py` yet** - needs the owner's copy of that
+  file; it should replace those three entries in `get_scrapers()` before the January run.
+- `data.json` was built here from the owner's combined CSV by a scratch script, not `website_update.py` (postcodes: live data by
+  link / site+park, then the parks list). Copies: `final_check` (rebuilt sources_check.py) plus a same-home-on-two-listing-sites pass:
+  about 520 more removed. Result **9,618** listings, 96.1% with postcode; history month 2026-12 added with a note.
+- Rows corrected or left out by checking the sites: Countrywide Park Homes (all were put at Brightlingsea; its residential homes
+  dropped, 5 holiday homes put at Alder, Fir View, Amroth Castle); Butlins (Minehead -> Lakeside TA24 5SH, Skegness PE25 1NJ; repeats
+  dropped); Andrewshayes (makes/models/years were wrong); Brookside "SOON!" price; Leisure Resorts "from" prices; open-day/offers pages;
+  bespoke lodges with no maker. Caravan4you's Willerby Brookwood 2021 at GBP3,100 shown as P.O.A. (looks like GBP31,000).
+- myholidayparks pages give map positions and its park pages a postcode: this showed Westlands Country Park is at **Annan DG12 6RS**, not
+  Kent CT6 7LE (parks list and its 10 listings fixed; its phone 01273 372605 is still the dealer's), its "Golden Sands" homes are at Dawlish
+  (not Mablethorpe) and its "Golden Beach" homes at Sea Palling (not Ingoldmells). Seven parks not on our list got postcodes: Alder
+  NR28 0RA, Coastview Shaldon TQ14 0BG, Highfield Fisheries FY6 9DG, The Meadows PE31 7LA, Lagganhouse KA26 0LL, Middlemuir KA5 5NR,
+  Kippford Bay DG5 4LF.
+- The 2 Anglesey Caravan Parks homes were still for sale on 27 Dec and carried over by hand (again needed next month).
+- Before January: 17 more park websites found by the run are in its `new_websites_to_add.csv`; the readers for Butlins, Andrewshayes and
+  Countrywide need the fixes above built in; Parklink stops at 100 pages/1,200 homes ("there may be more"). Updated
+  park_name_aliases.csv sent. The general reader's model names still pick up advert words ("ALL-IN PRICE", "MANAGERS SPECIAL").
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
