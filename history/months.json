@@ -1,5 +1,18 @@
 [
   {
+    "month": "2026-12",
+    "label": "December 2026",
+    "file": "history/listings_2026-12.csv",
+    "listings": 9675,
+    "parks": 968,
+    "sites": 185,
+    "median_price": 46995,
+    "average_age": 5.5,
+    "with_postcode": 96.4,
+    "file_kb": 1543,
+    "note": "Scraped 26 and 27 December. The parks' own websites are used first, with listing websites as a back-up, and copies between the two are now matched much better – so there are fewer listings than November mainly because fewer caravans are counted twice."
+  },
+  {
     "month": "2026-11",
     "label": "November 2026",
     "file": "history/listings_2026-11.csv",
