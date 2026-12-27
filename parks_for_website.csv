@@ -1576,7 +1576,7 @@ Lyons Moelfre View Holiday Park,LL43 2AQ,,,,,,,reconciled from raw listings - ne
 Woodcock Caravan Park,WV16 6BN,,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Delamere Lakes,CW8 2JL,https://www.parklink.uk,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Finlake Resort and Spa,TQ13 0EJ,https://www.parklink.uk,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
-Golden Sands Holiday Park Northumberland,NE61 5LF,https://www.parklink.uk,,,,,,reconciled from raw listings - never in reference/classification data,Northumberland,Cresswell,North East,,listings,
+Golden Sands Holiday Park Northumberland,NE61 5LF,https://www.northumbrianleisure.co.uk/our-parks/golden-sands/,,01670 860256,,,,reconciled from raw listings - never in reference/classification data,Northumberland,Cresswell,North East,,listings,Northumbrian Leisure
 Clifftop and Stone Close,NE68 7XY,https://www.parklink.uk,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Caerwys View Holiday Home Park,CH7 5AD,,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Haystax Holiday Park,DH8 9BY,https://www.parklink.uk,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
@@ -1592,7 +1592,7 @@ Wilberfoss Holiday Park,YO41 5PF,https://www.parklink.uk,,,,,,reconciled from ra
 Coastal Kippford Holiday Park,DG5 4LF,https://www.parklink.uk,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Heathergate Boutique Holiday Park,NE46 2NN,https://inspireleisure.com/,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,Inspire Leisure
 Palm Beach Holiday Park,PE31 7AR,https://palmbeachparkheacham.co.uk/,,,,,,reconciled from raw listings - never in reference/classification data,Norfolk,,,,listings,Amber Leisure
-Riverside Warkworth,NE65 9AD,https://www.parklink.uk,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
+Riverside Warkworth,NE65 0UD,https://www.northumbrianleisure.co.uk/our-parks/riverside/,,01670 860256,,,,reconciled from raw listings - never in reference/classification data,Northumberland,Warkworth,North East,no,listings,Northumbrian Leisure
 The Foxhunter Park,CT12 4JG,https://www.parklink.uk,,,340.0,,,reconciled from raw listings - never in reference/classification data,,,South East,,listings,
 Retreat Caravan Park,TA8 2ES,https://www.retreatcaravanpark.co.uk,,01278 795006,,,,reconciled from raw listings - never in reference/classification data,Somerset,,South West,,listings,
 Gold Coast Holiday Park,NR27 9PX,http://www.goldcoasthazelbury.co.uk,,,,,,reconciled from raw listings - never in reference/classification data,Norfolk,,,,listings,Gold Coast Hazelbury
@@ -2221,7 +2221,7 @@ Sunnyside Park,BN25 2QW,,,01323 892825,,,,master_parks_working.csv (no website o
 The Willows Caravan Park,PO20 3SU,,,01243 543124,,,,master_parks_working.csv (no website on file),Sussex,Aldingbourne,South East,no,no website found,Island Meadow
 Walnut Tree Caravan Park,PO20 8NB,https://www.pitchup.com/campsites/England/South_East/West_Sussex/Chichester/walnut-tree,,,180.0,,,master_parks_working.csv (no website on file),Sussex,West Wittering,South East,no,listings not scraped,
 Coatham Caravan Park,TS10 5AJ,,,07845 944839,,,,master_parks_working.csv (no website on file),Redcar and Cleveland,"Redcar and Cleveland, unparished area",North East,yes,no website found,
-Sandhaven Caravan Park,NE33 2NL,,,01670 860256,,,,master_parks_working.csv (no website on file),Tyne And Wear,"South Tyneside, unparished area",North East,no,no website found,
+Sandhaven Holiday Park,NE33 2NL,https://www.northumbrianleisure.co.uk/our-parks/sandhaven/,,01670 860256,,,,master_parks_working.csv (no website on file),Tyne And Wear,"South Tyneside, unparished area",North East,no,listings not scraped,Northumbrian Leisure
 Clai Mawr Caravan Park,LL75 8DX,https://www.pitchup.com/campsites/Wales/North-Wales/Isle_of_Anglesey/Pentraeth/clai-mawr-caravan-park,,,,,,master_parks_working.csv (no website on file),Wales,Pentraeth,North Wales,no,listings not scraped,
 Maerdy Mawr Caravan Park,LL21 9SD,https://yourparks.co.uk/park/maerdy-mawr-caravan-park,,,,,,master_parks_working.csv (no website on file),Wales,Gwyddelwern,North Wales,no,listings not scraped,
 Afon Brenig Caravan Park,LL21 9TU,https://www.caravansitefinder.co.uk/parks/view/1999-afon-brenig-caravan-park,,,,,,master_parks_working.csv (no website on file),Wales,Cerrigydrudion,North Wales,no,listings not scraped,

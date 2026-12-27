@@ -514,6 +514,13 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   bytes, 2,632 parks; the 15 Dec zip had 3,448). No scraper code changed since 15 Dec.
 - After the run check: park_name_aliases.csv may still point to parks renamed/removed 16-19 Dec (never sent here; ask for
   it); McCarthy's "Castle View"; the 2 Anglesey Caravan Parks homes (not scraped, re-add by hand if still for sale).
+- **Northumbrian Leisure** (owner, 26 Dec): the group runs 5 parks (northumbrianleisure.co.uk) but only Clifftop and
+  Glororum had the chain. Golden Sands Holiday Park Northumberland (NE61 5LF), Riverside Warkworth (postcode NE65 9AD ->
+  NE65 0UD, the riverside site by Warkworth; county/town/region/coordinates added) and Sandhaven Caravan Park -> Sandhaven
+  Holiday Park (NE33 2NL kept: owner's NE33 2HL was terminated in 2001) now have the chain, the group's park pages and
+  phone 01670 860256. data.json: 4 MHC Golden Sands NE61 5LF listings (location says Northumberland) relinked from
+  Haven's Lincolnshire Golden Sands; Riverside's Parklink listing moved to NE65 0UD. "Clifftop and Stone Close"
+  (NE68 7XY, 2 Parklink listings, no chain) is still a duplicate row of Clifftop Holiday Park.
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
