@@ -545,6 +545,24 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   Countrywide need the fixes above built in; Parklink stops at 100 pages/1,200 homes ("there may be more"). Updated
   park_name_aliases.csv sent. The general reader's model names still pick up advert words ("ALL-IN PRICE", "MANAGERS SPECIAL").
 
+## New readers for the park websites found by the December run (27 Dec 2026)
+- `extra_sites\new_sites_scraper.py` (sent to the owner; borrows helpers from `redesigned_sites_scraper.py`; `SITES` dict, one function per site;
+  `py extra_sites\new_sites_scraper.py <key>` tests one): Heron Lakes, Sandgreen, Retreat (Burnham), Willowbank, Castle View (Harlech), Normans Bay,
+  Park Cliffe, Westlands, Hurley Riverside, Creebridge, Brookside, Andrewshayes, Butlins, Countrywide (holiday homes only), Northumbrian Leisure
+  (no prices published -> P.O.A.), Mouswald, Boutique Resorts (Fishguard Bay, Maesmawr, Cenarth Falls; only lodges whose maker is given) and Tempo Leisure.
+  **Still to be connected in `combined_full_scraper.py`** (owner's copy needed), with the three redesigned-site readers. Tempo is a sales agent: put
+  it in `BACKUP_SOURCES` and only use it for parks whose own website isn't read (nearly all its adverts were copies).
+- Andrewshayes refuses this cloud environment (403); its reader was tested on a saved page and its December rows kept from the owner's run.
+  Creebridge marks all five of its homes "Out of stock", so none are listed.
+- Not readable (visitor check or refused; don't try to get round): South West Holiday Parks, Gorselands, Highfield, Smytham, North Lakes. No homes shown:
+  Freshwater Beach, Skelwith (mailing list only). Whitehill is a caravan dealer in Northern Ireland, not the Devon park (wrong website on our list). Leisure Resorts
+  gives "from" prices only.
+- data.json 9,618 -> **9,675** (6,819 from parks/operators/dealers, 2,856 from listing sites). Listing-site homes kept: Parkdean ~1,270; park's own site read
+  but home not on it ~1,240; own site not readable ~240; no website or park not recognised ~120.
+- The two Castle View parks were mixed up: castleviewpark.co.uk is Castle View Holiday Park, Harlech (LL46 2UG); Castle View Caravan Park LA6 1FE is
+  McCarthy's (mccarthyparks.co.uk). Caravan4you's Bay View / Beetham / Silverdale adverts are Holgates parks. Westlands' website and phone filled in.
+- cove.co.uk says Haven has managed Seal Bay since September 2026: its homes may move to Haven's website.
+
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
   no-year "new" listings) – owner to decide.

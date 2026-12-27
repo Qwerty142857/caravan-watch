@@ -82,7 +82,7 @@ Cardigan Bay Holiday Park,SA43 3LW,https://www.johnfowlerholidays.com,https://ww
 Cardigan View Holiday Park,LL49 9YA,https://www.haven.com,https://www.staticcaravanparks.co.uk/parks/somerset/country-view-caravan-park,01934 627595,,,False,original 643-park reference table,Gwynedd,Porthmadog,North Wales,yes,listings,Haven
 Carlton Meres,IP17 2QP,https://www.parkholidays.com,https://www.staticcaravanparks.co.uk/parks/suffolk/carlton-meres-country-park,,,,False,original 643-park reference table,Suffolk,Kelsale cum Carlton,General East,no,listings,Park Holidays
 Carmarthen Bay Holiday Park,SA17 5HQ,https://www.parkdeanresorts.co.uk/location/wales/carmarthen-bay/,https://www.staticcaravanparks.co.uk/parks/wales/carmarthen-bay-holiday-park,01267267511,,,True,original 643-park reference table,Carmarthenshire,St. Ishmael,South Wales,yes,listings,Parkdean
-Castle View Caravan Park,LA6 1FE,https://www.castleviewpark.co.uk,https://www.staticcaravanparks.co.uk/parks/lancashire/castle-view-caravan-park,,,,False,original 643-park reference table,Lancashire,Over Kellet,North West,no,listings,
+Castle View Caravan Park,LA6 1FE,https://mccarthyparks.co.uk,https://www.staticcaravanparks.co.uk/parks/lancashire/castle-view-caravan-park,,,,False,original 643-park reference table,Lancashire,Over Kellet,North West,no,listings,
 Causey Hill,NE46 2JN,http://www.causeyhillpark.co.uk/about-us,https://www.staticcaravanparks.co.uk/parks/northumberland/causey-hill-caravan-park,01434 602 834,,,False,original 643-park reference table,Northumberland,Hexham,North East,no,listings,Daly Parks
 Cayton Bay Holiday Park,YO11 3NJ,http://www.parkdeanresorts.co.uk,https://www.staticcaravanparks.co.uk/parks/yorkshire/cayton-bay-holiday-park,01723 583 111,,,True,original 643-park reference table,North Yorkshire,Cayton,Yorkshire and Humber,no,listings,Parkdean
 Cenarth Falls Resort,SA38 9JS,https://www.cenarthfalls.co.uk,https://www.staticcaravanparks.co.uk/parks/wales/cenarth-falls-holiday-park,01239 710 345,,,False,original 643-park reference table,Ceredigion,Beulah,South Wales,no,listings,
@@ -982,7 +982,7 @@ Linnhe Lochside Holidays,PH33 7NL,https://www.linnhe-lochside-holidays.co.uk,htt
 Loch Awe Holiday Park,PA35 1HT,https://www.lochaweholidaypark.co.uk,https://www.staticcaravanparks.co.uk/parks/scotland/loch-awe-holiday-park,01866 822 666,,,,master_parks_working.csv (Confirmed - ukparks.com directory),Argyll and Bute,Argyll and Bute,Scotland,no,blocked,
 Lossiemouth Bay Caravan Park,IV31 6NW,https://www.parkholidays.com,https://www.staticcaravanparks.co.uk/parks/scotland/lossiemouth-bay-caravan-park,01343813980,,,,master_parks_working.csv (Confirmed - part of existing scraper coverage),Moray,Moray,Scotland,no,enquire,Park Holidays
 Maryport Caravan Site,DG9 9RD,https://www.maryportholidaypark.co.uk,https://www.staticcaravanparks.co.uk/parks/scotland/maryport-caravan-site,01776840359,,,,master_parks_working.csv (Website found - sale relevance unconfirmed),Dumfries and Galloway,Dumfries and Galloway,Scotland,no,blocked,
-Mouswald Caravan Park,DG1 4JS,https://bordercaravans.co.uk,https://www.staticcaravanparks.co.uk/parks/scotland/mouswald-caravan-park,01387 830 226,,,,master_parks_working.csv (Confirmed - multi-park operator),Dumfries and Galloway,Dumfries and Galloway,Scotland,no,no sales found,Border Caravans
+Mouswald Caravan Park,DG1 4JS,https://mouswaldpark.co.uk,https://www.staticcaravanparks.co.uk/parks/scotland/mouswald-caravan-park,01387 830 226,,,,master_parks_working.csv (Confirmed - multi-park operator),Dumfries and Galloway,Dumfries and Galloway,Scotland,no,listings,Border Caravans
 Muirkirk Caravan Park,KA18 3QQ,https://www.borderleisureparks.co.uk,https://www.staticcaravanparks.co.uk/parks/scotland/muirkirk-caravan-park,01290 661 915,,,,master_parks_working.csv (Confirmed - multi-park operator),East Ayrshire,East Ayrshire,Scotland,no,listings not scraped,
 Riverside Caravan Park,FK14 7LX,https://bordercaravans.co.uk,https://www.staticcaravanparks.co.uk/parks/scotland/riverside-caravan-park,01259 742 896,,,,master_parks_working.csv (Confirmed - multi-park operator),Clackmannanshire,Clackmannanshire,Scotland,no,listings,Border Caravans
 Rosneath Castle Caravan Park,G84 0QS,https://www.rosneathcastle.co.uk,https://www.staticcaravanparks.co.uk/parks/scotland/rosneath-castle-caravan-park,01436 831 208,,,,master_parks_working.csv (Confirmed - ukparks.com directory),Argyll and Bute,Argyll and Bute,Scotland,no,enquire,
@@ -1620,7 +1620,7 @@ Green Meadow Premier Leisure Park,SA3 1LU,https://www.premierleisureparks.com,,0
 Brixham,TQ5 9EP,https://www.brixhamholidaypark.co.uk,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Loch Ness Highland Lodges,IV63 7YE,https://www.parklink.uk,,,,,,reconciled from raw listings - never in reference/classification data,,,,,listings,
 Shaw Hall Holiday Park,L40 8HJ,https://hill-brothers.com/parks/shaw-hall/,,,,,,reconciled from raw listings - never in reference/classification data,Lancashire,,,,listings,Hill Brothers
-Hurley Riverside Park,SL6 5NE,,,01628 824493,,,,master_parks_working.csv (no website on file),Berkshire,Hurley,South East,no,no website found,
+Hurley Riverside Park,SL6 5NE,https://hurleyriversidepark.co.uk,,01628 824493,,,,master_parks_working.csv (no website on file),Berkshire,Hurley,South East,no,listings,
 Racecourse Marina,SL4 5HT,https://tingdeneboating.com,,01753 851501,,,,master_parks_working.csv (no website on file),Berkshire,"Windsor and Maidenhead, unparished area",South East,no,listings not scraped,
 Emberton Country Park,MK46 5FJ,https://www.milton-keynes.gov.uk/embertoncountrypark,,01234 711575,,,,master_parks_working.csv (no website on file),Buckinghamshire,Emberton,South East,no,listings not scraped,
 Harleyford Estate,SL7 2DX,https://justlodges.com/holiday-lodge-and-log-cabin-parks/harleyford-estate,,,,,,master_parks_working.csv (no website on file),Buckinghamshire,Great Marlow,South East,no,listings not scraped,
@@ -1725,7 +1725,7 @@ Sandgate Country Park,LA11 7LD,,,01539 558272,,,,master_parks_working.csv (no we
 Seacroft Caravan Park,LA12 0RJ,https://www.seacroftpark.co.uk,,01539 823659,,,,master_parks_working.csv (no website on file),Cumbria,Aldingham,North West,yes,listings not scraped,
 Setmabanning Caravan Park,CA12 4TT,,,01768 779229,,,,master_parks_working.csv (no website on file),Cumbria,St John's Castlerigg and Wythburn,North West,no,no website found,
 Silecroft Holiday Park,LA18 4NX,,,01229 772659,,,,master_parks_working.csv (no website on file),Cumbria,Whicham,North West,no,no website found,
-Skelwith Fold Caravan Park,LA22 0HX,,,015394 32277,,,,master_parks_working.csv (no website on file),Cumbria,Skelwith,North West,no,no website found,
+Skelwith Fold Caravan Park,LA22 0HX,https://skelwith.com,,015394 32277,,,,master_parks_working.csv (no website on file),Cumbria,Skelwith,North West,no,no website found,
 South End Caravan Park,LA14 3YQ,,,01229 472823,,,,master_parks_working.csv (no website on file),Cumbria,Barrow,North West,yes,no website found,
 Spring Lea Holiday Centre,CA15 6QF,https://springlea.co.uk,,01900 881331,,,,master_parks_working.csv (no website on file),Cumbria,Allonby,North West,no,listings not scraped,
 Strawberry Gardens Caravan Park,LA22 0LR,https://thegreatbritainguide.com/place/strawberry-gardens/,,,,,,master_parks_working.csv (no website on file),Cumbria,Claife,North West,no,listings not scraped,
@@ -1803,7 +1803,7 @@ Southsea Leisure Park,PO4 9TB,https://www.southsealeisurepark.com,,,,,,classify_
 Saltmarshe Castle Park,HR7 4PN,https://wyldecrestholidayparks.co.uk,,,,,,master_parks_working.csv (no website on file),Herefordshire,Edvin Loach and Saltmarshe,Central England,no,listings not scraped,Wyldecrest Holiday Parks
 Symonds Yat Caravan Park,HR9 6BY,,,01600 890886,,,,master_parks_working.csv (no website on file),Herefordshire,Goodrich,Central England,no,no website found,
 Dobbs Weir Caravan Park,EN11 0AS,https://www.visitleevalley.org.uk/lee-valley-caravan-park-dobbs-weir,,03000 030 619,,,,master_parks_working.csv (no website on file),Hertfordshire,"Broxbourne, unparished area",General East,no,listings not scraped,
-Westlands Country Park,DG12 6RS,,,01273 372605,,,,reconciled from raw listings - never in reference/classification data,Dumfries and Galloway,Annan,Scotland,,listings,
+Westlands Country Park,DG12 6RS,https://www.westlands.co.uk,,01461 800370,,,,reconciled from raw listings - never in reference/classification data,Dumfries and Galloway,Annan,Scotland,,listings,
 Fairway Holiday Park,PO36 9PS,,,01983 403462,,,,master_parks_working.csv (no website on file),Isle Of Wight,Sandown,South East,no,no website found,
 Hazel Grove Farm,PO33 4BD,https://www.pitchup.com/campsites/England/South_East/Isle_Of_Wight/Ryde/retro-staycations,,,,,,master_parks_working.csv (no website on file),Isle Of Wight,Havenstreet and Ashey,South East,no,listings not scraped,
 Kite Hill Farm Caravan Park,PO33 4LE,,,01983 883261,,,,master_parks_working.csv (no website on file),Isle Of Wight,Fishbourne,South East,no,no website found,
@@ -2026,7 +2026,7 @@ Clachtoll Caravan Park,IV27 4JD,,,01571 855377,,,,master_parks_working.csv (no w
 Clyde Valley Holiday Park,ML11 9JW,,,01555 663951,,,,master_parks_working.csv (no website on file),Scotland,South Lanarkshire,Scotland,no,no website found,
 Cooper Angus Park,KA27 8QP,https://watermans.co.uk/?p=7482,,,,,,master_parks_working.csv (no website on file),Scotland,North Ayrshire,Scotland,yes,listings not scraped,
 Coulmore Bay Caravan Park,IV1 3XB,https://pitchup.com/en-us/campsites/Scotland/Scotland/Highlands/Inverness/coulmore-bay-caravan-park,,,,,,master_parks_working.csv (no website on file),Scotland,Highland,Scotland,no,listings not scraped,
-Creebridge Caravan Park,DG8 6AJ,,,01671 402324,,,,reconciled from raw listings - never in reference/classification data,Scotland,Dumfries and Galloway,Scotland,no,listings,
+Creebridge Caravan Park,DG8 6AJ,https://creebridgecaravanpark.co.uk,,01671 402324,,,,reconciled from raw listings - never in reference/classification data,Scotland,Dumfries and Galloway,Scotland,no,listings,
 Creetown Caravan Park,DG8 7HU,,,01671 820377,,,,master_parks_working.csv (no website on file),Scotland,Dumfries and Galloway,Scotland,no,no website found,
 Cressfield Caravan Park,DG11 3DR,,,01576 300702,,,,master_parks_working.csv (no website on file),Scotland,Dumfries and Galloway,Scotland,no,no website found,
 Crosbie Towers Caravan Park,KA23 9PH,,,01294 823028,,,,master_parks_working.csv (no website on file),Scotland,North Ayrshire,Scotland,no,no website found,

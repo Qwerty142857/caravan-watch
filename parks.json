@@ -1579,7 +1579,7 @@
   {
     "park_name": "Castle View Caravan Park",
     "postcode": "LA6 1FE",
-    "website": "https://www.castleviewpark.co.uk",
+    "website": "https://mccarthyparks.co.uk",
     "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/lancashire/castle-view-caravan-park",
     "telephone": null,
     "no_pitches": null,
@@ -18679,7 +18679,7 @@
   {
     "park_name": "Mouswald Caravan Park",
     "postcode": "DG1 4JS",
-    "website": "https://bordercaravans.co.uk",
+    "website": "https://mouswaldpark.co.uk",
     "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/scotland/mouswald-caravan-park",
     "telephone": "01387 830 226",
     "no_pitches": null,
@@ -18690,7 +18690,7 @@
     "town": "Dumfries and Galloway",
     "region": "Scotland",
     "region_fallback_used": "no",
-    "status": "no sales found",
+    "status": "listings",
     "chain": "Border Caravans",
     "Latitude": 55.050939,
     "Longitude": -3.468813
@@ -30801,7 +30801,7 @@
   {
     "park_name": "Hurley Riverside Park",
     "postcode": "SL6 5NE",
-    "website": null,
+    "website": "https://hurleyriversidepark.co.uk",
     "staticcaravanparks_url": null,
     "telephone": "01628 824493",
     "no_pitches": null,
@@ -30812,7 +30812,7 @@
     "town": "Hurley",
     "region": "South East",
     "region_fallback_used": "no",
-    "status": "no website found",
+    "status": "listings",
     "chain": null,
     "Latitude": 51.548612,
     "Longitude": -0.816918
@@ -32796,7 +32796,7 @@
   {
     "park_name": "Skelwith Fold Caravan Park",
     "postcode": "LA22 0HX",
-    "website": null,
+    "website": "https://skelwith.com",
     "staticcaravanparks_url": null,
     "telephone": "015394 32277",
     "no_pitches": null,
@@ -34715,9 +34715,9 @@
   {
     "park_name": "Westlands Country Park",
     "postcode": "DG12 6RS",
-    "website": null,
+    "website": "https://www.westlands.co.uk",
     "staticcaravanparks_url": null,
-    "telephone": "01273 372605",
+    "telephone": "01461 800370",
     "no_pitches": null,
     "pitch_fees": null,
     "season_pitches_box_found": null,
@@ -38515,7 +38515,7 @@
   {
     "park_name": "Creebridge Caravan Park",
     "postcode": "DG8 6AJ",
-    "website": null,
+    "website": "https://creebridgecaravanpark.co.uk",
     "staticcaravanparks_url": null,
     "telephone": "01671 402324",
     "no_pitches": null,

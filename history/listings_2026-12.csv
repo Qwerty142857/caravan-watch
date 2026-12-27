@@ -254,6 +254,7 @@ Willerby,New Holland,,40ft x 20ft,3,2026,,145000,Aldbrough Leisure Park,Aldbroug
 Pathfinder,Summit,,,,,,199999,Alder Country Park,Alder Country Park,NR28 0RA,,Countrywide Park Homes,,,Static Caravan
 Pathfinder,Thorverton,,,,,,175000,Alder Country Park,Alder Country Park,NR28 0RA,,Countrywide Park Homes,,,Static Caravan
 Pathfinder,Tuscany,,,2,2021,,150000,Alder Country Park,Alder Country Park,NR28 0RA,,Countrywide Park Homes,,,Static Caravan
+Prestige,Dryft,,,,,,235000,Alder Country Park,Alder Country Park,NR28 0RA,,Countrywide Park Homes,,,Static Caravan
 ABI,Beverley,ABI BEVERLEY 2019,39ft x 12ft,2,2019,,42500,Allensford Holiday Park,Allensford Holiday Park,DH8 9BA,,Meridian Parks,,,
 ABI,Coworth,ABI Coworth 2020,41ft x 13ft,2,2020,,29500,Allensford Holiday Park,Allensford Holiday Park,DH8 9BA,,Meridian Parks,,,
 ABI,Oakley,ABI Oakley 2017,32ft x 12ft,2,2017,,24995,Allensford Holiday Park,Allensford Holiday Park,DH8 9BA,,Meridian Parks,,,
@@ -324,7 +325,7 @@ Willerby,Lymington,Willerby Lymington Static Caravan - 4 Bedroom,35ft x 12ft,4,2
 Willerby,Midhurst,Willerby Midhurst Static Caravan - 2 Bedroom,,2,2024,,49995,Amble Links Coastal Retreat & Holiday Park,Amble Links Coastal Retreat & Holiday Park,NE65 0SD,"Amble Links Coastal Retreat & Holiday Park, Amble, Northumberland",Parklink,,For Sale,
 Willerby,Vacation,,28ft x 10ft,2,2014,,19995,Amble Links Holiday Park,Amble Links Holiday Park,NE65 0SD,,Harvey Longsons,,,
 Regal,Hemsworth,2022 Regal Hemsworth,,2,2022,,119995,Amroth Castle Holiday Park,Amroth Castle Holiday Park,SA67 8NN,"Amroth Castle Holiday Park, Amroth , Pembrokeshire",Myholidayparks,,,
-Willerby,Bermuda,,,,,,24995,Amroth Castle Holiday Park,Amroth Castle Holiday Park,SA67 8NN,,Countrywide Park Homes,,,Static Caravan
+Willerby,Bermuda,,,,,,24995,Amroth Castle Holiday Park,Amroth Castle Holiday Park,,,Countrywide Park Homes,,,Static Caravan
 Carnaby,Oakdale,,28ft x 12ft,2,2023,,29500,Andrewshayes Holiday Park,Andrewshayes Holiday Park,EX13 7DY,,Andrewshayes Holiday Park,,,Static Caravan
 Carnaby,Oakdale,,32ft x 12ft,2,2022,,44000,Andrewshayes Holiday Park,Andrewshayes Holiday Park,EX13 7DY,,Andrewshayes Holiday Park,,,Static Caravan
 Carnaby,Silverdale,,36ft x 12ft,2,2026,,67500,Andrewshayes Holiday Park,Andrewshayes Holiday Park,EX13 7DY,,Andrewshayes Holiday Park,,,Static Caravan
@@ -506,19 +507,13 @@ Willerby,The Pier,"Willerby, The Pier",28ft x 12ft,2,2017,,33495,Barmston Beach 
 Cambrian,Hartfield,The Hartfield by Cambrian,40ft x 20ft,3,,,119995,Bath Mill Lodge Retreat,Bath Mill Lodge Retreat,BA2 9JF,,Darwin Escapes,Y,,Static Caravan/Lodge
 Homeseeker,Mill,The Mill by Homeseeker,40ft x 20ft,2,,,119995,Bath Mill Lodge Retreat,Bath Mill Lodge Retreat,BA2 9JF,,Darwin Escapes,Y,,Static Caravan/Lodge
 ABI,Blenheim,,39ft x 12ft,2,,,55000,Bay View,Bay View,LA5 9TN,,Holgates,,,
-ABI,Keswick,,28ft x 12ft,2,,,55000,Bay View,Bay View,LA5 9TN,,Holgates,,,
-ABI,Windermere,,40ft x 12ft,2,,,75000,Bay View,Bay View,LA5 9TN,,Holgates,,,
-Atlas,Heritage,,38ft x 12ft,2,,,65000,Bay View,Bay View,LA5 9TN,,Holgates,,,
-Atlas,Image,,41ft x 12ft,2,,,75000,Bay View,Bay View,LA5 9TN,,Holgates,,,
-Swift,Margaux,,38ft x 12ft,2,,,79953,Bay View,Bay View,LA5 9TN,,Holgates,,,
+ABI,Keswick,,28ft x 12ft,2,2027,,55000,Bay View,Bay View,LA5 9TN,,Holgates,,,
+ABI,Windermere,,40ft x 12ft,2,2024,,75000,Bay View,Bay View,LA5 9TN,,Holgates,,,
+Atlas,Heritage,,38ft x 12ft,2,2021,,65000,Bay View,Bay View,LA5 9TN,,Holgates,,,
+Atlas,Image,,41ft x 12ft,2,2023,,75000,Bay View,Bay View,LA5 9TN,,Holgates,,,
+Swift,Margaux,,38ft x 12ft,2,2026,,79953,Bay View,Bay View,LA5 9TN,,Holgates,,,
 Victory,Festival,,35ft x 12ft,2,,,59950,Bay View,Bay View,LA5 9TN,,Holgates,,,
-Willerby,Buxton,,40ft x 12ft,2,,,95000,Bay View,Bay View,LA5 9TN,,Holgates,,,
-ABI,Keswick,ABI Keswick 2027,28ft x 12ft,2,2027,,59950,Bay View Holiday Park,Bay View Holiday Park,,"Bay View Holiday Park, Carnforth, Lancashire",Caravan4you,,,
-ABI,Windermere,ABI Windermere 2024,40ft x 12ft,2,2024,,77500,Bay View Holiday Park,Bay View Holiday Park,,"Bay View Holiday Park, Carnforth, Lancashire",Caravan4you,,,
-Atlas,Heritage,Atlas Heritage 2021,38ft x 12ft,2,2021,,65000,Bay View Holiday Park,Bay View Holiday Park,,"Bay View Holiday Park, Carnforth, Lancashire",Caravan4you,,,
-Atlas,Image,Atlas Image 2023,41ft x 12ft,2,2023,,75000,Bay View Holiday Park,Bay View Holiday Park,,"Bay View Holiday Park, Carnforth, Lancashire",Caravan4you,,,
-Swift,Margaux,Swift Margaux 2026,38ft x 12ft,2,2026,,79950,Bay View Holiday Park,Bay View Holiday Park,,"Bay View Holiday Park, Carnforth, Lancashire",Caravan4you,,,
-Willerby,Buxton,Willerby Buxton 2026,40ft x 12ft,2,2026,,99950,Bay View Holiday Park,Bay View Holiday Park,,"Bay View Holiday Park, Carnforth, Lancashire",Caravan4you,,,
+Willerby,Buxton,,40ft x 12ft,2,2026,,95000,Bay View,Bay View,LA5 9TN,,Holgates,,,
 Willerby,Sierra,,38ft x 12ft,3,,,35000,Beach Bank Caravan Park,Beach Bank Caravan Park,CT21 4NE,,Beach Bank Caravan Park,,,Static Caravan
 ABI,Beaumont,,,2,,,135000,Beacon Fell View Holiday Park,Beacon Fell View Holiday Park,PR3 2TF,,Hill Brothers,,,Lodge
 ABI,Chelsea,,,2,,,69995,Beacon Fell View Holiday Park,Beacon Fell View Holiday Park,PR3 2TF,,Hill Brothers,,,Lodge
@@ -588,9 +583,9 @@ Atlas,Ruby,Atlas Ruby Static Caravan - 2 Bedroom,35ft x 12ft,2,2003,,18950,Beest
 Willerby,Rio Premier,Willerby Rio Premier Static Caravan - 2 Bedroom,33ft x 12ft,2,2016,,38950,Beeston Regis Holiday Park,Beeston Regis Holiday Park,NR27 9QZ,"Beeston Regis Holiday Park, Sheringham, Norfolk",Parklink,,For Sale,
 ABI,Ambleside,,40ft x 13ft,2,,,54950,Beetham,Beetham,LA7 7BS,,Holgates,,,
 ABI,Beverley,ABI Beverley Lodge,39ft x 12ft,2,,,89950,Beetham,Beetham,LA7 7BS,,Holgates,,,
-ABI,Keswick,,36ft x 12ft,2,,,38000,Beetham,Beetham,LA7 7BS,,Holgates,,,
-ABI,Oakley,,36ft x 12ft,2,,,32500,Beetham,Beetham,LA7 7BS,,Holgates,,,
-ABI,Sunningdale,,37ft x 12ft,2,,,33500,Beetham,Beetham,LA7 7BS,,Holgates,,,
+ABI,Keswick,,36ft x 12ft,2,2022,,38000,Beetham,Beetham,LA7 7BS,,Holgates,,,
+ABI,Oakley,,36ft x 12ft,2,2015,,32500,Beetham,Beetham,LA7 7BS,,Holgates,,,
+ABI,Sunningdale,,37ft x 12ft,2,2015,,33500,Beetham,Beetham,LA7 7BS,,Holgates,,,
 Swift,Ardennes,,28ft x 12ft,2,,,28500,Beetham,Beetham,LA7 7BS,,Holgates,,,
 Willerby,Ashford,,35ft x 12ft,2,2026,,39995,Belford,Belford,,,Ideal Caravans,,,
 ABI,Trieste,ABI Trieste 2021,36ft x 12ft,2,2021,,36995,Belle Aire Holiday Park,Belle Aire Holiday Park,NR29 4HZ,,The Family Parks Group,,,
@@ -692,6 +687,7 @@ Willerby,Grasmere,"Willerby, Grasmere",35ft x 12ft,3,2021,,36995,Bideford Bay Ho
 Willerby,Grasmere,"Willerby, Grasmere",35ft x 12ft,3,2020,,40495,Bideford Bay Holiday Park,Bideford Bay Holiday Park,EX39 5DU,"Bideford Bay Holiday Park, Devon",My Holiday Caravan - Bideford Bay Holiday Park,,,
 Willerby,Mistral,"Willerby, Mistral",35ft x 12ft,3,2019,,38495,Bideford Bay Holiday Park,Bideford Bay Holiday Park,EX39 5DU,"Bideford Bay Holiday Park, Devon",My Holiday Caravan - Bideford Bay Holiday Park,,,
 Willerby,Rio,"Willerby, Rio",35ft x 12ft,2,2009,,19995,Bideford Bay Holiday Park,Bideford Bay Holiday Park,EX39 5DU,"Bideford Bay Holiday Park, Devon",My Holiday Caravan - Bideford Bay Holiday Park,,,
+Willerby,Portland,,,2,,,89950,Bigland Hall Caravan Park,Bigland Hall Caravan Park,LA12 8PJ,,Tempo Leisure,,,Lodge
 ABI,St David,"ABI, St David",36ft x 12ft,2,,,33995,Billing Aquadrome,Billing Aquadrome,NN3 9DA,"Billing Aquadrome, Northamptonshire",My Holiday Caravan - Billing Aquadrome,,,
 ABI,Sunscape,,36ft x 12ft,2,2015,,34995,Billing Aquadrome,Billing Aquadrome,NN3 9DA,,Meadow Bay Villages,,,
 ABI,Triese,"ABI, Triese",36ft x 12ft,3,2024,,44995,Billing Aquadrome,Billing Aquadrome,NN3 9DA,"Billing Aquadrome, Northamptonshire",My Holiday Caravan - Billing Aquadrome,,,
@@ -845,8 +841,6 @@ Swift,Bordeaux,,38ft x 12ft,2,2022,,46495,Bockenfield Country Park,Bockenfield C
 Victory,Baywood,,38ft x 12ft,2,2022,,39995,Bockenfield Country Park,Bockenfield Country Park,NE65 9QJ,"Bockenfield Country Park, Northumberland",Wyldecrest Holiday Parks,,,Static Caravan
 Willerby,Horsham,Willerby Horsham 2024,40ft x 20ft,3,2024,,129995,Bodmin,Bodmin,PL30 5JJ,"Bodmin, Cornwall",Park Holidays,Y,New,Lodge
 Willerby,Horsham,Willerby Horsham 2024,40ft x 20ft,2,2024,,129995,Bodmin,Bodmin,PL30 5JJ,"Bodmin, Cornwall",Park Holidays,Y,New,Lodge
-Willerby,Horsham,Willerby Horsham 2024 (Lodge),40ft x 20ft,2,2024,,129995,Bodmin Holiday Park,Bodmin Holiday Park,PL30 5JJ,"Bodmin Holiday Park, Bodmin, Cornwall",Myholidayparks,Y,,Lodge
-Willerby,Horsham,Willerby Horsham 2024 (Lodge),40ft x 20ft,3,2024,,129995,Bodmin Holiday Park,Bodmin Holiday Park,PL30 5JJ,"Bodmin Holiday Park, Bodmin, Cornwall",Myholidayparks,Y,,Lodge
 Jubilee,Bumblebee CL,2019 Jubilee Bumblebee CL,32ft x 12ft,2,2019,,31985,Borders Hideaway Holiday Home Park,Borders Hideaway Holiday Home Park,HR3 5SG,,Hillandale Caravan Parks,,,
 Jubilee,Butterfly,2021 Jubilee Butterfly,38ft x 12ft,2,2021,,43290,Borders Hideaway Holiday Home Park,Borders Hideaway Holiday Home Park,HR3 5SG,,Hillandale Caravan Parks,,,
 Jubilee,Queen Bee,2021 Jubilee Queen Bee,38ft x 12ft,2,2021,,51980,Borders Hideaway Holiday Home Park,Borders Hideaway Holiday Home Park,HR3 5SG,,Hillandale Caravan Parks,,,
@@ -1042,12 +1036,13 @@ Sunseeker,Spirit,"Sunseeker, Spirit",39ft x 12ft,2,2023,,84995,Brooklyn Holiday 
 Tingdene,Woodland Lodge,,40ft x 20ft,2,2010,,59995,Brooklyn Holiday Park,Brooklyn Holiday Park,PR9 8BU,,Harvey Longsons,Y,,Lodge
 Victory,Ashberry,Victory Ashberry 2025,36ft x 12ft,2,2025,,69995,Brooklyn Holiday Park,Brooklyn Holiday Park,PR9 8BU,,Harrison Holidays,,,
 Willerby,Portland,Willerby Portland 2024,40ft x 16ft,2,2024,,149995,Brooklyn Holiday Park,Brooklyn Holiday Park,PR9 8BU,,Harrison Holidays,Y,,
-Atlas,Festival,,28ft x 10ft,2,2026,,32500,Brookside Holiday Camp Limited,Brookside Holiday Camp Limited,BN17 7QE,,Brookside Holiday Camp Limited,,,Static Caravan
-Delta,Bromley,Delta Bromley 2022,35ft x 10ft,3,2022,,25000,Brookside Holiday Camp Limited,Brookside Holiday Camp Limited,BN17 7QE,"Brookside Holiday Camp Limited, Littlehampton, West Sussex",Caravan4you,,,
-Delta,Nordstar,,21ft x 10ft,1,2008,,,Brookside Holiday Camp Limited,Brookside Holiday Camp Limited,BN17 7QE,,Brookside Holiday Camp Limited,,Pre-Owned,Static Caravan
-Delta,Nordstar,,21ft x 10ft,1,2008,,4500,Brookside Holiday Camp Limited,Brookside Holiday Camp Limited,BN17 7QE,,Brookside Holiday Camp Limited,,Pre-Owned,Static Caravan
-Delta,Nordstar,,21ft x 10ft,1,2008,,5000,Brookside Holiday Camp Limited,Brookside Holiday Camp Limited,BN17 7QE,,Brookside Holiday Camp Limited,,Pre-Owned,Static Caravan
-Europa,Cypress,,26ft x 10ft,2,2026,,22500,Brookside Holiday Camp Limited,Brookside Holiday Camp Limited,BN17 7QE,,Brookside Holiday Camp Limited,,Pre-Owned,Static Caravan
+Atlas,Festival,,28ft x 10ft,2,2026,,32500,Brookside Holiday Camp Limited,Brookside Holiday Camp Limited,BN17 7QE,,Brookside,,,Static Caravan
+Delta,Bromley,,21ft x 10ft,1,2016,,6500,Brookside Holiday Camp Limited,Brookside Holiday Camp Limited,BN17 7QE,,Brookside,,,Static Caravan
+Delta,Bromley,,35ft x 10ft,3,2022,,25000,Brookside Holiday Camp Limited,Brookside Holiday Camp Limited,BN17 7QE,,Brookside,,,Static Caravan
+Delta,Nordstar,,21ft x 10ft,1,2008,,,Brookside Holiday Camp Limited,Brookside Holiday Camp Limited,BN17 7QE,,Brookside,,,Static Caravan
+Delta,Nordstar,,21ft x 10ft,1,2008,,4500,Brookside Holiday Camp Limited,Brookside Holiday Camp Limited,BN17 7QE,,Brookside,,,Static Caravan
+Delta,Nordstar,,21ft x 10ft,1,2008,,5000,Brookside Holiday Camp Limited,Brookside Holiday Camp Limited,BN17 7QE,,Brookside,,,Static Caravan
+Europa,Cypress,,26ft x 10ft,2,2026,,22500,Brookside Holiday Camp Limited,Brookside Holiday Camp Limited,BN17 7QE,,Brookside,,,Static Caravan
 Europa,Cypress,Europa Cypress 2026,35ft x 10ft,3,2026,,25000,Brookside Holiday Camp Limited,Brookside Holiday Camp Limited,BN17 7QE,"Brookside Holiday Camp Limited, Littlehampton, West Sussex",Caravan4you,,,
 Swift,Snowdonia,2022 Swift Snowdonia,35ft x 12ft,2,2022,,,Bryn Awel Caravan Park (Pentraeth),Bryn Awel Caravan Park (Pentraeth),,,Lloyds Caravans,,New,
 ABI,Brisbane,"ABI, Brisbane",38ft x 12ft,3,2006,,21495,Brynowen Holiday Park,Brynowen Holiday Park,SY24 5LS,"Brynowen Holiday Park, West Wales",My Holiday Caravan - Brynowen Holiday Park,,,
@@ -1093,7 +1088,6 @@ ABI,Summer Breeze,ABI Summer Breeze 2014,,2,2014,,29995,Brynteg Holiday Park,Bry
 ABI,Ticehurst,ABI Ticehurst 2023,,2,2023,,89995,Brynteg Holiday Park,Brynteg Holiday Park,LL55 4RF,"Brynteg Holiday Park, Caernarfon, Snowdonia",Myholidayparks,,,
 Willerby,Boston,Willerby Boston 2024,,3,2024,,229995,Brynteg Holiday Park,Brynteg Holiday Park,LL55 4RF,"Brynteg Holiday Park, Caernarfon, Snowdonia",Myholidayparks,,,
 Willerby,Lamberhurst,Willerby Lamberhurst 2023,,2,2023,,79995,Brynteg Holiday Park,Brynteg Holiday Park,LL55 4RF,"Brynteg Holiday Park, Caernarfon, Snowdonia",Myholidayparks,,,
-Willerby,Malton,Willerby Malton 2022,,3,2022,,59995,Brynteg Holiday Park,Brynteg Holiday Park,LL55 4RF,"Brynteg Holiday Park, Caernarfon, Snowdonia",Myholidayparks,,,
 Willerby,Midhurst,Willerby Midhurst 2024,,2,2024,,59995,Brynteg Holiday Park,Brynteg Holiday Park,LL55 4RF,"Brynteg Holiday Park, Caernarfon, Snowdonia",Myholidayparks,,,
 Prestige,Navigator,,40ft x 16ft,,2019,,176000,Buck Yeats Lodge Park,Buck Yeats Lodge Park,LA12 8AT,,Buck Yeats Lodge Park,Y,Pre-Owned,Static Caravan
 ABI,Roecliffe,ABI Roecliffe - 2021,39ft x 12ft,2,2021,,49995,Bude,Bude,EX23 9EE,,Away Resorts,,,
@@ -1182,9 +1176,9 @@ ABI,Kielder,,41ft x 20ft,2,,,189995,Burtree Lakes Holiday Home & Touring Park,Bu
 ABI,Roecliffe,ABI  ROECLIFFE,38ft x 12ft,2,,,58000,Burtree Lakes Holiday Home & Touring Park,Burtree Lakes Holiday Home & Touring Park,DL8 1LB,,Meridian Parks,,,
 ABI,Wimbledon,,38ft x 12ft,2,,,44995,Burtree Lakes Holiday Home & Touring Park,Burtree Lakes Holiday Home & Touring Park,DL8 1LB,,Meridian Parks,,,
 Willerby,Sierra,,38ft x 12ft,2,,,35000,Burtree Lakes Holiday Home & Touring Park,Burtree Lakes Holiday Home & Touring Park,DL8 1LB,,Meridian Parks,,,
-ABI,Horizon,,36ft x 12ft,3,2023,,40670,Butlins Lakeside Caravan Park,Butlins Lakeside Caravan Park,TA24 5SH,,Butlins,,,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2023,,40670,Butlins Lakeside Caravan Park,Butlins Lakeside Caravan Park,TA24 5SH,,Butlins,,,Static Caravan
 Atlas,Mirage,,,3,2024,,56575,Butlins Lakeside Caravan Park,Butlins Lakeside Caravan Park,TA24 5SH,,Butlins,,,Static Caravan
-Willerby,Linwood,,39ft x 12ft,4,2019,,35372,Butlins Lakeside Caravan Park,Butlins Lakeside Caravan Park,TA24 5SH,,Butlins,,,Static Caravan
+Willerby,Linwood,,39ft x 12ft,3,2019,,35372,Butlins Lakeside Caravan Park,Butlins Lakeside Caravan Park,TA24 5SH,,Butlins,,,Static Caravan
 Willerby,Rio Gold,,35ft x 12ft,3,2014,,19995,Butlins Lakeside Caravan Park,Butlins Lakeside Caravan Park,TA24 5SH,,Butlins,,,Static Caravan
 Willerby,Rio Gold,,37ft x 12ft,3,2019,,34732,Butlins Lakeside Caravan Park,Butlins Lakeside Caravan Park,TA24 5SH,,Butlins,,,Static Caravan
 Willerby,Salsa,,35ft x 12ft,3,2012,,19995,Butlins Lakeside Caravan Park,Butlins Lakeside Caravan Park,TA24 5SH,,Butlins,,,Static Caravan
@@ -1194,19 +1188,15 @@ Willerby,Seasons,,37ft x 12ft,3,,,28323,Butlins Lakeside Caravan Park,Butlins La
 Willerby,Seasons,,37ft x 12ft,3,2022,,39950,Butlins Lakeside Caravan Park,Butlins Lakeside Caravan Park,TA24 5SH,,Butlins,,,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2016,,19495,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2014,,24995,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
-ABI,Sunningdale,,,2,2018,,29995,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
+ABI,Sunningdale,,,3,2018,,29995,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
 Swift,Bordeaux,"Swift, Bordeaux Platinum luxury Deluxe",40ft x 12ft,3,2021,,37000,Butlins Skegness,Butlins Skegness,PE25 1NJ,"Butlins Skegness, Lincolnshire",My Holiday Caravan - Butlins Skegness,,,
-Swift,Bordeaux,,38ft x 12ft,3,,,67421,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
 Swift,Morlaix,,,3,2026,,69995,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
 Victory,Arlington,,40ft x 14ft,3,2026,,79995,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
 Victory,Ashberry,,,3,2026,,59995,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
-Victory,Kahlo,,44ft x 14ft,,2024,,109995,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
-Willerby,Ellerton,,35ft x 12ft,,2024,,44995,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
-Willerby,Grassmere,,35ft x 12ft,3,2022,,36995,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
-Willerby,Linwood,,37ft x 12ft,3,2023,,51421,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
+Victory,Kahlo,,44ft x 14ft,3,2024,,109995,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
+Willerby,Ellerton,,35ft x 12ft,3,2024,,44995,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
 Willerby,Seasons,,,3,2022,,34995,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
 Willerby,Seasons,,35ft x 12ft,3,2021,,39995,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
-Willerby,Vogue Classique,,43ft x 13ft,3,2024,,95901,Butlins Skegness,Butlins Skegness,PE25 1NJ,,Butlins,,,Static Caravan
 Atlas,Ruby,Atlas Ruby 2 bed with Large Wrap around decking,,2,,,26950,Butterflowers Holiday Park,Butterflowers Holiday Park,LA18 4HB,,Leisure Parks Ltd,,,
 ABI,Ambleside Premier,,40ft x 14ft,2,2026,,87995,Caister-on-Sea Holiday Park,Caister Holiday Park,NR30 5NQ,"Caister-on-Sea Holiday Park, Caister-on-Sea",Haven,,New,Static Caravan
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,88995,Caister-on-Sea Holiday Park,Caister Holiday Park,NR30 5NQ,"Caister-on-Sea Holiday Park, Caister-on-Sea",Haven,,Pre-order,Static Caravan
@@ -1441,7 +1431,6 @@ Willerby,Sheraton,2022 Willerby Sheraton,40ft x 13ft,2,2022,,74995,Castle Howard
 ABI,Ambleside,,,2,,,59995,Castle View Holiday Park,Castle View Caravan Park,LA6 1FE,,McCarthy Caravan Parks,,,
 ABI,Sunningdale,,,3,,,39995,Castle View Holiday Park,Castle View Caravan Park,LA6 1FE,,McCarthy Caravan Parks,,,
 ABI,Trieste,,,2,2027,,26995,Castle View Holiday Park,Castle View Caravan Park,LA6 1FE,,McCarthy Caravan Parks,,,
-Atlas,Powys,,36ft x 12ft,2,,,37995,Castle View Caravan Park,Castle View Caravan Park,LA6 1FE,,Castle View Caravan Park,,Pre-Owned,Static Caravan
 Delta,Ascot,,30ft x 12ft,2,,,26995,Castle View Holiday Park,Castle View Caravan Park,LA6 1FE,,McCarthy Caravan Parks,,,
 Delta,Saffron Deluxe,,32ft x 12ft,2,2026,,59995,Castle View Holiday Park,Castle View Caravan Park,LA6 1FE,,McCarthy Caravan Parks,,,
 Delta,Westfield Lodge,,,2,,,39995,Castle View Holiday Park,Castle View Caravan Park,LA6 1FE,,McCarthy Caravan Parks,,,
@@ -1451,13 +1440,14 @@ Victory,Ashberry,,39ft x 12ft,3,2027,,72995,Castle View Holiday Park,Castle View
 Victory,Lifestyle,,35ft x 12ft,2,,,39995,Castle View Holiday Park,Castle View Caravan Park,LA6 1FE,,McCarthy Caravan Parks,,,
 Wessex,Summer Lodge,,40ft x 16ft,2,,,99995,Castle View Holiday Park,Castle View Caravan Park,LA6 1FE,,McCarthy Caravan Parks,Y,,
 Willerby,Kingswood,,40ft x 20ft,2,,,129995,Castle View Holiday Park,Castle View Caravan Park,LA6 1FE,,McCarthy Caravan Parks,Y,,
-Willerby,Malton,,35ft x 12ft,2,,,41995,Castle View Caravan Park,Castle View Caravan Park,LA6 1FE,,Castle View Caravan Park,,New,Static Caravan
 Willerby,Malton,,,3,,,59995,Castle View Holiday Park,Castle View Caravan Park,LA6 1FE,,McCarthy Caravan Parks,,,
 Willerby,Rio,,,2,,,27995,Castle View Holiday Park,Castle View Caravan Park,LA6 1FE,,McCarthy Caravan Parks,,,
 Willerby,Rio,,,2,,,29995,Castle View Holiday Park,Castle View Caravan Park,LA6 1FE,,McCarthy Caravan Parks,,,
 Willerby,Salisbury,,37ft x 12ft,2,,,20000,Castle View Holiday Park,Castle View Caravan Park,LA6 1FE,,McCarthy Caravan Parks,,,
 Willerby,Solera,,,2,,,21000,Castle View Holiday Park,Castle View Caravan Park,LA6 1FE,,McCarthy Caravan Parks,,,
 Willerby,Westmorland,,,2,,,17995,Castle View Holiday Park,Castle View Caravan Park,LA6 1FE,,McCarthy Caravan Parks,,,
+Atlas,Powys,,36ft x 12ft,2,,,37995,Castle View Holiday Park,Castle View Holiday Park,LL46 2UG,,Castle View Holiday Park,,,Static Caravan
+Willerby,Malton,,35ft x 12ft,2,2024,,41995,Castle View Holiday Park,Castle View Holiday Park,LL46 2UG,,Castle View Holiday Park,,,Static Caravan
 Willerby,Westmorland,,28ft x 12ft,2,2010,,17995,Castle View Park,Castle View Park,,,Harvey Longsons,,,
 Swift,Bordeaux,Swift Bordeaux Urban,38ft x 12ft,2,2027,,69900,Causeway Coast Hoiday Park,Causeway Coast Hoiday Park,BT54 6DB,,Hagans Leisure,,New,Static Caravan
 Swift,Loire,,38ft x 12ft,2,2026,,55900,Causeway Coast Hoiday Park,Causeway Coast Hoiday Park,BT54 6DB,,Hagans Leisure,,New,Static Caravan
@@ -1498,10 +1488,18 @@ Willerby,Malton,"Willerby, Malton",37ft x 12ft,3,2022,,37995,Cayton Bay Holiday 
 Willerby,Rio,"Willerby, Rio",37ft x 12ft,2,2016,,31495,Cayton Bay Holiday Park,Cayton Bay Holiday Park,YO11 3NJ,"Cayton Bay Holiday Park, Yorkshire Coast",My Holiday Caravan - Cayton Bay Holiday Park,,,
 Willerby,Villa Deluxe,"Willerby, Villa Deluxe",36ft x 12ft,3,2017,,25995,Cayton Bay Holiday Park,Cayton Bay Holiday Park,YO11 3NJ,"Cayton Bay Holiday Park, Yorkshire Coast",My Holiday Caravan - Cayton Bay Holiday Park,,,
 Willerby,Westbury,"Willerby, Westbury",37ft x 12ft,3,2023,,39995,Cayton Bay Holiday Park,Cayton Bay Holiday Park,YO11 3NJ,"Cayton Bay Holiday Park, Yorkshire Coast",My Holiday Caravan - Cayton Bay Holiday Park,,,
+Atlas,Amethyst,,28ft x 12ft,2,,,19995,Cenarth Falls Resort,Cenarth Falls Resort,SA38 9JS,,Boutique Resorts,,,Static Caravan
+Atlas,Chorus,,,,,,59995,Cenarth Falls Resort,Cenarth Falls Resort,SA38 9JS,,Boutique Resorts,,,Static Caravan
 Beverley,Norwood,"Beverley, Norwood Luxury Lodge",41ft x 14ft,2,2024,,127995,Cenarth Falls Resort,Cenarth Falls Resort,SA38 9JS,"Cenarth Falls Resort, West Wales",My Holiday Caravan - Cenarth Falls Resort,,,
+Carnaby,Breakaway,,,,,,42995,Cenarth Falls Resort,Cenarth Falls Resort,SA38 9JS,,Boutique Resorts,,,Static Caravan
+Carnaby,Silverdale,,,,,,49995,Cenarth Falls Resort,Cenarth Falls Resort,SA38 9JS,,Boutique Resorts,,,Static Caravan
+Sunseeker,Spirit,,,,,,69995,Cenarth Falls Resort,Cenarth Falls Resort,SA38 9JS,,Boutique Resorts,,,Static Caravan
 Victory,Stonewood,"Victory, Stonewood",39ft x 12ft,2,2024,,69995,Cenarth Falls Resort,Cenarth Falls Resort,SA38 9JS,"Cenarth Falls Resort, West Wales",My Holiday Caravan - Cenarth Falls Resort,,,
 Willerby,Isis,"Willerby, Isis",35ft x 12ft,2,2012,,37995,Cenarth Falls Resort,Cenarth Falls Resort,SA38 9JS,"Cenarth Falls Resort, West Wales",My Holiday Caravan - Cenarth Falls Resort,,,
+Willerby,Malton,,,,,,44995,Cenarth Falls Resort,Cenarth Falls Resort,SA38 9JS,,Boutique Resorts,,,Static Caravan
+Willerby,Richmond,,28ft x 12ft,,,,18995,Cenarth Falls Resort,Cenarth Falls Resort,SA38 9JS,,Boutique Resorts,,,Static Caravan
 Willerby,Rio,"Willerby, Rio",28ft x 12ft,2,2016,,33995,Cenarth Falls Resort,Cenarth Falls Resort,SA38 9JS,"Cenarth Falls Resort, West Wales",My Holiday Caravan - Cenarth Falls Resort,,,
+Willerby,Westmorland,,,3,,,19995,Cenarth Falls Resort,Cenarth Falls Resort,SA38 9JS,,Boutique Resorts,,,Static Caravan
 Europa,Cypress,"Europa Cypress 2015 static caravan at Ulrome, East Yorkshire",,2,2015,,19950,Centre Meadows Holiday Park,Centre Meadows Holiday Park,YO25 8TP,,Private Sale Caravans,,,
 Swift,Bordeaux,2016 Swift Bordeaux,38ft x 12ft,2,2016,,29900,Centre Meadows Holiday Park,Centre Meadows Holiday Park,YO25 8TP,,Larkham Leisure,,,
 ABI,Blenheim,"ABI, Blenheim",38ft x 12ft,2,2016,,36495,Challaborough Bay Holiday Park,Challaborough Bay Holiday Park,TQ7 4HU,"Challaborough Bay Holiday Park, Devon",My Holiday Caravan - Challaborough Bay Holiday Park,,,
@@ -1824,8 +1822,15 @@ Swift,Provence,Swift Provence - 2018,38ft x 12ft,3,2018,,42495,Cleethorpes Pearl
 Swift,Royan,Swift Royan - 2026,35ft x 12ft,2,2026,,48995,Cleethorpes Pearl,Cleethorpes Pearl,DN36 4ET,,Away Resorts,,,
 Willerby,Grasmere,Willerby Grasmere - 2020,35ft x 12ft,2,2020,,34495,Cleethorpes Pearl,Cleethorpes Pearl,DN36 4ET,,Away Resorts,,,
 Willerby,Pier,Willerby Pier - 2020,37ft x 12ft,2,2020,,36995,Cleethorpes Pearl,Cleethorpes Pearl,DN36 4ET,,Away Resorts,,,
+ABI,Coworth,,35ft x 12ft,2,2026,,,Clifftop Holiday Park,Clifftop Holiday Park,NE68 7XY,,Northumbrian Leisure,,,Static Caravan
 ABI,Coworth,"ABI, Coworth",32ft x 12ft,2,2026,,39950,Clifftop Holiday Park,Clifftop Holiday Park,NE68 7XY,"Clifftop Holiday Park, Northumberland",My Holiday Caravan -  Clifftop Holiday Park,,,
+ABI,Horizon,,37ft x 12ft,2,2027,,,Clifftop Holiday Park,Clifftop Holiday Park,NE68 7XY,,Northumbrian Leisure,,,Static Caravan
+ABI,Wimbledon,,39ft x 12ft,2,2026,,,Clifftop Holiday Park,Clifftop Holiday Park,NE68 7XY,,Northumbrian Leisure,,,Static Caravan
+Willerby,Ashford,,35ft x 12ft,2,2026,,,Clifftop Holiday Park,Clifftop Holiday Park,NE68 7XY,,Northumbrian Leisure,,,Static Caravan
+Willerby,Manor,,35ft x 12ft,2,2021,,,Clifftop Holiday Park,Clifftop Holiday Park,NE68 7XY,,Northumbrian Leisure,,,Static Caravan
 Willerby,Manor,"Willerby, Manor",35ft x 12ft,2,2021,,48000,Clifftop Holiday Park,Clifftop Holiday Park,NE68 7XY,"Clifftop Holiday Park, Northumberland",My Holiday Caravan -  Clifftop Holiday Park,,,
+Willerby,Salisbury,,39ft x 12ft,2,2027,,,Clifftop Holiday Park,Clifftop Holiday Park,NE68 7XY,,Northumbrian Leisure,,,Static Caravan
+Willerby,Sierra Anniversary Special,,35ft x 12ft,2,2026,,,Clifftop Holiday Park,Clifftop Holiday Park,NE68 7XY,,Northumbrian Leisure,,,Static Caravan
 Carnaby,Melrose,Carnaby Melrose Static Caravan - 2 Bedroom,32ft x 12ft,2,2026,,42000,Clifftop and Stone Close,Clifftop and Stone Close,NE68 7XY,"Clifftop and Stone Close, Seahouses, Northumberland",Parklink,,For Sale,
 Atlas,Chorus,Atlas Chorus Static Caravan - 3 Bedroom,40ft x 12ft,3,2018,,48500,Coast Road,Coast Road,TA8 2QS,"Coast Road, Burnham on sea, Somerset",Parklink,,For Sale,
 Carnaby,Silverdale,Carnaby Silverdale Static Caravan - 2 Bedroom,36ft x 12ft,2,2023,,64995,Coast Road,Coast Road,TA8 2QS,"Coast Road, Burnham on sea, Somerset",Parklink,,For Sale,
@@ -2015,20 +2020,25 @@ Omar,Westfield,Omar Westfield CV,42ft x 20ft,2,2023,,199995,Coniston View,Conist
 ABI,Hinton,"ABI, Hinton",36ft x 12ft,2,2010,,22495,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
 ABI,Horizon,"ABI, Horizon",36ft x 12ft,3,2013,,24995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
 ABI,Narelle,"ABI, Narelle",28ft x 10ft,2,2008,,14995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
+ABI,Narelle,,28ft x 10ft,2,,,14995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TN,,Tempo Leisure,,,Static Caravan
 ABI,Roselle,"ABI, Roselle",36ft x 12ft,3,2010,,23995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
 ABI,Roselle,"ABI, Roselle",36ft x 12ft,3,2011,,23995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
 ABI,Summer Breeze,"ABI, Summer Breeze",36ft x 12ft,3,2016,,32995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
 Carnaby,Accord,"Carnaby, Accord",35ft x 12ft,2,2016,,28995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
 Delta,Jubilee,"Delta, Jubilee",35ft x 12ft,2,2012,,25995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
 Victory,Grovewood,"Victory, Grovewood",33ft x 12ft,2,2017,,35995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
+Victory,Grovewood,2017 Victory Grovewood,33ft x 12ft,2,2017,,35995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TN,,Tempo Leisure,,,Static Caravan
 Victory,Kingswood,"Victory, Kingswood",36ft x 12ft,2,2026,,54995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
+Victory,Willow,2026 Victory Willow,,3,2026,,36995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TN,,Tempo Leisure,,,Static Caravan
 Victory,Willow,"Victory, Willow",35ft x 12ft,3,2026,,39995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
 Victory,Willow,"Victory, Willow",35ft x 12ft,2,2026,,39995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
 Victory,Wisteria,"Victory, Wisteria",40ft x 20ft,2,2027,,115995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,Y,,
 Willerby,Endeavour,"Willerby, Endeavour",35ft x 12ft,2,2011,,24995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
+Willerby,Endeavour,2011 Willerby Endeavour,35ft x 12ft,2,2011,,24995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TN,,Tempo Leisure,,,Static Caravan
 Willerby,Herald Gold,"Willerby, Herald Gold",35ft x 10ft,3,2009,,19495,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
 Willerby,Mistral,"Willerby, Mistral",35ft x 12ft,2,2017,,34995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
 Willerby,Rio Gold,"Willerby, Rio Gold",35ft x 12ft,3,2011,,19495,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
+Willerby,Rio Gold,2011 Willerby Rio Gold,35ft x 12ft,2,2011,,19995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TN,,Tempo Leisure,,,Static Caravan
 Willerby,Salsa Eco,"Willerby, Salsa Eco",35ft x 12ft,3,2014,,28495,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
 Willerby,Seasons,"Willerby, Seasons",35ft x 12ft,3,2018,,30995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
 Willerby,Winchester,"Willerby, Winchester",38ft x 12ft,2,2018,,40995,Coopers Beach Holiday Park,Coopers Beach Holiday Park,CO5 8TJ,"Coopers Beach Holiday Park, Essex",My Holiday Caravan - Coopers Beach Holiday Park,,,
@@ -2298,7 +2308,10 @@ Willerby,Brookwood,Willerby Brookwood 2026,35ft x 12ft,2,2026,,72000,Crook Farm 
 Willerby,Gainsborough,Willerby Gainsborough 2026,35ft x 12ft,2,2026,,,Crook Farm Holiday Park,Crook Farm Holiday Park,BD17 5ED,,Meridian Parks,,,
 Willerby,Salisbury,Willerby Salisbury 2026,38ft x 12ft,2,2026,,75000,Crook Farm Holiday Park,Crook Farm Holiday Park,BD17 5ED,,Meridian Parks,,,
 Willerby,Sierra,Willerby Sierra 2027,35ft x 12ft,2,2027,,71000,Crook Farm Holiday Park,Crook Farm Holiday Park,BD17 5ED,,Meridian Parks,,,
+Regal,Harlington,,36ft x 20ft,2,,,139995,Crook O Lune Holiday Park,Crook O Lune Holiday Park,LA2 9HP,Crook O Lune Caravan Park,Tempo Leisure,Y,,Lodge
 Swift,Morlaix,Swift Morlaix Static Caravan - 2 Bedroom,38ft x 12ft,2,2026,,59995,Crook O Lune Holiday Park,Crook O Lune Holiday Park,LA2 9HP,"Crook O Lune Holiday Park, Lancaster, Lancashire",Parklink,,For Sale,
+Willerby,Gainsborough,,35ft x 12ft,2,2025,,62995,Crook O Lune Holiday Park,Crook O Lune Holiday Park,LA2 9HP,Crook O Lune Caravan Park,Tempo Leisure,,,Static Caravan
+Willerby,Holland,,40ft x 20ft,2,2027,,164995,Crook O Lune Holiday Park,Crook O Lune Holiday Park,LA2 9HP,Crook O Lune Caravan Park,Tempo Leisure,Y,,Lodge
 Willerby,Lyndhurst,Willerby Lyndhurst Static Caravan - 2 Bedroom,37ft x 12ft,2,2014,,32500,Crook O Lune Holiday Park,Crook O Lune Holiday Park,LA2 9HP,"Crook O Lune Holiday Park, Lancaster, Lancashire",Parklink,,For Sale,
 ABI,Elan,,,2,,,34995,Crook O'Lune Holiday Park,Crook O'Lune Holiday Park,LA2 9HP,"Crook O'Lune Holiday Park, Lancaster, Lancashire",Myholidayparks,,,
 Swift,Bordeaux Exclusive,,38ft x 12ft,2,2022,,46995,Crook O'Lune Holiday Park,Crook O'Lune Holiday Park,LA2 9HP,"Crook O'Lune Holiday Park, Lancaster, Lancashire",Myholidayparks,,,
@@ -2630,7 +2643,6 @@ Swift,Margaux,"Swift, Margaux",38ft x 12ft,2,2025,,79995,Lyons Eryl Hall Holiday
 Victory,Liberte,2026 Victory Liberte,40ft x 21ft,2,2026,,200000,Eryl Hall Holiday Park,Eryl Hall Holiday Park,LL17 0EW,,Lyons Holiday Parks,,,
 Willerby,Boston,2026 Willerby Boston,40ft x 20ft,2,2026,,149995,Eryl Hall Holiday Park,Eryl Hall Holiday Park,LL17 0EW,,Lyons Holiday Parks,,,
 Willerby,Buxton,2026 Willerby Buxton,40ft x 12ft,2,2026,,74995,Eryl Hall Holiday Park,Eryl Hall Holiday Park,LL17 0EW,,Lyons Holiday Parks,,,
-Willerby,Coastline,"Willerby, Coastline",36ft x 12ft,2,2026,,49995,Lyons Eryl Hall Holiday Park,Eryl Hall Holiday Park,LL17 0EW,"Lyons Eryl Hall Holiday Park, North Wales",My Holiday Caravan - Lyons Eryl Hall Holiday Park,,,
 Willerby,Rio,2026 Willerby Rio Coastline,,,2026,,49995,Eryl Hall Holiday Park,Eryl Hall Holiday Park,LL17 0EW,,Lyons Holiday Parks,,,
 Willerby,Sheraton,2018 Willerby Sheraton,40ft x 13ft,2,2018,,54995,Eryl Hall Holiday Park,Eryl Hall Holiday Park,LL17 0EW,,Lyons Holiday Parks,,,
 Willerby,Sheraton,2025 Willerby Sheraton,,,2025,,200000,Eryl Hall Holiday Park,Eryl Hall Holiday Park,LL17 0EW,,Lyons Holiday Parks,,,
@@ -2658,6 +2670,7 @@ ABI,Hamilton,,37ft x 12ft,,2026,,63950,FORGET ME NOT,FORGET ME NOT,NE65 8QY,,Mag
 Atlas,Sahara,,35ft x 12ft,2,2006,,20000,Fairview Holiday Park,Fairview Holiday Park,HR6 0SD,,Arden Parks,,Pre-Owned,Static Caravan
 Swift,Moselle,,38ft x 12ft,2,2011,,25000,Fairview Holiday Park,Fairview Holiday Park,HR6 0SD,,Arden Parks,,Pre-Owned,Static Caravan
 Willerby,Richmond,,35ft x 12ft,2,2008,,15000,Fairview Holiday Park,Fairview Holiday Park,HR6 0SD,,Arden Parks,,Pre-Owned,Static Caravan
+Aspire,Oslo,"R3, Aspire Oslo",,2,,,449995,Fallbarrow,Fallbarrow,LA23 3DL,Fallbarrow Holiday Park,Tempo Leisure,,,Lodge
 Oakgrove,Oakdale Lodge,"Oakgrove, Oakdale Lodge",40ft x 14ft,2,2019,,224995,Fallbarrow,Fallbarrow,LA23 3DL,"Fallbarrow, Lake District And Cumbria",My Holiday Caravan - Fallbarrow,,,
 Willerby,Rio,"Willerby, Rio",28ft x 12ft,2,2026,,84995,Fallbarrow,Fallbarrow,LA23 3DL,"Fallbarrow, Lake District And Cumbria",My Holiday Caravan - Fallbarrow,,,
 ABI,Ambleside,,40ft x 13ft,2,2026,,115000,Far Arnside,Far Arnside,LA5 0SL,,Holgates,,,
@@ -2810,8 +2823,11 @@ Swift,Morlaix,2027 Swift Morlaix,38ft x 12ft,2,2027,,,Fir Trees Caravan and Lodg
 Willerby,Ashford,2026 Willerby Ashford,35ft x 12ft,2,2026,,,Fir Trees Caravan and Lodge Park (Chester),Fir Trees Caravan and Lodge Park (Chester),,,Lloyds Caravans,,New,
 Willerby,Impression,2023 Willerby Impression,35ft x 12ft,2,2023,,,Fir Trees Caravan and Lodge Park (Chester),Fir Trees Caravan and Lodge Park (Chester),,,Lloyds Caravans,,New,
 Willerby,Salisbury,2027 Willerby Salisbury,38ft x 12ft,2,2027,,59771,Fir Trees Caravan and Lodge Park (Chester),Fir Trees Caravan and Lodge Park (Chester),,,Lloyds Caravans,,New,
-Willerby,Aspen,,38ft x 12ft,2,,,26995,Fir View Tan Y Ffridd Holiday Park,Fir View Tan Y Ffridd Holiday Park,,"Fir View Tan Y Ffridd Holiday Park, Powys",Parkmove,,,
-Willerby,Aspen,,38ft x 12ft,,2006,,19995,Fir View and Tan Y Fridd Caravan Park,Fir View and Tan Y Fridd Caravan Park,SY21 0LT,,Countrywide Park Homes,,,Static Caravan
+ABI,Trieste,,36ft x 12ft,3,2019,,34995,Fir View Holiday Park,Fir View Holiday Park,SY21 9PZ,,Countrywide Park Homes,,,Static Caravan
+Atlas,Mooring,,35ft x 12ft,,,,38995,Fir View Holiday Park,Fir View Holiday Park,SY21 9PZ,,Countrywide Park Homes,,,Static Caravan
+Swift,Fishing Boat,,,,2018,,38995,Fir View Holiday Park,Fir View Holiday Park,SY21 9PZ,,Countrywide Park Homes,,,Static Caravan
+Willerby,Aspen,,38ft x 12ft,2,2006,,19995,Fir View Holiday Park,Fir View Holiday Park,SY21 9PZ,,Countrywide Park Homes,,,Static Caravan
+Willerby,Aspen,,38ft x 12ft,2,,,26995,Fir View Tan Y Ffridd Holiday Park,Fir View and Tan Y Fridd Caravan Park,SY21 0LT,"Fir View Tan Y Ffridd Holiday Park, Powys",Parkmove,,,
 Atlas,Wisteria,,40ft x 20ft,2,2023,,179995,Firefly Fields,Firefly Fields,,,Avon Estates,Y,New,Lodge
 Sunseeker,Spirit,,39ft x 12ft,2,2023,,64995,Firefly Fields,Firefly Fields,,,Avon Estates,,Pre-Owned,Lodge
 Willerby,Manor,,38ft x 12ft,2,2023,,62995,Firefly Fields,Firefly Fields,,,Avon Estates,,Pre-Owned,Lodge
@@ -2819,9 +2835,9 @@ Willerby,Manor,,35ft x 12ft,2,2023,,64995,Firefly Fields,Firefly Fields,,,Avon E
 Cambrian,,,40ft x 20ft,3,2018,,279900,Fishguard Bay Resort,Fishguard Bay Resort,SA65 9ET,"Fishguard Bay Resort, West Wales",My Holiday Caravan - Fishguard Bay Resort,Y,,
 Pathfinder,Willow,,,2,2021,,370000,Fishguard Bay Resort,Fishguard Bay Resort,SA65 9ET,"Fishguard Bay Resort, Fishguard Bay, Pembrokeshire",Myholidayparks,,,
 Prestige,Skylark,The Skylark,,2,2022,,277995,Fishguard Bay Resort,Fishguard Bay Resort,SA65 9ET,"Fishguard Bay Resort, Fishguard Bay, Pembrokeshire",Myholidayparks,,,
-Swift,Edmonton Lodge,Swift Edmonton,,,,,259995,Fishguard Bay Resort,Fishguard Bay Resort,SA65 9ET,,Fishguard Bay Resort,,,Static Caravan
+Swift,Edmonton,,,,,,259995,Fishguard Bay Resort,Fishguard Bay Resort,SA65 9ET,,Boutique Resorts,,,Static Caravan
 Tingdene,Brampton,"Tingdene, Brampton",42ft x 22ft,3,2023,,299000,Fishguard Bay Resort,Fishguard Bay Resort,SA65 9ET,"Fishguard Bay Resort, West Wales",My Holiday Caravan - Fishguard Bay Resort,Y,,
-Tingdene,Havana Centre Lounge,Tingdene Havana Centre,,2,2020,,,Fishguard Bay Resort,Fishguard Bay Resort,SA65 9ET,,Fishguard Bay Resort,,,Static Caravan
+Tingdene,Havana Centre Lounge,,,2,2020,,,Fishguard Bay Resort,Fishguard Bay Resort,SA65 9ET,,Boutique Resorts,,,Static Caravan
 Willerby,Expression,The Expression,,2,2022,,299995,Fishguard Bay Resort,Fishguard Bay Resort,SA65 9ET,"Fishguard Bay Resort, Fishguard Bay, Pembrokeshire",Myholidayparks,,,
 ABI,Coworth,Abi Coworth 36 x 12 3 bed,36ft x 12ft,3,2022,,34995,Fishguard Holiday Park,Fishguard Holiday Park,SA65 9JH,,Vale Holiday Parks,,,Static Caravan
 ABI,Giltar,Abi Giltar 36 x 12  3 Bed,36ft x 12ft,3,2022,,39995,Fishguard Holiday Park,Fishguard Holiday Park,SA65 9JH,,Vale Holiday Parks,,,Static Caravan
@@ -2993,8 +3009,16 @@ Pemberton,Serena,,42ft x 13ft,2,,,68995,Glenfield Leisure Park,Glenfield Leisure
 Prestige,Reprise,,40ft x 20ft,2,,,110000,Glenfield Leisure Park,Glenfield Leisure Park,PR3 6HE,,UK Leisure Parks,Y,Pre-Owned,Static Caravan
 Regal,Symphony,Pre-owned Regal Symphony,41ft x 14ft,2,2019,,79000,Glenfield Leisure Park,Glenfield Leisure Park,PR3 6HE,"Glenfield Leisure Park, Fleetwood, Lancashire",Myholidayparks,,,
 Victory,Ashberry,,36ft x 12ft,2,,,65000,Glenfield Leisure Park,Glenfield Leisure Park,PR3 6HE,,UK Leisure Parks,,New,Static Caravan
+ABI,Beverley,,39ft x 13ft,2,2027,,,Glororum Holiday Park,Glororum Holiday Park,NE69 7AW,,Northumbrian Leisure,,,Static Caravan
+ABI,Horizon,,37ft x 12ft,2,2027,,,Glororum Holiday Park,Glororum Holiday Park,NE69 7AW,,Northumbrian Leisure,,,Static Caravan
+ABI,St David,,38ft x 12ft,2,2027,,,Glororum Holiday Park,Glororum Holiday Park,NE69 7AW,,Northumbrian Leisure,,,Static Caravan
+ABI,Wimbledon,,39ft x 12ft,2,2026,,,Glororum Holiday Park,Glororum Holiday Park,NE69 7AW,,Northumbrian Leisure,,,Static Caravan
+Pemberton,Mystique,,39ft x 12ft,2,2009,,,Glororum Holiday Park,Glororum Holiday Park,NE69 7AW,,Northumbrian Leisure,,,Static Caravan
 Pemberton,Mystique,Pemberton Mystique Static Caravan - 2 Bedroom,39ft x 12ft,2,2009,,31995,Glororum Holiday Park,Glororum Holiday Park,NE69 7AW,"Glororum Holiday Park, Bamburgh, Northumberland",Parklink,,For Sale,
+Victory,Silverwood,,35ft x 12ft,2,2026,,,Glororum Holiday Park,Glororum Holiday Park,NE69 7AW,,Northumbrian Leisure,,,Static Caravan
 Victory,Silverwood,"Victory, Silverwood",35ft x 12ft,2,2026,,45000,Glororum Holiday Park,Glororum Holiday Park,NE69 7AW,"Glororum Holiday Park, Northumberland",My Holiday Caravan - Glororum Holiday Park,,,
+Willerby,Ashford,,35ft x 12ft,2,2026,,,Glororum Holiday Park,Glororum Holiday Park,NE69 7AW,,Northumbrian Leisure,,,Static Caravan
+Willerby,Sierra Anniversary Special,,35ft x 12ft,2,2026,,,Glororum Holiday Park,Glororum Holiday Park,NE69 7AW,,Northumbrian Leisure,,,Static Caravan
 ABI,Roselle,ABI Roselle Static Caravan - 2 Bedroom,33ft x 12ft,2,2010,,23995,Gold Coast Holiday Park,Gold Coast Holiday Park,NR27 9PX,"Gold Coast Holiday Park, Cromer, Norfolk",Parklink,,For Sale,
 BK Bluebird,Contessa,BK Contessa Static Caravan - 2 Bedroom,28ft x 12ft,2,2004,,14995,Gold Coast Holiday Park,Gold Coast Holiday Park,NR27 9PX,"Gold Coast Holiday Park, Cromer, Norfolk",Parklink,,For Sale,
 Delta,Radient,Delta Radient Static Caravan - 2 Bedroom,28ft x 12ft,2,2012,,27950,Gold Coast Holiday Park,Gold Coast Holiday Park,NR27 9PX,"Gold Coast Holiday Park, Cromer, Norfolk",Parklink,,For Sale,
@@ -3211,16 +3235,27 @@ Willerby,Seasons,,37ft x 12ft,3,2018,,20995,Golden Sands Holiday Park,Golden San
 Willerby,Seasons,,37ft x 12ft,3,2018,,20995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,"Golden Sands Holiday Park, Mablethorpe",Haven,,Used,Static Caravan
 Willerby,Skye,,38ft x 12ft,3,2019,,33166,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,"Golden Sands Holiday Park, Mablethorpe",Haven,,Used,Static Caravan
 Willerby,Waverley,,42ft x 14ft,2,2023,,59995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,"Golden Sands Holiday Park, Mablethorpe",Haven,,Used,Static Caravan
+ABI,Beverley,,39ft x 13ft,2,2027,,,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,,Northumbrian Leisure,,,Static Caravan
 ABI,Derwent,ABI Derwent (Wheelchair friendly) Static Caravan - 2 Bedroom,38ft x 12ft,2,2013,,29000,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,"Golden Sands Holiday Park Northumberland, Cresswell, Northumberland",Parklink,,For Sale,
+ABI,Horizon,,37ft x 12ft,2,2027,,,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,,Northumbrian Leisure,,,Static Caravan
+ABI,St David,,38ft x 12ft,2,2027,,,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,,Northumbrian Leisure,,,Static Caravan
 ABI,St David,"ABI, St David",38ft x 12ft,2,2027,,70000,Golden Sands Holiday Park,Golden Sands Holiday Park Northumberland,NE61 5LF,"Golden Sands Holiday Park, Northumberland",My Holiday Caravan - Golden Sands Holiday Park,,,
+ABI,Wimbledon,,39ft x 12ft,2,2026,,,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,,Northumbrian Leisure,,,Static Caravan
+Atlas,Chorus,,40ft x 12ft,3,2022,,,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,"Shown for: Golden Sands Holiday Park Northumberland, Glororum Holiday Park",Northumbrian Leisure,,,Static Caravan
 Atlas,Debonair,Atlas Debonair Static Caravan - 3 Bedroom,36ft x 12ft,3,2006,,16000,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,"Golden Sands Holiday Park Northumberland, Cresswell, Northumberland",Parklink,,For Sale,
 Atlas,Debonair,"Atlas, Debonair",36ft x 12ft,3,2006,,18000,Golden Sands Holiday Park,Golden Sands Holiday Park Northumberland,NE61 5LF,"Golden Sands Holiday Park, Northumberland",My Holiday Caravan - Golden Sands Holiday Park,,,
 Atlas,Mirage,Atlas Mirage Static Caravan - 2 Bedroom,35ft x 12ft,2,2018,,32000,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,"Golden Sands Holiday Park Northumberland, Cresswell, Northumberland",Parklink,,For Sale,
 Carnaby,Glenmore,"Carnaby, Glenmore",40ft x 13ft,2,2022,,72000,Golden Sands Holiday Park,Golden Sands Holiday Park Northumberland,NE61 5LF,"Golden Sands Holiday Park, Northumberland",My Holiday Caravan - Golden Sands Holiday Park,,,
+Carnaby,Highgrove,,36ft x 12ft,2,2023,,,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,"Shown for: Golden Sands Holiday Park Northumberland, Glororum Holiday Park",Northumbrian Leisure,,,Static Caravan
 Carnaby,Highgrove,"Carnaby, Highgrove",36ft x 12ft,2,2023,,55000,Golden Sands Holiday Park,Golden Sands Holiday Park Northumberland,NE61 5LF,"Golden Sands Holiday Park, Northumberland",My Holiday Caravan - Golden Sands Holiday Park,,,
 Carnaby,Ridgeway,Carnaby Ridgeway Static Caravan - 2 Bedroom,34ft x 12ft,2,2010,,27000,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,"Golden Sands Holiday Park Northumberland, Cresswell, Northumberland",Parklink,,For Sale,
+Pemberton,Skydale Lodge,,40ft x 20ft,2,2027,,,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,,Northumbrian Leisure,Y,,Lodge
+Victory,Echo,,35ft x 12ft,3,2018,,,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,"Shown for: Golden Sands Holiday Park Northumberland, Glororum Holiday Park, Riverside Warkworth",Northumbrian Leisure,,,Static Caravan
+Willerby,Ashford,,35ft x 12ft,2,2026,,,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,,Northumbrian Leisure,,,Static Caravan
 Willerby,Granada,Willerby Granada Static Caravan - 2 Bedroom,38ft x 12ft,2,2012,,35995,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,"Golden Sands Holiday Park Northumberland, Cresswell, Northumberland",Parklink,,For Sale,
 Willerby,Sierra,Willerby Sierra Static Caravan - 3 Bedroom,35ft x 12ft,3,2012,,28000,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,"Golden Sands Holiday Park Northumberland, Cresswell, Northumberland",Parklink,,For Sale,
+Willerby,Sierra Anniversary Special,,35ft x 12ft,2,2026,,,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,,Northumbrian Leisure,,,Static Caravan
+Willerby,Skye,,38ft x 12ft,2,2017,,,Golden Sands Holiday Park Northumberland,Golden Sands Holiday Park Northumberland,NE61 5LF,"Shown for: Golden Sands Holiday Park Northumberland, Glororum Holiday Park, Riverside Warkworth",Northumbrian Leisure,,,Static Caravan
 Willerby,Skye,"Willerby, Skye",38ft x 12ft,2,2017,,45000,Golden Sands Holiday Park,Golden Sands Holiday Park Northumberland,NE61 5LF,"Golden Sands Holiday Park, Northumberland",My Holiday Caravan - Golden Sands Holiday Park,,,
 Willerby,Linwood,,35ft x 12ft,2,2021,,44995,Golden Sands Holiday Park Rhyl,Golden Sands Holiday Park Rhyl,LL18 5NA,,Harvey Longsons,,,
 ABI,Derwent,2011 ABI Derwent,38ft x 12ft,3,2011,,28995,Goosewood Holiday Park,Goosewood Caravan Park,YO61 1ET,"Goosewood Holiday Park, York, Yorkshire",Myholidayparks,,,
@@ -3706,30 +3741,29 @@ Atlas,Status,2024 Atlas Status,40ft x 12.5ft,2,2024,,,Hendre Caravan Park,Hendre
 Omar,Classic,,,2,2018,,139000,Hendre Rhys Gethin Lodge Park,Hendre Rhys Gethin Lodge Park,,,Harvey Longsons,,,Lodge
 Prestige,Skylark,Prestige Skylark 2022,42ft x 14ft,2,2022,,114995,Hengar Manor,Hengar Manor,PL30 3PL,"Hengar Manor, Cornwall",Park Holidays,,Pre-Owned,Static Caravan
 Prestige,Skylark,Prestige Skylark 2022,42ft x 20ft,2,2022,,159995,Hengar Manor,Hengar Manor,PL30 3PL,"Hengar Manor, Cornwall",Park Holidays,Y,Pre-Owned,Static Caravan
-Prestige,Skylark,Prestige Skylark  2022 (Villa),42ft x 14ft,2,2022,,114995,Hengar Manor Holiday Park,Hengar Manor Holiday Park,PL30 3PL,"Hengar Manor Holiday Park, Bodmin, Cornwall",Myholidayparks,,,Villa
-Prestige,Skylark,Prestige Skylark 2022 (Villa),42ft x 20ft,2,2022,,159995,Hengar Manor Holiday Park,Hengar Manor Holiday Park,PL30 3PL,"Hengar Manor Holiday Park, Bodmin, Cornwall",Myholidayparks,Y,,Villa
 Prestige,Forester,,40ft x 20ft,2,,,198000,Hentervene Holiday Park,Hentervene Holiday Park,EX23 0LF,,Hentervene Holiday Park,Y,,Lodge
 Swift,Loire,,28ft x 12ft,2,2024,,39950,Hentervene Holiday Park,Hentervene Holiday Park,EX23 0LF,,Hentervene Holiday Park,,,Static Caravan
 Swift,Vendee,,40ft x 12ft,2,2020,,37000,Herefordshire,Herefordshire,HR2 0SF,,Morris Leisure,,,
 Victory,Ashberry,,38ft x 12ft,2,2026,,61500,Herefordshire,Herefordshire,HR2 0SF,,Morris Leisure,,,
 Victory,Silverwood,,38ft x 12ft,2,2026,,59500,Herefordshire,Herefordshire,HR2 0SF,,Morris Leisure,,,
 Willerby,Sheraton,,40ft x 13ft,2,2023,,85000,Herefordshire,Herefordshire,HR2 0SF,,Morris Leisure,,,
-Omar,Bespoke,,50ft x 22ft,,,,270000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
-Omar,Kingfisher,,45ft x 22ft,,,,215000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
+Omar,Bespoke,,50ft x 22ft,3,,,270000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,,,Lodge
+Omar,Kingfisher,,45ft x 22ft,2,,,215000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
 Omar,Southwood,,45ft x 15ft,2,,,115000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,,,Lodge
 Omar,Southwood,,45ft x 15ft,2,,,135000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,,,Lodge
-Omar,Vision,,50ft x 22ft,,,,210000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
-Omar,Wessex Classic,,50ft x 20ft,,2024,,255000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
-Omar,Westfield,,40ft x 20ft,,,,179995,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
+Omar,Vision,,50ft x 22ft,,,,210000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,,,Lodge
+Omar,Wessex Classic,,50ft x 20ft,2,,,255000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
+Omar,Westfield,,40ft x 20ft,2,,,179995,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
 Pathfinder,Highview,,50ft x 22ft,2,,,299950,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
-Prestige,Maple,,45ft x 20ft,,,,175000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
-Tingdene,Havana,Tingdene Havanah,42ft x 20ft,,,,175000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
-Tingdene,Savannah Hunter's,,42ft x 14ft,2,,,105000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,,,Lodge
-Wessex,Allure Linden,,50ft x 20ft,,,,225000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
-Wessex,Special Mono,,50ft x 22ft,1,,,255000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
-Wessex,Spinny Vue,,50ft x 22ft,,,,259995,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
-Wessex,Spinny Vue,,50ft x 22ft,2,,,285000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
-Willerby,Hampton,,43ft x 20ft,,,,140000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,New,Lodge
+Prestige,Maple,,45ft x 20ft,2,,,175000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,,,Lodge
+Tingdene,Havana,,42ft x 20ft,2,,,175000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,,,Lodge
+Tingdene,Savannah Hunter's Lodge,,42ft x 14ft,2,,,105000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,,,Lodge
+Tingdene,Savannah Special,,,2,,,105000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,,,Lodge
+Wessex,Allure Linden,,50ft x 20ft,,,,225000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,,,Lodge
+Wessex,Special Mono,,50ft x 22ft,1,,,255000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,,,Lodge
+Wessex,Spinny Vue,,50ft x 22ft,3,,,259995,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,Y,,Lodge
+Wessex,Spinny Vue,,50ft x 22ft,2,,,285000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,,,Lodge
+Willerby,New Hampton Lakeview,,43ft x 20ft,,,,140000,Heron Lakes Luxury Lodge Park,Heron Lakes Luxury Lodge Park,HU17 9SL,,Heron Lakes Luxury Lodge Park,,,Lodge
 Willerby,Ashford,,35ft x 12ft,2,2026,,39995,Hexham,Hexham,,,Ideal Caravans,,,
 Atlas,Amethyst,2020 Atlas Amethyst,38ft x 12ft,2,2020,,39900,High Farm Holiday Park,High Farm Holiday Park,HU17 9SL,,Larkham Leisure,,,
 Atlas,Yorkshire,2018 Atlas Yorkshire,36ft x 12ft,2,2018,,31900,High Farm Holiday Park,High Farm Holiday Park,HU17 9SL,,Larkham Leisure,,,
@@ -3953,11 +3987,6 @@ Victory,Faraday,,40ft x 20ft,2,2022,,149995,Holderness Country Park,Holderness C
 Victory,Riverwood Lodge,Victory Riverwood,40ft x 14ft,2,2022,,84995,Holderness Country Park,Holderness Country Park,HU12 0JF,,Inspire Leisure,,,Static Caravan
 Victory,Stonewood,,35ft x 12ft,2,2022,,64995,Holderness Country Park,Holderness Country Park,HU12 0JF,,Inspire Leisure,,,Static Caravan
 Willerby,Castleton,,38ft x 12ft,2,,,59995,Holderness Country Park,Holderness Country Park,HU12 0JF,,Inspire Leisure,,,Static Caravan
-ABI,Keswick,ABI Keswick 2022,36ft x 12ft,2,2022,,39950,Holgates Beetham Holiday Homes,Holgates Beetham Holiday Homes,,"Holgates Beetham Holiday Homes, Milnthorpe, Cumbria",Caravan4you,,,
-ABI,Oakley,ABI Oakley 2015,36ft x 12ft,2,2015,,32500,Holgates Beetham Holiday Homes,Holgates Beetham Holiday Homes,,"Holgates Beetham Holiday Homes, Milnthorpe, Cumbria",Caravan4you,,,
-ABI,Sunningdale,ABI Sunningdale 2015,37ft x 12ft,2,2015,,36500,Holgates Beetham Holiday Homes,Holgates Beetham Holiday Homes,,"Holgates Beetham Holiday Homes, Milnthorpe, Cumbria",Caravan4you,,,
-ABI,Portofino,ABI Portofino 2025,40ft x 13ft,2,2025,,120000,Holgates Silverdale Caravan Park,Holgates Silverdale Caravan Park,,"Holgates Silverdale Caravan Park, Carnforth, Lancashire",Caravan4you,,,
-Willerby,Brookwood,Willerby Brookwood 2025,35ft x 12ft,2,2025,,59950,Holgates Silverdale Caravan Park,Holgates Silverdale Caravan Park,,"Holgates Silverdale Caravan Park, Carnforth, Lancashire",Caravan4you,,,
 ABI,Keswick,,36ft x 12ft,2,2024,,69995,Holmans Wood,Holmans Wood,TQ13 0DZ,,Haulfryn Holidays,,Available,Caravan
 ABI,Oakley,,36ft x 12ft,2,2016,,36995,Holmans Wood,Holmans Wood,TQ13 0DZ,,Haulfryn Holidays,,Available,Caravan
 ABI,Summerbreeze,,30ft x 12ft,2,2015,,21995,Holmans Wood,Holmans Wood,TQ13 0DZ,,Haulfryn Holidays,,Available,Caravan
@@ -4056,11 +4085,11 @@ BK Bluebird,Seville,,35ft x 12ft,2,2006,,17950,Howelston,Howelston Holiday Park,
 Carnaby,Finesse,,39ft x 12ft,2,2013,,39950,Howelston,Howelston Holiday Park,SA62 3UU,,Sunnyvale Holiday Parks,,Pre-Loved,
 Delta,Sienna,,38ft x 12ft,2,2020,,39950,Howelston,Howelston Holiday Park,SA62 3UU,,Sunnyvale Holiday Parks,,Pre-Loved,
 Willerby,Winchester,,38ft x 12ft,2,2003,,24950,Howelston,Howelston Holiday Park,SA62 3UU,,Sunnyvale Holiday Parks,,Pre-Loved,
-ABI,Arizona,ABI Arizona Static Caravan - 2 Bedroom,35ft x 12ft,2,2009,,13000,Hurley Riverside Park,Hurley Riverside Park,SL6 5NE,"Hurley Riverside Park, Henley-on-Thames, Berkshire",Parklink,,For Sale,
-Atlas,Oasis,Atlas Oasis Static Caravan - 2 Bedroom,28ft x 12ft,2,2004,,5500,Hurley Riverside Park,Hurley Riverside Park,SL6 5NE,"Hurley Riverside Park, Henley-on-Thames, Berkshire",Parklink,,For Sale,
-Carnaby,Bayview,Carnaby Bayview Static Caravan - 2 Bedroom,35ft x 12ft,2,2026,,44000,Hurley Riverside Park,Hurley Riverside Park,SL6 5NE,"Hurley Riverside Park, Henley-on-Thames, Berkshire",Parklink,,For Sale,
-Swift,Burgundy,Swift Burgundy Burgundy Static Caravan - 3 Bedroom,35ft x 12ft,3,2011,,24750,Hurley Riverside Park,Hurley Riverside Park,SL6 5NE,"Hurley Riverside Park, Henley-on-Thames, Berkshire",Parklink,,For Sale,
-Swift,Loire,Swift Loire Static Caravan - 3 Bedroom,35ft x 12ft,3,2016,,29950,Hurley Riverside Park,Hurley Riverside Park,SL6 5NE,"Hurley Riverside Park, Henley-on-Thames, Berkshire",Parklink,,For Sale,
+ABI,Arizona,,35ft x 12ft,2,2009,,13000,Hurley Riverside Park,Hurley Riverside Park,SL6 5NE,,Hurley Riverside Park,,,Static Caravan
+Atlas,Oasis,,28ft x 12ft,2,2004,,5500,Hurley Riverside Park,Hurley Riverside Park,SL6 5NE,,Hurley Riverside Park,,,Static Caravan
+Carnaby,Bayview,,35ft x 12ft,2,2026,,44000,Hurley Riverside Park,Hurley Riverside Park,SL6 5NE,,Hurley Riverside Park,,,Static Caravan
+Swift,Burgundy,,35ft x 12ft,3,2011,,24750,Hurley Riverside Park,Hurley Riverside Park,SL6 5NE,,Hurley Riverside Park,,,Static Caravan
+Swift,Loire,,35ft x 12ft,3,2016,,29950,Hurley Riverside Park,Hurley Riverside Park,SL6 5NE,,Hurley Riverside Park,,,Static Caravan
 ABI,Harrogate,ABI Harrogate at Hurworth Springs – Pitch 30,41ft x 20ft,,,,269950,Hurworth Springs,Hurworth Springs,DL2 1PY,,Maguires Country Parks,Y,,
 Victory,Park View,Victory Park View at Hurworth Springs – Pitch 67,40ft x 20ft,,2023,,174950,Hurworth Springs,Hurworth Springs,DL2 1PY,,Maguires Country Parks,Y,,
 ABI,Ambleside,,38ft x 12ft,,2012,,34950,Hutton Bonville,Hutton Bonville,DL7 0NR,,Maguires Country Parks,,,
@@ -4320,11 +4349,13 @@ Swift,Moselle,,35ft x 12ft,,,,27950,Kingfisher Holiday Park,Kingfisher Holiday P
 Willerby,Malton,,35ft x 12ft,,,,39950,Kingfisher Holiday Park,Kingfisher Holiday Park,DE13 7DN,,Kingfisher Holiday Park,,New,Static Caravan
 Willerby,Malton,,,,,,39950,Kingfisher Holiday Park,Kingfisher Holiday Park,DE13 7DN,,Kingfisher Holiday Park,,New,Static Caravan
 ABI,Coworth Deluxe,,32ft x 12ft,2,2026,,39995,Kings Meaburn,Kings Meaburn,,,Ideal Caravans,,,
-Swift,Bordeaux,,38ft x 12ft,2,2025,,49995,Kippford Bay Caravan Park,Kippford Bay Caravan Park,DG5 4LF,"Kippford Bay Caravan Park, Kippford, Dumfries & Galloway",Myholidayparks,,,
-Willerby,Brookwood,Willerby Brookwood Static Caravan - 2 Bedroom,32ft x 12ft,2,2026,,39995,Kippford Bay Caravan Park,Kippford Bay Caravan Park,,"Kippford Bay Caravan Park, DUMFRIES & GALLOWAY, South Scotland",Parklink,,For Sale,
-Willerby,Seasons,,35ft x 12ft,2,2017,,26995,Kippford Bay Caravan Park,Kippford Bay Caravan Park,DG5 4LF,"Kippford Bay Caravan Park, Kippford, Dumfries & Galloway",Myholidayparks,,,
 ABI,St David,ABI St David 2013,35ft x 12ft,2,2013,,16000,Kippford Holiday Park,Kippford Holiday Park,DG5 4LF,"Kippford Holiday Park, Dalbeattie, Kirkcudbrightshire",Caravan4you,,,
 ABI,Wimbledon,ABI Wimbledon 2022,40ft x 12ft,3,2022,,40000,Kippford Holiday Park,Kippford Holiday Park,DG5 4LF,"Kippford Holiday Park, Dalbeattie, Kirkcudbrightshire",Caravan4you,,,
+Swift,Bordeaux,,38ft x 12ft,2,2025,,49995,Kippford Bay Caravan Park,Kippford Holiday Park,DG5 4LF,"Kippford Bay Caravan Park, Kippford, Dumfries & Galloway",Myholidayparks,,,
+Willerby,Brookwood,Willerby Brookwood Static Caravan - 2 Bedroom,32ft x 12ft,2,2026,,39995,Kippford Bay Caravan Park,Kippford Holiday Park,DG5 4LF,"Kippford Bay Caravan Park, DUMFRIES & GALLOWAY, South Scotland",Parklink,,For Sale,
+Willerby,Granada,,28ft x 12ft,2,,,14995,Kippford Holiday Park,Kippford Holiday Park,DG5 4LF,Kippford Bay Caravan Park,Tempo Leisure,,,Static Caravan
+Willerby,Salisbury,,35ft x 12ft,2,,,44995,Kippford Holiday Park,Kippford Holiday Park,DG5 4LF,Kippford Bay Caravan Park,Tempo Leisure,,,Static Caravan
+Willerby,Seasons,,35ft x 12ft,2,2017,,26995,Kippford Bay Caravan Park,Kippford Holiday Park,DG5 4LF,"Kippford Bay Caravan Park, Kippford, Dumfries & Galloway",Myholidayparks,,,
 Willerby,Ashford,,35ft x 12ft,2,2026,,39995,Kirkby Stephen,Kirkby Stephen,,,Ideal Caravans,,,
 Omar,Alderley,Omar Alderney ( twin unit),45ft x 20ft,2,,,205000,Knutsford,Knutsford,,,Parkmove,Y,,Lodge
 Victory,Riverwood Lodge,Victory Riverwood Static Caravan - 2 Bedroom,40ft x 14ft,2,2021,,90000,Ladera Retreat Lodges,Ladera Retreat Lodges,CW12 2NL,"Ladera Retreat Lodges, Congleton, Cheshire",Parklink,,For Sale,
@@ -4483,7 +4514,6 @@ Carnaby,Oakdale,2027 Carnaby Oakdale,32ft x 12ft,2,2027,,61800,Lickhill Manor Ca
 ABI,Ambleside,2023 ABI Ambleside,40ft x 14ft,2,2023,,99995,Lido Beach Holiday Park,Lido Beach Holiday Park,LL19 7EU,,Lyons Holiday Parks,,,
 ABI,Ambleside,2025 ABI Ambleside,40ft x 13ft,2,2025,,114995,Lido Beach Holiday Park,Lido Beach Holiday Park,LL19 7EU,,Lyons Holiday Parks,,,
 ABI,Beaumont,2026 ABI Beaumont,42ft x 14ft,2,2026,,119995,Lido Beach Holiday Park,Lido Beach Holiday Park,LL19 7EU,,Lyons Holiday Parks,,,
-ABI,Horizon,"ABI, Horizon",36ft x 12ft,3,2013,,23995,Lyons Lido Beach Holiday Park,Lido Beach Holiday Park,LL19 7EU,"Lyons Lido Beach Holiday Park, North Wales",My Holiday Caravan - Lyons Lido Beach Holiday Park,,,
 ABI,Horizon,2021 ABI Horizon,36ft x 12ft,3,2021,,29995,Lido Beach Holiday Park,Lido Beach Holiday Park,LL19 7EU,,Lyons Holiday Parks,,,
 ABI,Kielder,2026 ABI Kielder,40ft x 21ft,2,2026,,194995,Lido Beach Holiday Park,Lido Beach Holiday Park,LL19 7EU,,Lyons Holiday Parks,,,
 Delta,Langford,2026 Delta Langford,40ft x 13ft,2,2026,,79995,Lido Beach Holiday Park,Lido Beach Holiday Park,LL19 7EU,,Lyons Holiday Parks,,,
@@ -4900,7 +4930,7 @@ Omar,Ikon,,45ft x 22ft,2,,,175000,Maes Mynan Park,Maes Mynan Park,CH7 5UB,,Acorn
 Willerby,Waverley,,42ft x 14ft,2,,,86600,Maes Mynan Park,Maes Mynan Park,CH7 5UB,,Acorn Leisure,,,Lodge
 ABI,Ambleside,"ABI, Ambleside",40ft x 13ft,2,2018,,69990,Maesmawr Farm Resort,Maesmawr Farm Resort,SY17 5SE,"Maesmawr Farm Resort, Mid Wales",My Holiday Caravan - Maesmawr Farm Resort,,,
 ABI,Beaumont,"ABI, Beaumont",42ft x 14ft,2,2023,,99950,Maesmawr Farm Resort,Maesmawr Farm Resort,SY17 5SE,"Maesmawr Farm Resort, Mid Wales",My Holiday Caravan - Maesmawr Farm Resort,,,
-Atlas,Concept,"Atlas, Concept Lodge",41ft x 13ft,2,2016,,99990,Maesmawr Farm Resort,Maesmawr Farm Resort,SY17 5SE,"Maesmawr Farm Resort, Mid Wales",My Holiday Caravan - Maesmawr Farm Resort,,,
+Atlas,Concept,,41ft x 13ft,2,2016,,107995,Maesmawr Farm Resort,Maesmawr Farm Resort,SY17 5SE,,Boutique Resorts,,,Static Caravan
 Minster,Norwood,"Minister, Norwood",40ft x 13ft,2,2021,,90000,Maesmawr Farm Resort,Maesmawr Farm Resort,SY17 5SE,"Maesmawr Farm Resort, Mid Wales",My Holiday Caravan - Maesmawr Farm Resort,,,
 Prestige,Navigator,"Prestige, Navigator",40ft x 20ft,2,2021,,100000,Maesmawr Farm Resort,Maesmawr Farm Resort,SY17 5SE,"Maesmawr Farm Resort, Mid Wales",My Holiday Caravan - Maesmawr Farm Resort,Y,,
 Prestige,Navigator,"Prestige, Navigator",40ft x 20ft,2,2018,,139990,Maesmawr Farm Resort,Maesmawr Farm Resort,SY17 5SE,"Maesmawr Farm Resort, Mid Wales",My Holiday Caravan - Maesmawr Farm Resort,Y,,
@@ -4961,6 +4991,7 @@ Delta,Florida,"Delta, Florida",35ft x 10ft,3,2013,,24995,Manor Park Holiday Park
 Regal,Sanderson,"Regal, Sanderson",39ft x 14ft,2,2016,,51495,Manor Park Holiday Park,Manor Park Holiday Park,PE36 5AZ,"Manor Park Holiday Park, Norfolk",My Holiday Caravan - Manor Park Holiday Park,,,
 Sunseeker,Sensation,"Sunseeker, Sensation",42ft x 20ft,3,2026,,151495,Manor Park Holiday Park,Manor Park Holiday Park,PE36 5AZ,"Manor Park Holiday Park, Norfolk",My Holiday Caravan - Manor Park Holiday Park,Y,,
 Sunseeker,Sensation,"Sunseeker, Sensation",42ft x 20ft,3,2026,,167495,Manor Park Holiday Park,Manor Park Holiday Park,PE36 5AZ,"Manor Park Holiday Park, Norfolk",My Holiday Caravan - Manor Park Holiday Park,Y,,
+Swift,Toronto,,42ft x 20ft,2,,,169995,Manor Park Holiday Park,Manor Park Holiday Park,PE36 5AZ,,Tempo Leisure,Y,,Lodge
 Victory,Kingswood,"Victory, Kingswood",36ft x 12ft,2,2026,,59995,Manor Park Holiday Park,Manor Park Holiday Park,PE36 5AZ,"Manor Park Holiday Park, Norfolk",My Holiday Caravan - Manor Park Holiday Park,,,
 Victory,Willow,"Victory, Willow",35ft x 12ft,3,2026,,43995,Manor Park Holiday Park,Manor Park Holiday Park,PE36 5AZ,"Manor Park Holiday Park, Norfolk",My Holiday Caravan - Manor Park Holiday Park,,,
 Victory,Willow,"Victory, Willow",35ft x 12ft,2,2026,,43995,Manor Park Holiday Park,Manor Park Holiday Park,PE36 5AZ,"Manor Park Holiday Park, Norfolk",My Holiday Caravan - Manor Park Holiday Park,,,
@@ -4968,6 +4999,7 @@ Victory,Wisteria,"Victory, Wisteria",40ft x 20ft,2,2027,,121495,Manor Park Holid
 Willerby,Ashford,"Willerby, Ashford",35ft x 12ft,3,2027,,49995,Manor Park Holiday Park,Manor Park Holiday Park,PE36 5AZ,"Manor Park Holiday Park, Norfolk",My Holiday Caravan - Manor Park Holiday Park,,,
 Willerby,Cameo,"Willerby, Cameo",38ft x 12ft,2,2014,,37995,Manor Park Holiday Park,Manor Park Holiday Park,PE36 5AZ,"Manor Park Holiday Park, Norfolk",My Holiday Caravan - Manor Park Holiday Park,,,
 Willerby,Kelston,"Willerby, Kelston",36ft x 12ft,3,2021,,41495,Manor Park Holiday Park,Manor Park Holiday Park,PE36 5AZ,"Manor Park Holiday Park, Norfolk",My Holiday Caravan - Manor Park Holiday Park,,,
+Willerby,Mapleton,Willerby Mapleton 2026,,3,2026,,139995,Manor Park Holiday Park,Manor Park Holiday Park,PE36 5AZ,,Tempo Leisure,,,Lodge
 Willerby,Pinehurst,"Willerby, Pinehurst",40ft x 20ft,3,2026,,169995,Manor Park Holiday Park,Manor Park Holiday Park,PE36 5AZ,"Manor Park Holiday Park, Norfolk",My Holiday Caravan - Manor Park Holiday Park,Y,,
 Willerby,Rio,"Willerby, Rio",35ft x 12ft,3,2019,,41995,Manor Park Holiday Park,Manor Park Holiday Park,PE36 5AZ,"Manor Park Holiday Park, Norfolk",My Holiday Caravan - Manor Park Holiday Park,,,
 Willerby,Salsa,"Willerby, Salsa",35ft x 12ft,2,2011,,25995,Manor Park Holiday Park,Manor Park Holiday Park,PE36 5AZ,"Manor Park Holiday Park, Norfolk",My Holiday Caravan - Manor Park Holiday Park,,,
@@ -5154,9 +5186,10 @@ Willerby,Clearwater,2024 Willerby Clearwater Lodge,40ft x 20ft,2,2024,,129995,Mo
 Willerby,New Hampton,2014 Willerby New Hampton,38ft x 12ft,2,2014,,24995,Morfa Lodge Caravan Site,Morfa Lodge Caravan Site,LL54 5TP,,Thornley Leisure,,,
 Atlas,Azalea,2021 Atlas Azalea,42ft x 13ft,2,2021,,99950,Mouswald Lodge Park,Mouswald Caravan Park,DG1 4JS,"Mouswald Lodge Park, Dumfries, Dumfries & Galloway",Myholidayparks,,,
 Atlas,Debonair,2021 Atlas Debonair,40ft x 20ft,2,2021,,150000,Mouswald Lodge Park,Mouswald Caravan Park,DG1 4JS,"Mouswald Lodge Park, Dumfries, Dumfries & Galloway",Myholidayparks,Y,,
+Cosalt,Las Palmas,,36ft x 12ft,2,2008,,16950,Mouswald Caravan Park,Mouswald Caravan Park,DG1 4JS,,Mouswald Caravan Park,,,Static Caravan
 Swift,Toronto Lodge,2021 Swift Toronto,42ft x 20ft,2,2021,,149950,Mouswald Lodge Park,Mouswald Caravan Park,DG1 4JS,"Mouswald Lodge Park, Dumfries, Dumfries & Galloway",Myholidayparks,Y,,
-Victory,Lakewood Lodge,2021 Victory Lakewood,42ft x 13ft,2,2021,,84950,Mouswald Lodge Park,Mouswald Caravan Park,DG1 4JS,"Mouswald Lodge Park, Dumfries, Dumfries & Galloway",Myholidayparks,,,
-Victory,Parkview,2016 Victory Parkview,43ft x 16ft,2,2016,,71500,Mouswald Lodge Park,Mouswald Caravan Park,DG1 4JS,"Mouswald Lodge Park, Dumfries, Dumfries & Galloway",Myholidayparks,Y,,
+Victory,Lakewood,,42ft x 13ft,2,2021,,84950,Mouswald Caravan Park,Mouswald Caravan Park,DG1 4JS,,Mouswald Caravan Park,,,Lodge
+Victory,Parkview,,43ft x 16ft,2,2016,,71500,Mouswald Caravan Park,Mouswald Caravan Park,DG1 4JS,,Mouswald Caravan Park,Y,,Lodge
 Pathfinder,Marconi Lodge,The Marconi Lodge with hot tub by Pathfinder,40ft x 20ft,3,2013,,139995,Mullion Cove Coastal Retreat,Mullion Cove Coastal Retreat,TR12 7EU,,Darwin Escapes,Y,,Static Caravan/Lodge
 Carnaby,Oakdale Outlook,New 2027 Carnaby Oakdale Outlook,35ft x 12ft,2,2027,,56995,Multiple Locations,Multiple Locations,,,Flower of May,,,
 Love Holiday Homes,Gisburn,New 2027 Love Gisburn,38ft x 12ft,2,2027,,52995,Multiple Locations,Multiple Locations,,,Flower of May,,,
@@ -5384,6 +5417,7 @@ Willerby,Mistral,Willerby Mistral 2021,28ft x 10ft,2,2021,,27000,Newton Hall,New
 Willerby,Rio,Willerby Rio 2026,28ft x 12ft,2,2026,,43939,Newton Hall,Newton Hall,FY3 0AX,,Partington's Holiday Centres,,,
 Willerby,Salsa Eco,Willerby Salsa Eco 2013,35ft x 12ft,2,2013,,16995,Newton Hall,Newton Hall,FY3 0AX,,Partington's Holiday Centres,,,
 Willerby,Sierra,Willerby Sierra 2023,38ft x 12ft,2,2023,,63631,Newton Hall,Newton Hall,FY3 0AX,,Partington's Holiday Centres,,,
+ABI,Harrogate,,37ft x 12ft,,,,138995,Nodes Point Holiday Park,Nodes Point Holiday Park,PO33 1YA,,Tempo Leisure,,,Static Caravan
 ABI,Hartfield,"ABI, Hartfield",38ft x 12ft,3,2016,,47995,Nodes Point Holiday Park,Nodes Point Holiday Park,PO33 1YA,"Nodes Point Holiday Park, Isle Of Wight",My Holiday Caravan - Nodes Point Holiday Park,,,
 ABI,Windermere,"ABI, Windermere",40ft x 12ft,3,2023,,64995,Nodes Point Holiday Park,Nodes Point Holiday Park,PO33 1YA,"Nodes Point Holiday Park, Isle Of Wight",My Holiday Caravan - Nodes Point Holiday Park,,,
 Carnaby,Helmsley Lodge,"Carnaby, Helmsley Lodge",39ft x 13ft,2,2019,,62995,Nodes Point Holiday Park,Nodes Point Holiday Park,PO33 1YA,"Nodes Point Holiday Park, Isle Of Wight",My Holiday Caravan - Nodes Point Holiday Park,,,
@@ -5395,9 +5429,10 @@ Victory,Willow,"Victory, Willow",35ft x 12ft,2,2026,,49995,Nodes Point Holiday P
 Willerby,Clearwater,"Willerby, Clearwater Lodge",40ft x 20ft,2,2017,,104995,Nodes Point Holiday Park,Nodes Point Holiday Park,PO33 1YA,"Nodes Point Holiday Park, Isle Of Wight",My Holiday Caravan - Nodes Point Holiday Park,Y,,
 Willerby,Ellerton,"Willerby, Ellerton",35ft x 12ft,3,2024,,38995,Nodes Point Holiday Park,Nodes Point Holiday Park,PO33 1YA,"Nodes Point Holiday Park, Isle Of Wight",My Holiday Caravan - Nodes Point Holiday Park,,,
 Willerby,Grasmere,"Willerby, Grasmere",35ft x 12ft,3,2021,,45495,Nodes Point Holiday Park,Nodes Point Holiday Park,PO33 1YA,"Nodes Point Holiday Park, Isle Of Wight",My Holiday Caravan - Nodes Point Holiday Park,,,
+Willerby,Malton,,37ft x 12ft,3,,,52995,Nodes Point Holiday Park,Nodes Point Holiday Park,PO33 1YA,,Tempo Leisure,,,Static Caravan
 Willerby,Pinehurst,"Willerby, Pinehurst",40ft x 20ft,2,2020,,128995,Nodes Point Holiday Park,Nodes Point Holiday Park,PO33 1YA,"Nodes Point Holiday Park, Isle Of Wight",My Holiday Caravan - Nodes Point Holiday Park,Y,,
 Willerby,Waverley,"Willerby, Waverley",42ft x 14ft,2,2020,,75495,Nodes Point Holiday Park,Nodes Point Holiday Park,PO33 1YA,"Nodes Point Holiday Park, Isle Of Wight",My Holiday Caravan - Nodes Point Holiday Park,,,
-ABI,Keswick,,32ft x 12ft,2,2026,,49950,Normans Bay Caravan Park,Normans Bay Caravan Park,BN24 6PS,,Normans Bay Caravan Park,,,Static Caravan
+ABI,Keswick,,32ft x 12ft,2,2026,,49950,Normans Bay Caravan Park,Normans Bay Caravan Park,BN24 6PS,,Normans Bay,,,Static Caravan
 ABI,Beverley,,39ft x 12ft,,2026,,69995,North Bay Leisure Park,North Bay Leisure Park,YO16 6TG,,North Bay Leisure Park,,New,Static Caravan
 ABI,Beverley,2022 ABI Beverley,39ft x 12ft,2,2022,,76495,North Bay Leisure Park,North Bay Leisure Park,YO16 6TG,"North Bay Leisure Park, Bridlington, Yorkshire",Myholidayparks,,,
 ABI,Highlander,,38ft x 12ft,2,2015,,44995,North Bay Leisure Park,North Bay Leisure Park,YO16 6TG,"North Bay Leisure Park, Bridlington, Yorkshire",Myholidayparks,,,
@@ -5775,9 +5810,14 @@ Willerby,Pinehurst,,40ft x 20ft,2,2026,,149995,ParcFarm Holiday Park,ParcFarm Ho
 Willerby,Savoy,,36ft x 12ft,3,2009,,23995,ParcFarm Holiday Park,ParcFarm Holiday Park,CH7 4QW,,Vale Holiday Parks,,,Static Caravan
 Willerby,Vacation,,35ft x 12ft,2,2006,,17495,ParcFarm Holiday Park,ParcFarm Holiday Park,CH7 4QW,,Vale Holiday Parks,,,Static Caravan
 Willerby,Westmorland,,35ft x 12ft,3,2004,,17995,ParcFarm Holiday Park,ParcFarm Holiday Park,CH7 4QW,,Vale Holiday Parks,,,Static Caravan
-Swift,Bordeaux,Swift Bordeaux Static Caravan - 2 Bedroom,33ft x 12ft,2,2026,,49995,Park Cliffe,Park Cliffe,,"Park Cliffe, Windermere, Cumbria",Parklink,,For Sale,
-Swift,Burgundy,Swift Burgundy Static Caravan - 2 Bedroom,36ft x 12ft,2,2022,,44000,Park Cliffe,Park Cliffe,,"Park Cliffe, Windermere, Cumbria",Parklink,,For Sale,
-Willerby,Brook,Willerby Brook Static Caravan - 3 Bedroom,36ft x 12ft,3,2022,,49999,Park Cliffe,Park Cliffe,,"Park Cliffe, Bowness, Cumbria",Parklink,,For Sale,
+ABI,Keswick,,28ft x 12ft,2,2026,Y,,Park Cliffe,Park Cliffe Camping and Caravan Estate,LA23 3PG,,Park Cliffe,,,Static Caravan
+Carnaby,Oakdale,,35ft x 12ft,2,2026,Y,,Park Cliffe,Park Cliffe Camping and Caravan Estate,LA23 3PG,,Park Cliffe,,,Static Caravan
+Swift,Arnside,,36ft x 12ft,2,2023,,49995,Park Cliffe,Park Cliffe Camping and Caravan Estate,LA23 3PG,,Park Cliffe,,,Static Caravan
+Swift,Bordeaux,,33ft x 12ft,2,2025,,49995,Park Cliffe,Park Cliffe Camping and Caravan Estate,LA23 3PG,,Park Cliffe,,,Static Caravan
+Swift,Burgundy,,36ft x 12ft,2,2022,,44000,Park Cliffe,Park Cliffe Camping and Caravan Estate,LA23 3PG,,Park Cliffe,,,Static Caravan
+Swift,Margeaux,,28ft x 12ft,2,2026,Y,,Park Cliffe,Park Cliffe Camping and Caravan Estate,LA23 3PG,,Park Cliffe,,,Static Caravan
+Tingdene,Country Elite,,42ft x 20ft,3,2007,,60000,Park Cliffe,Park Cliffe Camping and Caravan Estate,LA23 3PG,,Park Cliffe,Y,,Lodge
+Willerby,Brookwood,,36ft x 12ft,3,2022,,49999,Park Cliffe,Park Cliffe Camping and Caravan Estate,LA23 3PG,,Park Cliffe,,,Static Caravan
 ABI,Beaumont,,42ft x 14ft,2,2026,,124995,Park Lane Holiday Homes,Park Lane Holiday Homes,CH47 8XX,,Hill Brothers,,,Static Caravan
 ABI,Beverley,,39ft x 12ft,2,2026,,79995,Park Lane Holiday Homes,Park Lane Holiday Homes,CH47 8XX,,Hill Brothers,,,Static Caravan
 ABI,Summer Breeze,,36ft x 12ft,2,2018,,44995,Park Lane Holiday Homes,Park Lane Holiday Homes,CH47 8XX,,Hill Brothers,,,Static Caravan
@@ -6411,6 +6451,7 @@ Delta,Resort Plus,"Delta, Resort Plus",35ft x 12ft,3,2015,,31995,Regent Bay Holi
 Victory,Kingswood,"Victory, Kingswood",36ft x 12ft,2,2026,,59995,Regent Bay Holiday Park,Regent Bay Holiday Park,LA3 3DF,"Regent Bay Holiday Park, Lancashire",My Holiday Caravan - Regent Bay Holiday Park,,,
 Victory,Willow,"Victory, Willow",35ft x 12ft,3,2026,,43995,Regent Bay Holiday Park,Regent Bay Holiday Park,LA3 3DF,"Regent Bay Holiday Park, Lancashire",My Holiday Caravan - Regent Bay Holiday Park,,,
 Victory,Willow,"Victory, Willow",35ft x 12ft,2,2026,,43995,Regent Bay Holiday Park,Regent Bay Holiday Park,LA3 3DF,"Regent Bay Holiday Park, Lancashire",My Holiday Caravan - Regent Bay Holiday Park,,,
+Victory,Wisteria Lodge,,40ft x 20ft,3,,,119995,Regent Bay Holiday Park,Regent Bay Holiday Park,LA3 3DF,,Tempo Leisure,Y,,Lodge
 Willerby,Herald Gold,"Willerby, Herald Gold",35ft x 10ft,3,2009,,15995,Regent Bay Holiday Park,Regent Bay Holiday Park,LA3 3DF,"Regent Bay Holiday Park, Lancashire",My Holiday Caravan - Regent Bay Holiday Park,,,
 Willerby,Lyndhurst,"Willerby, Lyndhurst",38ft x 12ft,2,2015,,36495,Regent Bay Holiday Park,Regent Bay Holiday Park,LA3 3DF,"Regent Bay Holiday Park, Lancashire",My Holiday Caravan - Regent Bay Holiday Park,,,
 Willerby,New Hampton,"Willerby, New Hampton",30ft x 12ft,2,2012,,33995,Regent Bay Holiday Park,Regent Bay Holiday Park,LA3 3DF,"Regent Bay Holiday Park, Lancashire",My Holiday Caravan - Regent Bay Holiday Park,,,
@@ -6471,15 +6512,14 @@ Willerby,The Pier,,35ft x 12ft,3,2020,,18840,Reighton Sands Holiday Park,Reighto
 Willerby,The Pier,,35ft x 12ft,3,2020,,18995,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,"Reighton Sands Holiday Park, Filey",Haven,,Used,Static Caravan
 Willerby,The Pier,,35ft x 12ft,2,2020,,18995,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,"Reighton Sands Holiday Park, Filey",Haven,,Used,Static Caravan
 Willerby,Winchester MK7,,38ft x 13ft,3,2016,,40495,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,"Reighton Sands Holiday Park, Filey",Haven,,Used,Static Caravan
-ABI,Coworth,,32ft x 12ft,2,,,55000,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,,,Static Caravan
-Atlas,Debonair,,38ft x 12ft,2,,,69500,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,,,Static Caravan
+ABI,Coworth,,32ft x 12ft,2,2024,,55000,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,,,Static Caravan
+Atlas,Debonair 9,,38ft x 12ft,2,2023,,69500,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,,,Static Caravan
 Atlas,Sahara,,38ft x 12ft,2,2024,,63000,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,,,Static Caravan
-Carnaby,Oakdale Centre Lounge,Carnaby Oakdale Centre,38ft x 12ft,2,2024,,64000,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,,,Static Caravan
-Europa,Cypress,,28ft x 12ft,2,,,46000,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,,,Static Caravan
-Swift,Toronto Lodge,Swift Toronto,40ft x 20ft,2,,,185000,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,Y,,Lodge
-Victory,Monaco Duo,,40ft x 20ft,2,,,85000,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,Y,Pre-Owned,Static Caravan
-Victory,Provence Centre Lounge,Victory Provence Centre,40ft x 20ft,2,,,87000,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,Y,Pre-Owned,Static Caravan
-Willerby,Clearwater,,40ft x 20ft,2,,,100000,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,Y,Pre-Owned,Static Caravan
+Carnaby,Oakdale Centre Lounge,,38ft x 12ft,2,2024,,64000,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,,,Static Caravan
+Europa,Cypress,,28ft x 12ft,2,2024,,46000,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,,,Static Caravan
+Swift,Toronto Lodge,,40ft x 20ft,2,2022,,185000,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,Y,,Lodge
+Victory,Monaco Duo,,40ft x 20ft,2,2015,,85000,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,Y,,Lodge
+Willerby,Clearwater,,40ft x 20ft,2,2021,,100000,Retreat Caravan Park,Retreat Caravan Park,TA8 2ES,,Retreat Caravan Park,Y,,Lodge
 ABI,Superior,,40ft x 20ft,2,2026,,134995,Ribble Valley Country and Leisure Park,Ribble Valley Country and Leisure Park,BB7 4ER,,Harvey Longsons,Y,,
 Pemberton,Avon,Pemberton Avon Static Caravan - 3 Bedroom,38ft x 12ft,3,2022,,67995,Ribble Valley Country and Leisure Park,Ribble Valley Country and Leisure Park,BB7 4ER,"Ribble Valley Country and Leisure Park, Gisburn, Lancashire",Parklink,,For Sale,
 Willerby,Avonmore,Willerby Avonmore Static Caravan - 2 Bedroom,35ft x 12ft,2,2015,,33995,Ribble Valley Country and Leisure Park,Ribble Valley Country and Leisure Park,BB7 4ER,"Ribble Valley Country and Leisure Park, Gisburn, Lancashire",Parklink,,For Sale,
@@ -6657,6 +6697,10 @@ Swift,Provence,Swift Provence 2027,35ft x 12ft,2,2027,,62995,Riverside Touring a
 Victory,Chorus,Victory Chorus 2027,32ft x 12ft,2,2027,,61995,Riverside Touring and Holiday Home Park,Riverside Touring and Holiday Home Park,LL24 0AL,"Riverside Touring and Holiday Home Park, Betws y Coed, Conwy",Caravan4you,,,
 Willerby,Brookwood,Willerby Brookwood 2023,38ft x 12ft,2,2023,,59107,Riverside Touring and Holiday Home Park,Riverside Touring and Holiday Home Park,LL24 0AL,"Riverside Touring and Holiday Home Park, Betws y Coed, Conwy",Caravan4you,,,
 Willerby,Leven,Willerby Leven 2027,32ft x 12ft,2,2027,,59995,Riverside Touring and Holiday Home Park,Riverside Touring and Holiday Home Park,LL24 0AL,"Riverside Touring and Holiday Home Park, Betws y Coed, Conwy",Caravan4you,,,
+ABI,Horizon,,37ft x 12ft,2,2027,,,Riverside Warkworth,Riverside Warkworth,NE65 0UD,,Northumbrian Leisure,,,Static Caravan
+Willerby,Ashford,,35ft x 12ft,2,2026,,,Riverside Warkworth,Riverside Warkworth,NE65 0UD,,Northumbrian Leisure,,,Static Caravan
+Willerby,Rio Gold,,32ft x 12ft,2,2013,,,Riverside Warkworth,Riverside Warkworth,NE65 0UD,,Northumbrian Leisure,,,Static Caravan
+Willerby,Sierra Anniversary Special,,35ft x 12ft,2,2026,,,Riverside Warkworth,Riverside Warkworth,NE65 0UD,,Northumbrian Leisure,,,Static Caravan
 Willerby,Westmorland,Willerby Westmorland Static Caravan - 2 Bedroom,35ft x 12ft,2,2010,,19995,Riverside Warkworth,Riverside Warkworth,NE65 0UD,"Riverside Warkworth, Warkworth, Northumberland",Parklink,,For Sale,
 Delta,Avant Garde,Delta Avant Garde VIP 2,42ft x 14ft,2,2021,,49995,Riverview Holiday Park,Riverview Holiday Park,TD9 0TF,"Riverview Holiday Park, Newcastleton, Scottish Borders",Myholidayparks,,,
 Love Holiday Homes,Whinfell,Love Holiday Homes Whinfell Ready Soon,41ft x 14ft,2,2026,,89000,Riverview Holiday Park,Riverview Holiday Park,TD9 0TF,,Lusso Parks,,,Lodge
@@ -6844,16 +6888,20 @@ ABI,Summer Breezes,ABI Summer Breezes Static Caravan - 3 Bedroom,36ft x 12ft,3,2
 Delta,Sofia,Delta Sofia Static Caravan - 2 Bedroom,29ft x 12ft,2,2015,,27995,Sand le Mere,Sand le Mere,,"Sand le Mere, Tunstall, North Yorkshire",Parklink,,For Sale,
 Swift,Bordeaux,Swift Bordeaux Static Caravan - 3 Bedroom,38ft x 12ft,3,2015,,30995,Sand le Mere,Sand le Mere,,"Sand le Mere, Tunstall, North Yorkshire",Parklink,,For Sale,
 Willerby,Links Mistral,Willerby Links Mistral Static Caravan - 2 Bedroom,35ft x 12ft,2,2018,,29995,Sand le Mere,Sand le Mere,,"Sand le Mere, Tunstall, North Yorkshire",Parklink,,For Sale,
-ABI,Blenheim,,38ft x 12ft,2,2018,,30000,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen Caravan Park,,,Static Caravan
-ABI,Coworth Deluxe,,32ft x 12ft,2,2026,,61988,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen Caravan Park,,,Static Caravan
-ABI,Coworth Deluxe,,32ft x 12ft,2,2026,,61988,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen Caravan Park,,,Static Caravan
-ABI,Coworth Deluxe,,32ft x 12ft,2,2026,,61988,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen Caravan Park,,,Static Caravan
-ABI,Keswick,,32ft x 12ft,2,2026,,64382,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen Caravan Park,,,Static Caravan
-Carnaby,Carrington,,40ft x 12ft,2,2027,,65828,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen Caravan Park,,,Static Caravan
-Carnaby,Glenmoor Lodge,Carnaby Glenmoor,40ft x 13ft,2,2022,,49000,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen Caravan Park,,,Static Caravan
-Swift,Ardennes,,32ft x 12ft,2,2022,,30000,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen Caravan Park,,,Static Caravan
-Willerby,Rio,,38ft x 12ft,3,2025,,43800,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen Caravan Park,,,Static Caravan
-Willerby,Skye,,38ft x 12ft,3,2018,,29000,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen Caravan Park,,,Static Caravan
+ABI,Blenheim,,38ft x 12ft,2,2018,,30000,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen,,,Static Caravan
+ABI,Coworth Deluxe,,32ft x 12ft,2,2026,,61988,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen,,,Static Caravan
+ABI,Coworth Deluxe,,32ft x 12ft,2,2026,,61988,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen,,,Static Caravan
+ABI,Coworth Deluxe,,32ft x 12ft,2,2026,,61988,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen,,,Static Caravan
+ABI,Keswick,,32ft x 12ft,2,2026,,64382,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen,,,Static Caravan
+Carnaby,Carrington,,40ft x 12ft,2,2027,,65828,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen,,,Static Caravan
+Carnaby,Glenmoor,,40ft x 13ft,2,2022,,49000,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen,,,Static Caravan
+Swift,Ardennes,,32ft x 12ft,2,2022,,30000,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen,,,Static Caravan
+Willerby,Rio,,38ft x 12ft,3,2025,,43800,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen,,,Static Caravan
+Willerby,Skye,,38ft x 12ft,3,2018,,29000,Sandgreen Caravan Park,Sandgreen Caravan Park,DG7 2DU,,Sandgreen,,,Static Caravan
+ABI,Beverley,,39ft x 13ft,2,2027,,,Sandhaven Holiday Park,Sandhaven Holiday Park,NE33 2NL,,Northumbrian Leisure,,,Static Caravan
+ABI,Horizon,,37ft x 12ft,2,2027,,,Sandhaven Holiday Park,Sandhaven Holiday Park,NE33 2NL,,Northumbrian Leisure,,,Static Caravan
+ABI,Wimbledon,,39ft x 12ft,2,2026,,,Sandhaven Holiday Park,Sandhaven Holiday Park,NE33 2NL,,Northumbrian Leisure,,,Static Caravan
+Willerby,Ashford,,35ft x 12ft,2,2026,,,Sandhaven Holiday Park,Sandhaven Holiday Park,NE33 2NL,,Northumbrian Leisure,,,Static Caravan
 ABI,Beverley,NEW ABI Beverley 39×12 2 Bed with Large PVC decking,,,,,88000,Sandhills,Sandhills,BH23 4AL,,Leisure Parks Ltd,,,
 ABI,Keswick,NEW ABI Keswick 2 Bed with Large PVC decking,,,,,64000,Sandhills,Sandhills,BH23 4AL,,Leisure Parks Ltd,,,
 ABI,Superior,ABI Superior Static Caravan - 2 Bedroom,40ft x 20ft,2,2027,,250000,Sandhills,Sandhills,BH23 4AL,"Sandhills, Christchurch, Dorset",Parklink,Y,For Sale,
@@ -7173,7 +7221,6 @@ Carnaby,Ashdale Outlook,Carnaby Ashdale Outlook 2027,35ft x 12ft,2,2027,,54995,S
 Carnaby,Breakaway,Carnaby Breakaway 2027,35ft x 12ft,2,2027,,43995,Seawick,Seawick,CO16 8SG,"Seawick, Essex",Park Holidays,,New,Static Caravan
 Delta,Ascot,Delta Ascot 2017,30ft x 12ft,2,2017,,25995,Seawick,Seawick,CO16 8SG,"Seawick, Essex",Park Holidays,,Pre-Owned,Static Caravan
 Delta,Ascot,Delta Ascot 2018,30ft x 12ft,2,2018,,25995,Seawick,Seawick,CO16 8SG,"Seawick, Essex",Park Holidays,,Pre-Owned,Static Caravan
-Delta,Ascot,Delta Ascot 2017 (Static Caravan),30ft x 12ft,2,2017,,25995,Seawick Holiday Park,Seawick,CO16 8SG,"Seawick Holiday Park, Clacton-on-Sea, Essex",Myholidayparks,,,Static Caravan
 Delta,Ascot,Delta Ascot 2018,37ft x 12ft,3,2018,,34995,Seawick,Seawick,CO16 8SG,"Seawick, Essex",Park Holidays,,Pre-Owned,Static Caravan
 Delta,Feria,Delta Feria 2014,36ft x 12ft,3,2014,,24995,Seawick,Seawick,CO16 8SG,"Seawick, Essex",Park Holidays,,Pre-Owned,Static Caravan
 Delta,Radiant,Delta Radiant 2018,29ft x 12ft,2,2018,,24995,Seawick,Seawick,CO16 8SG,"Seawick, Essex",Park Holidays,,Pre-Owned,Static Caravan
@@ -7205,7 +7252,6 @@ Willerby,Malton,Willerby Malton Static Caravan - 2 Bedroom,35ft x 12ft,2,2023,,4
 Willerby,Malton,Willerby Malton 2026,35ft x 12ft,2,2026,,51995,Seawick,Seawick,CO16 8SG,"Seawick, Essex",Park Holidays,,New,Static Caravan
 Willerby,Malton Elite,Willerby Malton Elite 2025,40ft x 14ft,2,2025,,89995,Seawick,Seawick,CO16 8SG,"Seawick, Essex",Park Holidays,,New,Static Caravan
 Willerby,Midhurst,Willerby Midhurst 2024,35ft x 12ft,2,2024,,37995,Seawick,Seawick,CO16 8SG,"Seawick, Essex",Park Holidays,,New,Static Caravan
-Willerby,Midhurst,Willerby Midhurst 2024 (Static Caravan),35ft x 12ft,2,2024,,37995,Seawick Holiday Park,Seawick,CO16 8SG,"Seawick Holiday Park, Clacton-on-Sea, Essex",Myholidayparks,,,Static Caravan
 Willerby,Midhurst,Willerby Midhurst 2025,35ft x 12ft,2,2025,,38995,Seawick,Seawick,CO16 8SG,"Seawick, Essex",Park Holidays,,New,Static Caravan
 Willerby,Rio,Willerby Rio Static Caravan - 2 Bedroom,36ft x 12ft,2,2025,,51995,Seawick,Seawick,CO16 8SG,"Seawick, Nr Clacton-on-Sea, Essex",Parklink,,For Sale,
 Willerby,Rio Premier,Willerby Rio Premier Static Caravan - 3 Bedroom,37ft x 12ft,3,2015,,34995,Seawick,Seawick,CO16 8SG,"Seawick, Nr Clacton-on-Sea, Essex",Parklink,,For Sale,
@@ -7374,6 +7420,7 @@ ABI,Beverley,,39ft x 12ft,2,,,75000,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
 ABI,Ingleton,,40ft x 13ft,2,,,82500,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
 ABI,Keswick,,36ft x 12ft,2,,,45000,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
 ABI,Portofino,,40ft x 13ft,2,,,95000,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
+ABI,Portofino,ABI Portofino 2025,40ft x 13ft,2,2025,,120000,Holgates Silverdale Caravan Park,Silverdale,LA5 0SH,"Holgates Silverdale Caravan Park, Carnforth, Lancashire",Caravan4you,,,
 ABI,St David,,38ft x 12ft,2,,,78500,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
 ABI,St David,,40ft x 12ft,3,,,79000,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
 ABI,Wimbledon,,37ft x 12ft,2,,,61500,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
@@ -7382,7 +7429,7 @@ Swift,Bordeaux,,38ft x 12ft,2,,,70000,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
 Swift,Margaux,,38ft x 12ft,2,,,85000,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
 Victory,Ashberry,,38ft x 12ft,2,,,59000,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
 Victory,Cotswold,,40ft x 13ft,2,,,91700,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
-Willerby,Brookwood,,35ft x 12ft,2,,,57500,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
+Willerby,Brookwood,,35ft x 12ft,2,2025,,57500,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
 Willerby,Castleton,,38ft x 12ft,2,,,45000,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
 Willerby,Gainsborough,,35ft x 12ft,2,,,70000,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
 Willerby,Leven,,38ft x 12ft,2,,,58500,Silverdale,Silverdale,LA5 0SH,,Holgates,,,
@@ -7720,11 +7767,15 @@ Europa,Seqouia,,42ft x 13ft,,2020,,55995,Spring Willows Holiday Park,Spring Will
 Swift,Burgundy,,35ft x 12ft,2,,,29995,Spring Willows Holiday Park,Spring Willows Holiday Park,YO12 4SB,,Inspire Leisure,,,Static Caravan
 Swift,Margaux,,38ft x 12ft,2,2026,,69995,Spring Willows Holiday Park,Spring Willows Holiday Park,YO12 4SB,,Inspire Leisure,,,Static Caravan
 ABI,Coworth,2012 ABI Coworth,,2,2012,,29995,Springfield Retreat Holiday Park,Springfield Retreat,EX6 6JN,"Springfield Retreat Holiday Park, Exeter, Devon",Myholidayparks,,,
+Atlas,Image,2019 Atlas Image,,3,2019,,57500,Springfield Retreat,Springfield Retreat,EX6 6EW,,Tempo Leisure,,,Static Caravan
 Swift,Auvergne,2015 SWIFT  AUVERGNE,38ft x 12ft,1,2015,,49000,Springfield Retreat Holiday Park,Springfield Retreat,EX6 6JN,"Springfield Retreat Holiday Park, Exeter, Devon",Myholidayparks,,,
+Swift,Bordeaux,2025 Swift Bordeaux,,2,2025,,59500,Springfield Retreat,Springfield Retreat,EX6 6EW,,Tempo Leisure,,,Static Caravan
 Swift,Bordeaux,Swift Bordeaux Static Caravan - 2 Bedroom,38ft x 12ft,2,2025,,60000,Springfield Retreat,Springfield Retreat,EX6 6JN,"Springfield Retreat, Dartmoor, Devon",Parklink,,For Sale,
 Swift,S-Pod,,28ft x 13ft,2,2021,,39995,Springfield Retreat,Springfield Retreat,EX6 6JN,,Harvey Longsons,,,
 Willerby,Malton,Willerby Malton Static Caravan - 2 Bedroom,35ft x 12ft,2,2023,,36000,Springfield Retreat,Springfield Retreat,EX6 6JN,"Springfield Retreat, Dartmoor, Devon",Parklink,,For Sale,
 Willerby,Malton,2023 Willerby Malton,,2,2023,,42500,Springfield Retreat Holiday Park,Springfield Retreat,EX6 6JN,"Springfield Retreat Holiday Park, Exeter, Devon",Myholidayparks,,,
+Willerby,Manor,,,2,2024,,58995,Springfield Retreat,Springfield Retreat,EX6 6EW,,Tempo Leisure,,,Static Caravan
+Willerby,New Holland,2026 Willerby New Holland,,2,2026,,135000,Springfield Retreat,Springfield Retreat,EX6 6EW,,Tempo Leisure,,,Static Caravan
 Willerby,Vogue Classique,2021 WILLERBY VOGUE CLASSIQUE,43ft x 14ft,2,2021,,79995,Springfield Retreat Holiday Park,Springfield Retreat,EX6 6JN,"Springfield Retreat Holiday Park, Exeter, Devon",Myholidayparks,,,
 ABI,Oakley,"ABI, Oakley",28ft x 12ft,2,2016,,32995,Springfield Retreat Lodge Park,Springfield Retreat Lodge Park,EX6 6JN,"Springfield Retreat Lodge Park, Devon",My Holiday Caravan - Springfield Retreat Lodge Park,,,
 Carnaby,Langham,"Carnaby, Langham",41ft x 13ft,2,2026,,105000,Springfield Retreat Lodge Park,Springfield Retreat Lodge Park,EX6 6JN,"Springfield Retreat Lodge Park, Devon",My Holiday Caravan - Springfield Retreat Lodge Park,,,
@@ -8000,14 +8051,14 @@ Willerby,Horsham,Willerby Horsham 2025,40ft x 20ft,2,2025,,155995,Suffolk Sands,
 Willerby,Jevington,Willerby Jevington 2027,35ft x 12ft,2,2027,,74995,Suffolk Sands,Suffolk Sands Holiday Park,IP11 2TS,"Suffolk Sands, Suffolk",Park Holidays,,New,Static Caravan
 Willerby,Magnum,Willerby Magnum 2013,28ft x 10ft,2,2013,,22995,Suffolk Sands,Suffolk Sands Holiday Park,IP11 2TS,"Suffolk Sands, Suffolk",Park Holidays,,Pre-Owned,Static Caravan
 Willerby,Midhurst,,35ft x 12ft,2,2024,,45995,Suffolk Sands Holiday Park,Suffolk Sands Holiday Park,IP11 2TS,,Harvey Longsons,,,
+ABI,Beverley,,39ft x 12ft,2,2024,,129000,Sun Haven Valley Holiday Park,Sun Haven Holiday Park,TR8 4BQ,,Harvey Longsons,,,Lodge
 ABI,Coworth,ABI Coworth Holiday Home | 2021,36ft x 12ft,2,2021,,67000,Sun Haven Holiday Park,Sun Haven Holiday Park,TR8 4BQ,,Lovat Parks,,,
+ABI,Kielder,,,2,2026,,279000,Sun Haven Valley Holiday Park,Sun Haven Holiday Park,TR8 4BQ,,Harvey Longsons,,,Lodge
+Atlas,Lilac Lodge,Atlas Lilac,,3,2021,,199000,Sun Haven Valley Holiday Park,Sun Haven Holiday Park,TR8 4BQ,,Harvey Longsons,,,Lodge
+Victory,Franklin,,,2,2025,,279000,Sun Haven Valley Holiday Park,Sun Haven Holiday Park,TR8 4BQ,,Harvey Longsons,,,Lodge
+Victory,Parkview,,,2,2023,,199000,Sun Haven Valley Holiday Park,Sun Haven Holiday Park,TR8 4BQ,,Harvey Longsons,,,Lodge
+Victory,Riverwood Lodge,Victory Riverwood,41ft x 13ft,2,2023,,152000,Sun Haven Valley Holiday Park,Sun Haven Holiday Park,TR8 4BQ,,Harvey Longsons,,,Lodge
 Victory,Stonewood,Victory Stonewood Holiday Home | 2022,36ft x 12ft,2,2022,,78000,Sun Haven Holiday Park,Sun Haven Holiday Park,TR8 4BQ,,Lovat Parks,,,
-ABI,Beverley,,39ft x 12ft,2,2024,,129000,Sun Haven Valley Holiday Park,Sun Haven Valley Holiday Park,,,Harvey Longsons,,,Lodge
-ABI,Kielder,,,2,2026,,279000,Sun Haven Valley Holiday Park,Sun Haven Valley Holiday Park,,,Harvey Longsons,,,Lodge
-Atlas,Lilac Lodge,Atlas Lilac,,3,2021,,199000,Sun Haven Valley Holiday Park,Sun Haven Valley Holiday Park,,,Harvey Longsons,,,Lodge
-Victory,Franklin,,,2,2025,,279000,Sun Haven Valley Holiday Park,Sun Haven Valley Holiday Park,,,Harvey Longsons,,,Lodge
-Victory,Parkview,,,2,2023,,199000,Sun Haven Valley Holiday Park,Sun Haven Valley Holiday Park,,,Harvey Longsons,,,Lodge
-Victory,Riverwood Lodge,Victory Riverwood,41ft x 13ft,2,2023,,152000,Sun Haven Valley Holiday Park,Sun Haven Valley Holiday Park,,,Harvey Longsons,,,Lodge
 ABI,Arizona,,28ft x 10ft,2,,,12995,Sun Valley Caravan Park,Sun Valley Caravan Park,LL18 5UD,,SF Parks,,,Static Caravan
 ABI,Coworth,,28ft x 10ft,2,,,19995,Sun Valley Caravan Park,Sun Valley Caravan Park,LL18 5UD,,SF Parks,,,Static Caravan
 ABI,Sunrise,,28ft x 10ft,2,2009,,11995,Sun Valley Caravan Park,Sun Valley Caravan Park,LL18 5UD,,North Wales Caravans,,,
@@ -8715,11 +8766,9 @@ ABI,Wimbledon,ABI Wimbledon 2027,37ft x 12ft,2,2027,,90000,Tremfan Lodge Park,Tr
 Delta,Wadhurst,Delta Wadhurst Static Caravan - 2 Bedroom,35ft x 12ft,2,2022,,47995,Trevella,Trevella,,"Trevella, Newquay, Cornwall",Parklink,,For Sale,
 ABI,Summerbreeze,,36ft x 12ft,2,2014,,29995,Trevella Holiday Park,Trevella Holiday Park,TR8 5EW,,Harvey Longsons,,,
 ABI,Superior,ABI Superior 2026,40ft x 20ft,2,2026,,159995,Trevella,Trevella Holiday Park,TR8 5EW,"Trevella, Cornwall",Park Holidays,Y,New,Static Caravan
-ABI,Ticehurst,ABI Ticehurst 2025 (Villa),40ft x 13ft,2,2025,,94995,Trevella Holiday Park,Trevella Holiday Park,TR8 5EW,"Trevella Holiday Park, Newquay, Cornwall",Myholidayparks,,,Villa
 ABI,Ticehurst,ABI Ticehurst 2025,40ft x 13ft,3,2025,,104995,Trevella,Trevella Holiday Park,TR8 5EW,"Trevella, Cornwall",Park Holidays,,New,Static Caravan
 ABI,Trieste,ABI Trieste 2021,36ft x 12ft,2,2021,,44995,Trevella,Trevella Holiday Park,TR8 5EW,"Trevella, Cornwall",Park Holidays,,Pre-Owned,Static Caravan
 ABI,Trieste,2021 ABI Trieste,12ft x 35ft,3,2021,,44995,Trevella Holiday Park,Trevella Holiday Park,TR8 5EW,"Trevella Holiday Park, Newquay",Parkmove,,,
-ABI,Trieste,ABI Trieste 2021 (Static Caravan),36ft x 12ft,3,2021,,44995,Trevella Holiday Park,Trevella Holiday Park,TR8 5EW,"Trevella Holiday Park, Newquay, Cornwall",Myholidayparks,,,Static Caravan
 Atlas,Heritage,2022 Atlas Heritage,38ft x 12ft,2,2022,,84995,Trevella Holiday Park,Trevella Holiday Park,TR8 5EW,"Trevella Holiday Park, Newquay, Cornwall",Myholidayparks,,,
 Atlas,Ruby,Atlas Ruby 2015,35ft x 12ft,2,2015,,34995,Trevella,Trevella Holiday Park,TR8 5EW,"Trevella, Cornwall",Park Holidays,,Pre-Owned,Static Caravan
 Atlas,Wisteria,2022 Atlas Wisteria,40ft x 20ft,2,2022,,199995,Trevella Holiday Park,Trevella Holiday Park,TR8 5EW,"Trevella Holiday Park, Newquay, Cornwall",Myholidayparks,Y,,
@@ -8797,6 +8846,7 @@ Aspire,Menai,"Aspire, Menai",40ft x 20ft,2,2025,,184462,Ullswater Heights,Ullswa
 Love Holiday Homes,Whinfell,Love Whinfell,41ft x 14ft,2,2025,,125000,Ullswater Heights,Ullswater Heights,CA11 0JB,,Harvey Longsons,,,Lodge
 Pemberton,Arrondale,"Pemberton, Arrondale",42ft x 16ft,2,2019,,125000,Ullswater Heights,Ullswater Heights,CA11 0JB,"Ullswater Heights, Lake District And Cumbria",My Holiday Caravan - Ullswater Heights,Y,,
 Pemberton,Arrondale,"Pemberton, Arrondale",40ft x 16ft,2,2019,,130000,Ullswater Heights,Ullswater Heights,CA11 0JB,"Ullswater Heights, Lake District And Cumbria",My Holiday Caravan - Ullswater Heights,Y,,
+Victory,Franklin,,42ft x 20ft,2,,,228687,Ullswater Heights,Ullswater Heights,CA11 0JB,,Tempo Leisure,Y,,Static Caravan
 Victory,Monaco Duo,"Victory, Monaco Duo",41ft x 20ft,3,2021,,127000,Ullswater Heights,Ullswater Heights,CA11 0JB,"Ullswater Heights, Lake District And Cumbria",My Holiday Caravan - Ullswater Heights,Y,,
 Victory,Riverwood Lodge,"Victory, Riverwood",41ft x 13ft,,2021,,80000,Ullswater Heights,Ullswater Heights,CA11 0JB,"Ullswater Heights, Lake District And Cumbria",My Holiday Caravan - Ullswater Heights,,,
 Willerby,Acorn,,,2,2022,,,Ullswater Heights,Ullswater Heights,CA11 0JB,,Harvey Longsons,,,Lodge
@@ -9067,16 +9117,19 @@ Europa,Redwood,,35ft x 12ft,,2026,,99495,Westbrook Farm Caravan Park,Westbrook F
 Victory,Ripley,,35ft x 12ft,2,2026,,64995,Westbrook Farm Caravan Park,Westbrook Farm Caravan Park,TA9 4HQ,,Somerset Leisure,,New,Static Caravan
 Victory,Riverwood Lodge,Victory Riverwood,35ft x 12ft,,2026,,99495,Westbrook Farm Caravan Park,Westbrook Farm Caravan Park,TA9 4HQ,,Somerset Leisure,,New,Static Caravan
 Victory,Wisteria Waterside,,40ft x 20ft,,2026,,139995,Westbrook Farm Caravan Park,Westbrook Farm Caravan Park,TA9 4HQ,,Somerset Leisure,Y,New,Static Caravan
-ABI,Kielder,2022 ABI Kielder,,3,2022,,170000,Westlands Country Park,Westlands Country Park,DG12 6RS,"Westlands Country Park, Annan, Dumfries & Galloway",Myholidayparks,,,
+ABI,Kielder,,41ft x 20ft,3,2022,,150000,Westlands Country Park,Westlands Country Park,DG12 6RS,,Westlands Country Park,Y,,Lodge
 Atlas,Debonair,,42ft x 22ft,3,2022,,,Westlands Country Park,Westlands Country Park,DG12 6RS,"Westlands Country Park, Annan, Dumfries & Galloway",Myholidayparks,Y,,
+Atlas,Debonair,,42ft x 22ft,3,,,,Westlands Country Park,Westlands Country Park,DG12 6RS,,Westlands Country Park,Y,,Lodge
 Atlas,Oakwood Lodge,2022 Atlas Oakwood,40ft x 20ft,2,2022,,,Westlands Country Park,Westlands Country Park,DG12 6RS,"Westlands Country Park, Annan, Dumfries & Galloway",Myholidayparks,Y,,
-Swift,Toronto Lodge,2022 Swift Toronto,40ft x 20ft,3,2022,,164950,Westlands Country Park,Westlands Country Park,DG12 6RS,"Westlands Country Park, Annan, Dumfries & Galloway",Myholidayparks,Y,,
-Tingdene,Savannah,Tingdene Savannah Centre Lounge,40ft x 15ft,2,2022,,150000,Westlands Country Park,Westlands Country Park,DG12 6RS,"Westlands Country Park, Annan, Dumfries & Galloway",Myholidayparks,,,
+Swift,Toronto,,40ft x 20ft,3,2022,,164950,Westlands Country Park,Westlands Country Park,DG12 6RS,,Westlands Country Park,Y,,Lodge
+Tingdene,Savannah,,40ft x 15ft,2,2022,,125000,Westlands Country Park,Westlands Country Park,DG12 6RS,,Westlands Country Park,,,Lodge
 Victory,Faraday,2022 Victory Faraday,,2,2022,,,Westlands Country Park,Westlands Country Park,DG12 6RS,"Westlands Country Park, Annan, Dumfries & Galloway",Myholidayparks,,,
-Victory,Lakewood Lodge,2022 Victory Lakewood,42ft x 13ft,2,2022,,101950,Westlands Country Park,Westlands Country Park,DG12 6RS,"Westlands Country Park, Annan, Dumfries & Galloway",Myholidayparks,,,
+Victory,Lakewood,,42ft x 13ft,2,2022,,101950,Westlands Country Park,Westlands Country Park,DG12 6RS,,Westlands Country Park,,,Lodge
 Victory,Parkview,2022 Victory Parkview Centre Lounge,40ft x 20ft,2,2022,,119950,Westlands Country Park,Westlands Country Park,DG12 6RS,"Westlands Country Park, Annan, Dumfries & Galloway",Myholidayparks,Y,,
-Victory,Parkview,2022 Victory Parkview,40ft x 20ft,2,2022,,159950,Westlands Country Park,Westlands Country Park,DG12 6RS,"Westlands Country Park, Annan, Dumfries & Galloway",Myholidayparks,Y,,
-Willerby,Mulberry,2018 Willerby Mulberry,40ft x 20ft,2,2018,,174950,Westlands Country Park,Westlands Country Park,DG12 6RS,"Westlands Country Park, Annan, Dumfries & Galloway",Myholidayparks,Y,,
+Victory,Parkview,,40ft x 20ft,2,2022,,159950,Westlands Country Park,Westlands Country Park,DG12 6RS,,Westlands Country Park,Y,,Lodge
+Victory,Parkview Centre Lounge,,40ft x 20ft,2,2018,,119950,Westlands Country Park,Westlands Country Park,DG12 6RS,,Westlands Country Park,Y,,Lodge
+Victory,Stargazer,,,1,,,59950,Westlands Country Park,Westlands Country Park,DG12 6RS,,Westlands Country Park,,,Lodge
+Willerby,Mulberry,,40ft x 20ft,2,2018,,145000,Westlands Country Park,Westlands Country Park,DG12 6RS,,Westlands Country Park,Y,,Lodge
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,83995,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,"Weymouth Bay Holiday Park, Preston",Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,"Weymouth Bay Holiday Park, Preston",Haven,,New,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,"Weymouth Bay Holiday Park, Preston",Haven,,Pre-order,Static Caravan
@@ -9344,7 +9397,6 @@ Willerby,Vacation,2015 Willerby Vacation,35ft x 12ft,2,2015,,15000,Whitstable,Wh
 Willerby,Westmorland,2010 Willerby Westmorland,35ft x 12ft,2,2010,,9500,Whitstable,Whitstable,,,Homing Park,,,Static Caravan
 Swift,Ardennes,,36ft x 12ft,2,2020,,39995,Widemouth Bay Caravan Park,Widemouth Bay Caravan Park,EX23 0DF,,John Fowler Holidays,,,
 Willerby,Skye,,35ft x 12ft,2,2020,,42995,Widemouth Bay Caravan Park,Widemouth Bay Caravan Park,EX23 0DF,,John Fowler Holidays,,,
-Willerby,Skye,Willerby Skye Static Caravan - 2 Bedroom,35ft x 12ft,2,2020,,44000,Widemouth Bay Caravan Park,Widemouth Bay Caravan Park,EX23 0DF,"Widemouth Bay Caravan Park, Bude, Cornwall",Parklink,,For Sale,
 ABI,Ambleside,ABI Ambleside Static Caravan - 2 Bedroom,41ft x 13ft,2,2025,,70000,Wilberfoss Holiday Park,Wilberfoss Holiday Park,YO41 5PF,"Wilberfoss Holiday Park, York, East Yorkshire",Parklink,,For Sale,
 ABI,Beverley,ABI Beverley Static Caravan - 2 Bedroom,39ft x 12ft,2,2026,,69300,Wilberfoss Holiday Park,Wilberfoss Holiday Park,YO41 5PF,"Wilberfoss Holiday Park, York, North Yorkshire",Parklink,,For Sale,
 Victory,Baywood,Victory Baywood Static Caravan - 2 Bedroom,38ft x 12ft,2,2025,,50000,Wilberfoss Holiday Park,Wilberfoss Holiday Park,YO41 5PF,"Wilberfoss Holiday Park, York, North Yorkshire",Parklink,,For Sale,
@@ -9431,9 +9483,10 @@ Carnaby,Chantry Lodge,Pre-Owned Carnaby Chantry Lodge 41×13 2 Bed 2022 (2022),4
 Carnaby,Rosedale,Pre-Owned Carnaby Rosedale 39×12 2B 2019 (2019),39ft x 12ft,2,2019,,24950,Willow Tree,Willow Tree,LA11 7LU,"Willow Tree, Cumbria",Daly Parks,,,
 Willerby,Expression,Pre-Owned Willerby Expression 35×12 2 bed 2018 (2018),35ft x 12ft,2,2018,,,Willow Tree,Willow Tree,LA11 7LU,"Willow Tree, Cumbria",Daly Parks,,,
 Willerby,Seasons,,35ft x 12ft,2,2021,,25000,Willow Tree Holiday Park,Willow Tree Holiday Park,LA11 7LU,,Harvey Longsons,,,
-Pemberton,Avon,,38ft x 12ft,2,,,90000,Willowbank Holiday Park,Willowbank Holiday Park,PR8 3ST,,Willowbank Holiday Park,,New,Static Caravan
-Pemberton,Marlow,,38ft x 12ft,2,,,92000,Willowbank Holiday Park,Willowbank Holiday Park,PR8 3ST,,Willowbank Holiday Park,,New,Static Caravan
-Swift,Bordeaux,,38ft x 12ft,2,,,80000,Willowbank Holiday Park,Willowbank Holiday Park,PR8 3ST,,Willowbank Holiday Park,,New,Static Caravan
+Pemberton,Avon,,38ft x 12ft,2,2026,Y,90000,Willowbank Holiday Park,Willowbank Holiday Park,PR8 3ST,,Willowbank Holiday Park,,,Static Caravan
+Pemberton,Marlow,,38ft x 12ft,2,2026,Y,92000,Willowbank Holiday Park,Willowbank Holiday Park,PR8 3ST,,Willowbank Holiday Park,,,Static Caravan
+Pemberton,Regent,,,2,,,89000,Willowbank Holiday Park,Willowbank Holiday Park,PR8 3ST,,Willowbank Holiday Park,,,Static Caravan
+Swift,Bordeaux,,38ft x 12ft,2,2026,Y,80000,Willowbank Holiday Park,Willowbank Holiday Park,PR8 3ST,,Willowbank Holiday Park,,,Static Caravan
 Atlas,Heritage,,36ft x 12ft,2,,,60000,Willowgrove Leisure Park,Willowgrove Leisure Park,FY6 0RB,,UK Leisure Parks,,Pre-Owned,Static Caravan
 Atlas,Heritage Ascot,Heritage Ascot,45ft x 20ft,2,,,149000,Willowgrove Leisure Park,Willowgrove Leisure Park,FY6 0RB,,UK Leisure Parks,Y,Pre-Owned,Lodge
 BK Bluebird,Seville,Bk Seville,35ft x 12ft,2,,,25000,Willowgrove Leisure Park,Willowgrove Leisure Park,FY6 0RB,,UK Leisure Parks,,Pre-Owned,Static Caravan
@@ -9572,6 +9625,10 @@ Victory,Versailles,,40ft x 20ft,2,2021,,,Witton Castle Country Park,Witton Castl
 Willerby,Dorchester,2022 Willerby Dorchester,43ft x 14ft,2,2022,,99995,Witton Castle Country Park,Witton Castle Country Park,DL14 0DE,"Witton Castle Country Park, Bishop Auckland, County Durham",Myholidayparks,,,
 Willerby,Malton,,37ft x 12ft,3,2023,,44995,Witton Castle Country Park,Witton Castle Country Park,DL14 0DE,,Witton Castle Country Park,,Pre-Owned,Static Caravan
 Willerby,Salisbury,,38ft x 12ft,,2026,,68995,Witton Castle Country Park,Witton Castle Country Park,DL14 0DE,,Witton Castle Country Park,,New,Static Caravan
+Europa,Sequoia,,42ft x 13ft,,2023,,77500,Wold View Country Park,Wold View Country Park,LN8 3YR,Wold View Country Park Pelham Road,Tempo Leisure,,,Static Caravan
+Victory,Baywood,,,2,2023,,49995,Wold View Country Park,Wold View Country Park,LN8 3YR,Wold View Country Park Pelham Road,Tempo Leisure,,,Static Caravan
+Willerby,Malton Elite,,40ft x 14ft,3,2024,,94995,Wold View Country Park,Wold View Country Park,LN8 3YR,Wold View Country Park Pelham Road,Tempo Leisure,,,Static Caravan
+Willerby,Manor,,38ft x 12ft,3,2024,,72000,Wold View Country Park,Wold View Country Park,LN8 3YR,Wold View Country Park Pelham Road,Tempo Leisure,,,Static Caravan
 Willerby,Ashford,,35ft x 12ft,2,2026,,,Wolsingham,Wolsingham,,,Ideal Caravans,,,
 Willerby,Rio Compact,,32ft x 10ft,2,2026,,37995,Wolsingham,Wolsingham,,,Ideal Caravans,,,
 ABI,Beverley,ABI Beverley 2027,39ft x 13ft,2,2027,,114995,Wood Farm,Wood Farm,DT6 6BT,"Wood Farm, Dorset",Park Holidays,,New,Static Caravan
