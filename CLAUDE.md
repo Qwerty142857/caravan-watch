@@ -563,6 +563,17 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   McCarthy's (mccarthyparks.co.uk). Caravan4you's Bay View / Beetham / Silverdale adverts are Holgates parks. Westlands' website and phone filled in.
 - cove.co.uk says Haven has managed Seal Bay since September 2026: its homes may move to Haven's website.
 
+## December published and readers connected (27 Dec 2026)
+- December (9,675 listings) went live 27 Dec 2026 (PR #48). Owner chose to keep the ~1,240 listing-site homes not shown on read parks' own sites.
+- The new readers ARE now connected in `combined_full_scraper.py` (528,685 bytes; replaces "still to be connected" above). Sent as
+  `january_scraper_update.zip` (also aliases, parks list, both reader files). In `OPERATOR_SITE_SCRIPTS`: John Fowler, Ladram Bay, Myholidayparks
+  (still a back-up source) from `redesigned_sites_scraper.py`; 18 entries from `new_sites_scraper.py`. Tempo Leisure is in `BACKUP_SOURCES` and
+  `_drop_tempo_on_read_parks()` leaves it out on parks an operator site gave us. Parklink's page limit is 250 (was 100). Latest year allowed = next year.
+- Tested by running the real program from here on just those 21 entries (1,003 rows, no failures). Creebridge 0 (out of stock) and Andrewshayes 0 (403 from
+  here; should work on the owner's PC - check). Not tested here: `make_model_cleanup.py`, `new_parks_scraper.py` (not available) and Parklink's extra pages.
+- Anglesey Caravan Parks' for-sale page no longer shows the 2 homes added by hand (Willerby Avonmore, Pemberton Abingdon) when read on 27 Dec, only a
+  Swift Vendee Lodge 2023 with no price: check with the owner before carrying them into January.
+
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
   no-year "new" listings) – owner to decide.
