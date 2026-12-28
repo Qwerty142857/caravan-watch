@@ -20,7 +20,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `map.html` | Park search by region/county/chain – reads `parks.json`, `counties.json`, `regions.json`, `towns.json`, `postcodes.json` |
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
-| `data.json` | This month's listings (~10.4k rows, list of objects) |
+| `data.json` | This month's listings (~9.6k rows, list of objects) |
 | `parks.json` / `parks_for_website.csv` | Master parks list (2,636 parks on 28 Dec 2026, after the red-park clean-up went region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug to Dec 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
@@ -573,6 +573,20 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
 - Left out: Meadfoot = Meadfoot Lodge Park, part of Hurst Lea Caravan Park (PR3 0YP, already listed). Saxdale House Farm (Caravan Club certificated
   site, 01723 892346), Newry Grange (CL) and The Ranch, Irton (5 pitches + pods, Pitchup only) - tiny touring sites, offered to the owner. Foxwist Green,
   Tyddyn Ucha (holiday licences), Elm Lodge HU11 4AZ (exists: pods, fishing lake), Goodwin, Landguard - no website or phone found. The other 14 not found.
+
+## Duplicates taken out of the monthly archive (28 Dec 2026)
+- Owner's request: remove duplicate listings from the stored months, dropping the listing-site copy. 4,233 copies removed: Aug 10,095 -> **8,593**,
+  Sep 8,675 -> **7,730**, Oct 9,852 -> **8,924**, Nov 10,190 -> **9,360**, Dec 9,675 -> **9,647** (`data.json` changed in step). Only
+  listing sites (3,478) and brokers (755) lost rows; no park, operator or dealer advert was removed. Log sent to the owner
+  (`caravan_watch_duplicates_removed.csv`).
+- Rules as agreed on 15 Dec (same park + make + model, year +-1, size +-1ft, price within 20%, one copy per advert per listing site), but
+  stricter: a price more than 2% apart also needs the same bedrooms, year and model; "another park of the same group" only for an identical
+  home from 2024 or older, because groups sell the same new model at one price on several parks. Kept adverts took a missing
+  year/size/bedrooms/postcode from the copy.
+- Left alone: identical adverts on the same website (separate units), and same-named parks with different postcodes (e.g. the two
+  identical adverts at "Seaview" CT5 2RY and CH8 9JS). Don't re-run on cleaned files: it would start on second units.
+- History notes in months.json say how many copies came out. Counting homes ACROSS months: park spellings differ between months
+  ("Coghurst Hall" / "Coghurst Hall Holiday Park"), so match on postcode or a tidied name, not canonical_park alone.
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
