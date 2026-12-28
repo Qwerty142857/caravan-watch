@@ -21,7 +21,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~10.4k rows, list of objects) |
-| `parks.json` / `parks_for_website.csv` | Master parks list (2,632 parks on 19 Dec 2026, shrinking as the red-park clean-up goes region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
+| `parks.json` / `parks_for_website.csv` | Master parks list (2,636 parks on 28 Dec 2026, after the red-park clean-up went region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug to Dec 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
 | `build_places.py` | `python build_places.py data.json` – sets each listing's `county`/`region` (park → postcode district → town → county in advert; same outlines as the pages). Run by `website_update.py` |
@@ -562,6 +562,17 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
 - The two Castle View parks were mixed up: castleviewpark.co.uk is Castle View Holiday Park, Harlech (LL46 2UG); Castle View Caravan Park LA6 1FE is
   McCarthy's (mccarthyparks.co.uk). Caravan4you's Bay View / Beetham / Silverdale adverts are Holgates parks. Westlands' website and phone filled in.
 - cove.co.uk says Haven has managed Seal Bay since September 2026: its homes may move to Haven's website.
+
+## The 27 Site Fees parks with no website, checked (28 Dec 2026)
+- Searched online under the red-park rules; results in the Site Fees Sheet, tab "Check before next run", column G. None was in the December run
+  (not on the list then) and no live listing is at any of them.
+- Added 4, all phone only (data_source "sitefees.co.uk check (Dec 2026)"): Eryrys Park CH7 4BF (Denbighshire, 01824 780866), Hales Hill Park YO23 7BW
+  (Site Fees' "Hales Hill Farm Caravan Site"; 07766 836354; haleshillpark.co.uk seen on one directory only), Lound House Farm Caravan Park YO22 5HY
+  (touring, 01947 810383), South Moor Country Park YO42 2NX (Site Fees' "South Moor Park" YO42 4HX is a Barmby Moor village postcode; the park is on
+  The Balk beside South Lea, same postcode and point; 01759 388060 from one directory, an older entry says 01759 301216). Parks list **2,636**.
+- Left out: Meadfoot = Meadfoot Lodge Park, part of Hurst Lea Caravan Park (PR3 0YP, already listed). Saxdale House Farm (Caravan Club certificated
+  site, 01723 892346), Newry Grange (CL) and The Ranch, Irton (5 pitches + pods, Pitchup only) - tiny touring sites, offered to the owner. Foxwist Green,
+  Tyddyn Ucha (holiday licences), Elm Lodge HU11 4AZ (exists: pods, fishing lake), Goodwin, Landguard - no website or phone found. The other 14 not found.
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
