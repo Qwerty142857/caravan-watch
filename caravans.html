@@ -872,6 +872,7 @@
         <a href="compare.html">Compare</a>
         <a href="caravans.html" class="active">All listings</a>
         <a href="map.html">park search</a>
+        <a href="manufacturers.html">Manufacturers</a>
         <a href="history.html">Past months</a>
       </nav>
     </div>
@@ -2228,6 +2229,18 @@
     showParkBanner(park, matches.length > 0);
   }
 
+  // Deep link from manufacturer.html: caravans.html?make=Willerby
+  function applyIncomingMake() {
+    const want = (new URLSearchParams(window.location.search).get('make') || '').trim().toLowerCase();
+    if (!want) return;
+    const hit = filterOptionsData.make.find(o => String(o.value).toLowerCase() === want);
+    if (!hit) return;
+    state.filters.make.add(hit.value);
+    renderMsOptions('make', '');
+    updateMsToggleLabel('make');
+    syncModelControl();
+  }
+
   function showParkBanner(park, matched) {
     const main = document.querySelector('main');
     const banner = document.createElement('div');
@@ -2268,6 +2281,7 @@
       wireControls();
       applyIncomingSearch();
       applyIncomingPark();
+      applyIncomingMake();
       setUpdatedBadge(ALL_DATA);
       render();
     } catch (err) {

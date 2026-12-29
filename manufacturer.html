@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Manufacturer &middot; Static Caravan Watch</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #16283A;
+    --navy: #122536;
+    --navy-deep: #0C1B29;
+    --cream: #F6F0E4;
+    --card: #FFFDF8;
+    --mustard: #E8A93D;
+    --mustard-dark: #8A5F1E;
+    --teal: #1F6F6E;
+    --coral: #C6503F;
+    --line: #DFD5C1;
+    --muted: #6B6558;
+    --font-display: 'Bebas Neue', sans-serif;
+    --font-body: 'Inter', system-ui, -apple-system, sans-serif;
+  }
+
+  * { box-sizing: border-box; }
+
+  body {
+    margin: 0;
+    font-family: var(--font-body);
+    background: var(--cream);
+    color: var(--ink);
+    line-height: 1.5;
+  }
+
+  a { color: var(--teal); }
+
+  /* ---------- Header (shared across the site) ---------- */
+  header.hero {
+    position: relative;
+    overflow: hidden;
+    background: var(--navy-deep);
+    color: var(--cream);
+    padding: 0 0 28px;
+  }
+
+  /* soft colour wash + fine texture, all in CSS so nothing extra to load */
+  header.hero::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+      radial-gradient(90ch 50ch at 88% -10%, rgba(232, 169, 61, 0.22), transparent 62%),
+      radial-gradient(80ch 46ch at 4% 106%, rgba(31, 111, 110, 0.42), transparent 64%),
+      linear-gradient(160deg, #16304A 0%, var(--navy) 46%, var(--navy-deep) 100%);
+  }
+
+  header.hero::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    opacity: 0.05;
+    background-image:
+      repeating-linear-gradient(135deg, rgba(246, 240, 228, 0.9) 0 1px, transparent 1px 9px);
+  }
+
+  /* ---------- Top bar ---------- */
+  .topbar-wrap {
+    position: relative;
+    z-index: 3;
+    border-bottom: 1px solid rgba(246, 240, 228, 0.14);
+  }
+
+  .topbar {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 15px 24px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 12px 22px;
+  }
+
+  .topbar-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    text-decoration: none;
+    color: var(--cream);
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 21px;
+    letter-spacing: 0.03em;
+    line-height: 1;
+    white-space: nowrap;
+  }
+
+  .topbar-brand .mark {
+    width: 9px;
+    height: 9px;
+    border-radius: 2px;
+    background: var(--mustard);
+    transform: rotate(45deg);
+    flex-shrink: 0;
+  }
+
+  nav.topbar-nav {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 20px;
+  }
+
+  nav.topbar-nav a {
+    color: #C3D0DA;
+    text-decoration: none;
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.05em;
+    text-transform: uppercase;
+    border-bottom: 2px solid transparent;
+    padding-bottom: 3px;
+    transition: color 0.16s ease, border-color 0.16s ease;
+  }
+
+  nav.topbar-nav a:hover { color: var(--mustard); }
+  nav.topbar-nav a.active { color: var(--mustard); border-bottom-color: var(--mustard); }
+  nav.topbar-nav a:focus-visible { outline: 2px solid var(--mustard); outline-offset: 3px; border-radius: 2px; }
+
+  .hero-inner {
+    position: relative;
+    z-index: 1;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 40px 24px 0;
+  }
+
+  .hero-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    font-size: 11.5px;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--mustard);
+    font-weight: 600;
+    background: rgba(232, 169, 61, 0.12);
+    border: 1px solid rgba(232, 169, 61, 0.34);
+    padding: 6px 14px;
+    border-radius: 999px;
+    margin: 0 0 16px;
+  }
+  .hero-eyebrow .dot {
+    width: 6px; height: 6px; border-radius: 50%;
+    background: var(--mustard);
+  }
+
+  h1.hero-title {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(44px, 8vw, 76px);
+    letter-spacing: 0.005em;
+    margin: 0 0 12px;
+    line-height: 0.9;
+  }
+  h1.hero-title .accent { color: var(--mustard); }
+
+  .hero-sub {
+    font-size: 16.5px;
+    color: #CFDAE2;
+    max-width: 52ch;
+    margin: 0;
+  }
+
+  @media (max-width: 640px) {
+    header.hero { padding: 0 0 24px; }
+    .hero-inner { padding-top: 32px; }
+    .topbar { gap: 10px 16px; }
+    nav.topbar-nav { gap: 14px; }
+    nav.topbar-nav a { font-size: 11.5px; }
+  }
+
+
+  main {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 32px 24px 60px;
+  }
+
+  .page-eyebrow {
+    font-size: 12px;
+    letter-spacing: 0.14em;
+    text-transform: uppercase;
+    color: var(--teal);
+    font-weight: 600;
+    margin: 0 0 4px;
+  }
+
+  h2.page-title {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: clamp(32px, 6vw, 48px);
+    letter-spacing: 0.01em;
+    margin: 0 0 6px;
+    line-height: 0.95;
+  }
+
+  .page-intro {
+    color: var(--muted);
+    font-size: 14.5px;
+    max-width: 62ch;
+    margin: 0 0 26px;
+  }
+
+  .page-intro strong { color: var(--ink); }
+  .park-back {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: none;
+    border: 0;
+    padding: 0;
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--teal);
+    text-decoration: none;
+    cursor: pointer;
+    margin-bottom: 18px;
+  }
+  .park-back:hover { text-decoration: underline; }
+
+  .park-sections {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 24px;
+    align-items: start;
+    margin-top: 28px;
+  }
+
+  .park-panel {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 22px 24px 24px;
+  }
+
+  .park-panel h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 28px;
+    letter-spacing: 0.01em;
+    line-height: 1;
+    margin: 0 0 4px;
+  }
+
+  .park-panel .panel-sub {
+    font-size: 12.5px;
+    color: var(--muted);
+    margin: 0 0 18px;
+  }
+
+  .park-row {
+    display: flex;
+    gap: 14px;
+    align-items: baseline;
+    padding: 9px 0;
+    border-top: 1px solid var(--line);
+    font-size: 14.5px;
+  }
+  .park-row:first-of-type { border-top: 0; }
+  .park-row .k {
+    flex: 0 0 110px;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+  }
+  .park-row .v { flex: 1 1 auto; word-break: break-word; }
+  .park-row .v a { font-weight: 600; }
+  .park-row .v .none { color: var(--muted); }
+
+  .fee-figure {
+    font-weight: 700;
+    font-size: 19px;
+    line-height: 1.1;
+    color: var(--ink);
+    white-space: nowrap;
+  }
+  .fee-note {
+    font-size: 12.5px;
+    color: var(--mustard-dark);
+    background: rgba(232, 169, 61, 0.14);
+    border-left: 3px solid var(--mustard);
+    padding: 9px 12px;
+    border-radius: 0 6px 6px 0;
+    margin: 18px 0 0;
+  }
+
+  .park-actions {
+    display: flex;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 26px;
+  }
+  .park-btn {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 0.03em;
+    color: var(--cream);
+    background: var(--ink);
+    text-decoration: none;
+    padding: 11px 18px;
+    border-radius: 7px;
+    line-height: 1;
+    border: 1px solid var(--ink);
+  }
+  .park-btn:hover { background: #234e78; color: var(--cream); }
+  .park-btn.ghost { color: var(--ink); background: transparent; }
+  .park-btn.ghost:hover { color: var(--cream); background: var(--ink); }
+
+  .park-error {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 26px;
+    color: var(--muted);
+    font-size: 14.5px;
+  }
+
+  /* ---------- Caravan listings (embedded from caravans.html) ---------- */
+  .listings-section { margin-top: 40px; }
+
+  .listings-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 14px 20px;
+    margin-bottom: 18px;
+  }
+
+  .listings-head h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 30px;
+    letter-spacing: 0.01em;
+    line-height: 1;
+    margin: 0 0 4px;
+  }
+
+  .listings-head .panel-sub { font-size: 12.5px; color: var(--muted); margin: 0; }
+
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+  .field label {
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--muted);
+    font-weight: 600;
+  }
+  .field select {
+    font-family: var(--font-body);
+    font-size: 14px;
+    padding: 9px 10px;
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    background: var(--card);
+    color: var(--ink);
+    min-width: 190px;
+  }
+  .field select:focus { outline: 2px solid var(--teal); outline-offset: 1px; }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+    gap: 18px;
+  }
+
+  .card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 10px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .card-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .card-name { font-size: 16px; font-weight: 700; margin: 0 0 2px; }
+  .card-name-link { color: inherit; text-decoration: none; }
+  .card-name-link:hover, .card-name-link:focus-visible { color: var(--teal); text-decoration: underline; }
+  .card-make { font-size: 13px; color: var(--muted); margin: 0; }
+
+  .price-tag {
+    flex-shrink: 0;
+    background: var(--mustard);
+    color: var(--mustard-dark);
+    font-weight: 700;
+    font-size: 14px;
+    font-variant-numeric: tabular-nums;
+    padding: 6px 10px 6px 12px;
+    border-radius: 4px;
+    border-left: 2px dashed rgba(138, 95, 30, 0.5);
+    transform: rotate(-1.5deg);
+    white-space: nowrap;
+  }
+
+  .card-meta {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-size: 13px;
+    color: var(--ink);
+  }
+  .card-meta li { display: flex; align-items: center; gap: 7px; }
+  .card-meta svg { flex-shrink: 0; width: 14px; height: 14px; color: var(--teal); }
+
+  .card-footer {
+    border-top: 1px solid var(--line);
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+  }
+  .card-source { font-size: 11px; color: var(--muted); }
+  .card-link { font-size: 13px; font-weight: 600; text-decoration: none; white-space: nowrap; }
+  .card-link:hover { text-decoration: underline; }
+
+  .listings-count { font-size: 13px; color: var(--muted); margin: 0 0 14px; }
+
+  /* ---------- Pagination ---------- */
+  .pagination {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 16px 0 0;
+  }
+  .pagination-info { font-size: 13px; color: var(--muted); }
+  .pagination-controls { display: flex; align-items: center; gap: 6px; flex-wrap: wrap; }
+
+  .page-btn, .page-num-btn {
+    font-family: var(--font-body);
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--ink);
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 6px;
+    padding: 7px 11px;
+    cursor: pointer;
+    line-height: 1;
+  }
+  .page-btn:hover:not(:disabled), .page-num-btn:hover:not(.active) { border-color: var(--teal); color: var(--teal); }
+  .page-btn:disabled { opacity: 0.4; cursor: default; }
+  .page-num-btn { min-width: 34px; text-align: center; }
+  .page-num-btn.active { background: var(--teal); border-color: var(--teal); color: #fff; cursor: default; }
+  .page-numbers { display: flex; align-items: center; gap: 4px; flex-wrap: wrap; }
+  .page-ellipsis { padding: 0 4px; color: var(--muted); font-size: 13px; }
+
+  @media (max-width: 640px) {
+    .pagination { flex-direction: column; align-items: stretch; }
+    .pagination-controls { justify-content: center; }
+    .listings-head .field select { min-width: 0; width: 100%; }
+  }
+
+  .listings-empty {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 26px;
+    color: var(--muted);
+    font-size: 14.5px;
+    text-align: center;
+  }
+
+  footer {
+    text-align: center;
+    font-size: 12px;
+    color: var(--muted);
+    padding: 24px;
+  }
+
+  /* ---------- Manufacturers ---------- */
+  .maker-group { margin: 0 0 34px; }
+  .maker-group h3 { font-family: var(--font-display); font-weight: 400; font-size: 28px; letter-spacing: 0.01em; line-height: 1; margin: 0 0 4px; }
+  .maker-group .panel-sub { font-size: 13px; color: var(--muted); margin: 0 0 14px; }
+  .maker-list { list-style: none; margin: 0; padding: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
+  .maker-list li + li { border-top: 1px solid var(--line); }
+  .maker-list a { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.2fr) minmax(0, 1fr); gap: 4px 18px; align-items: baseline; padding: 15px 20px; text-decoration: none; color: var(--ink); }
+  .maker-list a:hover, .maker-list a:focus-visible { background: rgba(31, 111, 110, 0.07); }
+  .maker-list a:focus-visible { outline: 2px solid var(--teal); outline-offset: -2px; }
+  .maker-name { font-weight: 700; font-size: 16px; color: var(--teal); }
+  .maker-list a:hover .maker-name { text-decoration: underline; }
+  .maker-base { font-size: 14px; color: var(--muted); }
+  .maker-years { font-size: 14px; text-align: right; }
+  .maker-years.none { color: var(--muted); }
+  .maker-site { font-size: 16px; font-weight: 600; margin: 0 0 22px; overflow-wrap: anywhere; }
+  .maker-notice { background: rgba(232, 169, 61, 0.14); border-left: 3px solid var(--mustard); color: var(--mustard-dark); padding: 10px 14px; border-radius: 0 6px 6px 0; font-size: 14px; margin: 0 0 22px; }
+  .maker-about { max-width: 68ch; font-size: 15.5px; margin: 0 0 18px; }
+  .history-panel { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 22px 24px; margin: 0 0 22px; }
+  .history-panel h3 { margin: 0 0 4px; font-size: 17px; }
+  .history-panel .panel-sub { margin: 0 0 12px; font-size: 13px; color: var(--muted); max-width: 72ch; }
+  .rrp-year { display: grid; grid-template-columns: 84px minmax(0, 1fr); gap: 4px 18px; padding: 15px 0; border-top: 1px solid var(--line); }
+  .rrp-year h4 { font-family: var(--font-display); font-weight: 400; font-size: 28px; line-height: 1; margin: 0; }
+  .rrp-year ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 12px; }
+  .rrp-year a { font-weight: 600; margin-right: 8px; }
+  .rrp-kind { display: inline-block; font-size: 11.5px; font-weight: 600; padding: 2px 8px; border-radius: 4px; white-space: nowrap; background: rgba(31, 111, 110, 0.12); color: var(--teal); }
+  .rrp-kind.compiled { background: rgba(232, 169, 61, 0.2); color: var(--mustard-dark); }
+  .rrp-note { display: block; font-size: 13px; color: var(--muted); }
+  .history-status { color: var(--muted); font-size: 14px; }
+  @media (max-width: 640px) {
+    .maker-list a { grid-template-columns: 1fr; gap: 2px; padding: 14px 16px; }
+    .maker-years { text-align: left; }
+    .history-panel { padding: 18px 16px; }
+    .rrp-year { grid-template-columns: 1fr; gap: 10px; }
+  }
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <div class="topbar-wrap">
+    <div class="topbar">
+      <a class="topbar-brand" href="index.html" title="Home" aria-label="Static Caravan Watch — home"><span class="mark"></span>Static Caravan Watch</a>
+      <nav class="topbar-nav">
+        <a href="compare.html">Compare</a>
+        <a href="caravans.html">All listings</a>
+        <a href="map.html">park search</a>
+        <a href="manufacturers.html" class="active">Manufacturers</a>
+        <a href="history.html">Past months</a>
+      </nav>
+    </div>
+  </div>
+  <div class="hero-inner">
+    <p class="hero-eyebrow"><span class="dot"></span>Static caravans &amp; holiday homes</p>
+    <h1 class="hero-title" id="hero-title">Manufacturer</h1>
+    <p class="hero-sub" id="hero-sub"></p>
+  </div>
+</header>
+
+<main>
+  <a class="park-back" href="manufacturers.html">&larr; All manufacturers</a>
+  <div id="maker"><p class="history-status">Loading&hellip;</p></div>
+</main>
+
+<footer>We will aim to collect data monthly from public caravan listings.</footer>
+
+<script>
+(function () {
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const box = document.getElementById('maker');
+  const want = (new URLSearchParams(window.location.search).get('maker') || '').trim().toLowerCase();
+  const external = u => /^https?:/i.test(u);
+  const link = (url, text) => '<a href="' + esc(url) + '"' + (external(url) || /\.pdf$/i.test(url) ? ' target="_blank" rel="noopener"' : '') + '>' + esc(text) + '</a>';
+  const row = (k, v) => v ? '<div class="park-row"><span class="k">' + k + '</span><span class="v">' + v + '</span></div>' : '';
+
+  function website(m) {
+    if (!m.website) return '<p class="maker-site">No website: this manufacturer has closed.</p>';
+    const plain = m.website.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, '');
+    return '<p class="maker-site">' + (m.websiteLabel ? esc(m.websiteLabel) + ': ' : 'Website: ') + link(m.website, plain) + '</p>';
+  }
+
+  function rrps(m) {
+    let html = '<section class="history-panel"><h3>Recommended retail prices (RRPs)</h3>';
+    if (!m.rrps.length) return html + '<p class="panel-sub">We don&rsquo;t have any RRPs for this manufacturer yet.</p></section>';
+    const compiled = m.rrps.some(r => r.lists.some(l => l.kind === 'compiled'));
+    html += '<p class="panel-sub">What the manufacturer suggests its homes sell for from the factory. Delivery, siting and park charges come on top, so park prices are usually higher.' +
+      (compiled ? ' Where we couldn&rsquo;t find the manufacturer&rsquo;s own list, we&rsquo;ve put one together from historical prices; its source is at the bottom of each page.' : '') + '</p>';
+    html += m.rrps.map(r => '<div class="rrp-year"><h4>' + r.year + '</h4><ul>' + r.lists.map(l =>
+      '<li>' + link(l.url, l.label) +
+      '<span class="rrp-kind ' + (l.kind === 'compiled' ? 'compiled">Put together by us' : '">Manufacturer&rsquo;s list') + '</span>' +
+      '<span class="rrp-note">' + [l.note ? esc(l.note) : '', external(l.url) ? 'Opens on another website' : 'PDF'].filter(Boolean).join('. ') + '</span></li>').join('') + '</ul></div>').join('');
+    if (m.rrpNote) html += '<p class="rrp-note">' + esc(m.rrpNote) + '</p>';
+    return html + '</section>';
+  }
+
+  fetch('manufacturers.json')
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(all => {
+      const m = all.find(x => x.slug === want);
+      if (!m) {
+        box.innerHTML = '<p class="park-error">We couldn&rsquo;t find that manufacturer. <a href="manufacturers.html">See the full list</a>.</p>';
+        return;
+      }
+      document.title = m.name + ' \u00b7 Static Caravan Watch';
+      document.getElementById('hero-title').textContent = m.name;
+      document.getElementById('hero-sub').textContent = m.based;
+      box.innerHTML = website(m) +
+        (m.status === 'active' ? '' : '<p class="maker-notice">This manufacturer is no longer trading.</p>') +
+        '<section class="history-panel"><h3>About ' + esc(m.name) + '</h3><p class="maker-about">' + esc(m.about) + '</p>' +
+        row('Based', esc(m.based)) + row('Started', esc(m.since)) + row('Part of', esc(m.group || '')) +
+        '<div class="park-row"><span class="k">For sale</span><span class="v" id="maker-count"><a href="caravans.html?make=' + encodeURIComponent(m.make) + '">See ' + esc(m.name) + ' caravans for sale</a></span></div>' +
+        '</section>' + rrps(m);
+      // the listings file is large, so the number is filled in once it arrives
+      fetch('data.json').then(r => r.ok ? r.text() : Promise.reject()).then(t => {
+        const key = m.make.toLowerCase();
+        const n = JSON.parse(t.replace(/:\s*NaN/g, ': null')).filter(d => String(d.make || '').trim().toLowerCase() === key).length;
+        const el = document.getElementById('maker-count');
+        el.innerHTML = n ? '<a href="caravans.html?make=' + encodeURIComponent(m.make) + '">' + n.toLocaleString('en-GB') + ' ' + (n === 1 ? 'listing' : 'listings') + ' this month</a>'
+                         : '<span class="none">None this month</span>';
+      }).catch(() => {});
+    })
+    .catch(() => { box.innerHTML = '<p class="park-error">Couldn&rsquo;t load this manufacturer &ndash; please try again later.</p>'; });
+})();
+</script>
+</body>
+</html>

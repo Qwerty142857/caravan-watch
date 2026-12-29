@@ -19,6 +19,9 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `compare.html` | Compare/search a caravan – reads `data.json`, `parks.json`, `counties.json`, `regions.json` |
 | `map.html` | Park search by region/county/chain – reads `parks.json`, `counties.json`, `regions.json`, `towns.json`, `postcodes.json` |
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
+| `manufacturers.html` | "Manufacturers" – list of makers, reads `manufacturers.json` |
+| `manufacturer.html` | One maker (`?maker=<slug>`) – website, about, RRP lists by year; reads `manufacturers.json`, `data.json` (listing count) |
+| `manufacturers.json` / `rrp/` | Maker details and links to each year's RRP lists / the PDFs we host (`*-compiled.pdf` = put together by us) |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~9.6k rows, list of objects) |
 | `parks.json` / `parks_for_website.csv` | Master parks list (2,636 parks on 28 Dec 2026, after the red-park clean-up went region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
@@ -587,6 +590,17 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   identical adverts at "Seaview" CT5 2RY and CH8 9JS). Don't re-run on cleaned files: it would start on second units.
 - History notes in months.json say how many copies came out. Counting homes ACROSS months: park spellings differ between months
   ("Coghurst Hall" / "Coghurst Hall Holiday Park"), so match on postcode or a tidied name, not canonical_park alone.
+
+## Manufacturers pages (29 Dec 2026)
+- 22 makers (every make with 15+ listings; "Jubilee" left out: it is a dealer's badge on Willerby, Atlas and Victory models). 10 have RRPs.
+  To add a year: add to that maker's `rrps` in `manufacturers.json` (`kind`: `original` = the maker's own list, `compiled` = ours), PDF in `rrp/`.
+- **Owner's rule:** use the maker's original list wherever one exists; only put one together where it doesn't. Ours say the year, that they
+  were put together using historical data, and the source, at the bottom of every page, and carry no maker's logo.
+- Originals the owner sent are hosted in `rrp/`; the others link to Surf Bay Leisure and St Hermans, who may take them down (Europa's
+  2025/2026 lists have already gone), so check the links now and then.
+- **Trade prices must never go on the site or in this repo** (the Carnaby 2026 and 2027 trade sheets the owner has are trade, not RRP).
+- Closed: Atlas (March 2025; name bought by Rix, Victory's owner), Sunseeker (7 September 2026), BK Bluebird, Cosalt.
+- `caravans.html?make=<make>` opens the listings with that make ticked.
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have

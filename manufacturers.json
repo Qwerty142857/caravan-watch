@@ -1,0 +1,660 @@
+[
+  {
+    "slug": "abi",
+    "name": "ABI",
+    "make": "ABI",
+    "status": "active",
+    "website": "https://www.abiuk.co.uk/",
+    "based": "Beverley, East Yorkshire",
+    "since": "1972",
+    "about": "ABI was formed in 1972, when two caravan makers, Ace and Belmont, joined together. It now builds only static caravans, lodges and park homes, and no longer makes touring caravans.",
+    "rrps": [
+      {
+        "year": 2027,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 1 September 2026",
+            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-ABI-2027.pdf"
+          },
+          {
+            "kind": "original",
+            "label": "Later price list",
+            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2026-11/2027%20ABI%20Price%20list.pdf",
+            "note": "About 3% higher than the September list"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 1 September 2025",
+            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2025-10/ABI%20PRICELIST%202026%20Collection%20V2.pdf"
+          },
+          {
+            "kind": "original",
+            "label": "Twin lodges",
+            "url": "rrp/abi-2026-twin-lodges.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 1 September 2024",
+            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2024-10/2025%20ABI%20Price%20Lists%20Caravans.pdf"
+          },
+          {
+            "kind": "compiled",
+            "label": "Twin lodges",
+            "url": "rrp/abi-2025-twin-lodges-compiled.pdf",
+            "note": "Prices including VAT only"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "lists": [
+          {
+            "kind": "compiled",
+            "label": "Price list, 44 sizes",
+            "url": "rrp/abi-2024-compiled.pdf",
+            "note": "Prices including VAT only"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 4 July 2022",
+            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2022-09/2023%20RRP%20with%20VAT%20Breakdown.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "willerby",
+    "name": "Willerby",
+    "make": "Willerby",
+    "status": "active",
+    "website": "https://www.willerby.com/",
+    "based": "Hull",
+    "since": "1946",
+    "about": "Walter Allen started Willerby in 1946, switching from making beehives to building touring caravans. It still builds its holiday homes and lodges in Hull.",
+    "rrps": [
+      {
+        "year": 2027,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Holiday home price list",
+            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Willerby-2027.pdf"
+          },
+          {
+            "kind": "original",
+            "label": "Prices on Willerby's website",
+            "url": "https://www.willerby.com/price-lists",
+            "note": "Always the current prices"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Holiday home price list from 1 July 2025",
+            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Willerby-2026.pdf"
+          },
+          {
+            "kind": "compiled",
+            "label": "Lodges: two prices",
+            "url": "rrp/willerby-2026-lodges-compiled.pdf",
+            "note": "We couldn't find the 2026 lodge list"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Holiday home and lodge price lists from 6 September 2024",
+            "url": "rrp/willerby-2025.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "lists": [
+          {
+            "kind": "compiled",
+            "label": "Price list, 59 sizes",
+            "url": "rrp/willerby-2024-compiled.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "victory",
+    "name": "Victory Leisure Homes",
+    "make": "Victory",
+    "status": "active",
+    "website": "https://www.victoryleisurehomes.co.uk/",
+    "based": "Gilberdyke, East Yorkshire",
+    "since": "2009",
+    "about": "Victory was set up in Hull in 2009 and moved to a new factory at Gilberdyke in 2012. It now also sells some ranges under the Atlas name, which its owner bought in 2025.",
+    "group": "Rix Group",
+    "rrps": [
+      {
+        "year": 2027,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 1 July 2026",
+            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2026-11/2027%20Victory%20Pricelist.pdf"
+          },
+          {
+            "kind": "original",
+            "label": "Prices on Victory's website",
+            "url": "https://www.victoryleisurehomes.co.uk/pricing",
+            "note": "Always the current prices"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 13 April 2026",
+            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Victory-2026.pdf",
+            "note": "About 5% higher than the first 2026 list"
+          },
+          {
+            "kind": "original",
+            "label": "First 2026 price list",
+            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2025-11/2026%20RRP%20price%20list.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "lists": [
+          {
+            "kind": "compiled",
+            "label": "Prices as at 21 May 2025",
+            "url": "rrp/victory-2025-compiled.pdf",
+            "note": "Victory's website still called these 2024 models"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "lists": [
+          {
+            "kind": "compiled",
+            "label": "Prices as at 11 September 2024",
+            "url": "rrp/victory-2024-compiled.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "swift",
+    "name": "Swift",
+    "make": "Swift",
+    "status": "active",
+    "website": "https://www.swiftgroup.co.uk/",
+    "based": "Cottingham, East Yorkshire",
+    "since": "1964",
+    "about": "Ken Smith founded Swift in 1964 to build touring caravans. The company also makes motorhomes and campervans, and holiday homes joined the range in 2004.",
+    "rrps": [
+      {
+        "year": 2027,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 1 September 2026",
+            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2026-12/Swift%202027%20RRP%20Prices%20with%20VAT.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 1 September 2025",
+            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2025-10/2026%20Holiday%20Home%20RRP.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "lists": [
+          {
+            "kind": "compiled",
+            "label": "Price list, 48 prices",
+            "url": "rrp/swift-2025-compiled.pdf",
+            "note": "Prices including VAT only"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 1 September 2023",
+            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2024-09/Holiday%20home%20price%20list%20-%201st%20September%202023.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 1 September 2022",
+            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2022-09/Swift%202023%20RRP.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "carnaby",
+    "name": "Carnaby Caravans",
+    "make": "Carnaby",
+    "status": "active",
+    "website": "https://www.carnabycaravans.com/",
+    "based": "Carnaby, near Bridlington, East Yorkshire",
+    "since": "",
+    "about": "Carnaby builds static caravans and lodges at its factory on the Carnaby Industrial Estate, just outside Bridlington.",
+    "rrpNote": "We haven't found any published RRPs for Carnaby's 2027 models.",
+    "rrps": [
+      {
+        "year": 2026,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 1 January 2026",
+            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Carnaby-2026.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 1 October 2024",
+            "url": "rrp/carnaby-2025.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "pemberton",
+    "name": "Pemberton Park & Leisure Homes",
+    "make": "Pemberton",
+    "status": "active",
+    "website": "https://www.pembertonlh.co.uk/",
+    "based": "Wigan",
+    "since": "Late 1940s",
+    "about": "Pemberton has been building homes since the late 1940s and moved to its present Wigan factory in 1955. It makes static caravans, lodges and park homes.",
+    "rrps": [
+      {
+        "year": 2027,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list issued 15 July 2026",
+            "url": "rrp/pemberton-2027.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list issued 7 September 2025",
+            "url": "rrp/pemberton-2026.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list issued 1 September 2024",
+            "url": "rrp/pemberton-2025.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list issued 1 September 2023",
+            "url": "rrp/pemberton-2024.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list issued August 2022",
+            "url": "rrp/pemberton-2023.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "delta",
+    "name": "Delta Caravans",
+    "make": "Delta",
+    "status": "active",
+    "website": "https://www.deltacaravans.co.uk/",
+    "based": "Hull",
+    "since": "",
+    "about": "Delta builds static caravans and lodges in Hull, for parks in the UK and for export.",
+    "rrps": [
+      {
+        "year": 2027,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 7 September 2026",
+            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Delta-2027.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 1 September 2025",
+            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Delta-2026.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "europa",
+    "name": "Europa Caravans",
+    "make": "Europa",
+    "status": "active",
+    "website": "https://www.europacaravans.com/",
+    "based": "Hull",
+    "since": "2009",
+    "about": "Europa is a family-owned maker, set up in 2009. It builds static caravans in Hull for UK parks and for export.",
+    "rrps": [
+      {
+        "year": 2027,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list issued 15 September 2026",
+            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Europa-2027.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "lists": [
+          {
+            "kind": "compiled",
+            "label": "Price list, 12 sizes",
+            "url": "rrp/europa-2026-compiled.pdf",
+            "note": "Part of the list issued 4 September 2025"
+          }
+        ]
+      },
+      {
+        "year": 2025,
+        "lists": [
+          {
+            "kind": "compiled",
+            "label": "Price list, 20 sizes",
+            "url": "rrp/europa-2025-compiled.pdf",
+            "note": "Part of the list issued 3 April 2025"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "regal",
+    "name": "Regal Leisure Homes",
+    "make": "Regal",
+    "status": "active",
+    "website": "https://www.regallh.co.uk/",
+    "based": "Three Legged Cross, Dorset",
+    "since": "",
+    "about": "Omar Group bought the Regal name in 2020 and started building Regal holiday homes at a new Dorset factory in July 2021.",
+    "group": "Omar Group",
+    "rrps": [
+      {
+        "year": 2027,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "2027 price list",
+            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Regal-2027.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2026,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "2026 price list",
+            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Regal-2026.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "atlas",
+    "name": "Atlas Leisure Homes",
+    "make": "Atlas",
+    "status": "closed",
+    "website": "https://www.victoryleisurehomes.co.uk/",
+    "based": "Hull",
+    "since": "1973",
+    "about": "Atlas built static caravans in Hull from 1973 until it went into administration in March 2025. Rix Group, which owns Victory, bought the Atlas name and designs in June 2025, and some Atlas ranges are now sold by Victory.",
+    "websiteLabel": "Victory Leisure Homes, which now sells some Atlas ranges",
+    "rrps": [
+      {
+        "year": 2025,
+        "lists": [
+          {
+            "kind": "compiled",
+            "label": "Price list, 52 sizes",
+            "url": "rrp/atlas-2025-compiled.pdf",
+            "note": "Prices including VAT only"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list dated 4 September 2023",
+            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2024-09/Atlas%20Price%20List%202024.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list dated 8 August 2022",
+            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2022-09/Atlas%20Price%20List%202023.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "arronbrook",
+    "name": "Arronbrook Leisure Homes",
+    "make": "Arronbrook",
+    "status": "active",
+    "website": "https://www.arronbrookcaravans.co.uk/",
+    "based": "Hull",
+    "since": "1987",
+    "about": "Arronbrook is a family-run maker of static caravans, set up in 1987. It sells to parks in the UK and Europe.",
+    "rrps": []
+  },
+  {
+    "slug": "aspire",
+    "name": "Aspire Park & Leisure Homes",
+    "make": "Aspire",
+    "status": "active",
+    "website": "https://www.aspireleisurehomes.co.uk/",
+    "based": "Porthmadog, North Wales",
+    "since": "2014",
+    "about": "Aspire builds bespoke lodges and park homes. The company is owned by its employees.",
+    "rrps": []
+  },
+  {
+    "slug": "beverley",
+    "name": "Beverley Leisure Homes",
+    "make": "Beverley",
+    "status": "active",
+    "website": "https://beverleyleisurehomes.com/",
+    "based": "East Yorkshire",
+    "since": "2017",
+    "about": "Beverley Leisure Homes is a family-run maker of holiday lodges and static caravans.",
+    "rrps": []
+  },
+  {
+    "slug": "love",
+    "name": "Love Holiday Homes",
+    "make": "Love Holiday Homes",
+    "status": "active",
+    "website": "https://loveholidayhomesandlodges.co.uk/",
+    "based": "Hull",
+    "since": "",
+    "about": "Love Holiday Homes is one of the newer makers. It builds static caravans and lodges at Marfleet Lane in Hull, where production was set up in 2021.",
+    "rrps": []
+  },
+  {
+    "slug": "omar",
+    "name": "Omar",
+    "make": "Omar",
+    "status": "active",
+    "website": "https://www.omar.co.uk/",
+    "based": "Brandon, Suffolk",
+    "since": "1965",
+    "about": "Omar makes park homes, lodges and holiday homes. Omar Group also owns Regal and Wessex.",
+    "group": "Omar Group",
+    "rrps": []
+  },
+  {
+    "slug": "pathfinder",
+    "name": "Pathfinder Homes",
+    "make": "Pathfinder",
+    "status": "active",
+    "website": "https://www.pathfinderhomes.co.uk/",
+    "based": "Heathfield, near Newton Abbot, Devon",
+    "since": "1958",
+    "about": "Pathfinder makes lodges and park homes, built to order.",
+    "rrps": []
+  },
+  {
+    "slug": "prestige",
+    "name": "Prestige Homeseeker",
+    "make": "Prestige",
+    "status": "active",
+    "website": "https://www.prestigehomeseeker.co.uk/",
+    "based": "Rushden, Northamptonshire",
+    "since": "",
+    "about": "Prestige makes holiday lodges and residential park homes. It took over Homeseeker in 2013 and is now part of Rix Group, which also owns Victory.",
+    "group": "Rix Group",
+    "rrps": []
+  },
+  {
+    "slug": "tingdene",
+    "name": "Tingdene Homes",
+    "make": "Tingdene",
+    "status": "active",
+    "website": "https://www.tingdene.co.uk/",
+    "based": "Wellingborough, Northamptonshire",
+    "since": "1969",
+    "about": "Tingdene makes residential park homes and holiday lodges.",
+    "rrps": []
+  },
+  {
+    "slug": "wessex",
+    "name": "Wessex Unique Lodges & Park Homes",
+    "make": "Wessex",
+    "status": "active",
+    "website": "https://www.omar.co.uk/about-us/our-brands/",
+    "based": "Brandon, Suffolk",
+    "since": "",
+    "about": "Wessex makes lodges and park homes. Omar Group bought it in 2014 and moved production from Dorset to Suffolk.",
+    "websiteLabel": "Omar Group's brands page",
+    "group": "Omar Group",
+    "rrps": []
+  },
+  {
+    "slug": "sunseeker",
+    "name": "Sunseeker Holiday Homes",
+    "make": "Sunseeker",
+    "status": "closed",
+    "website": "https://www.sunseekerholidayhomes.co.uk/",
+    "based": "Hull",
+    "since": "",
+    "about": "Sunseeker made static caravans and lodges in Hull. It stopped trading and went into administration on 7 September 2026.",
+    "websiteLabel": "Sunseeker's old website",
+    "rrps": []
+  },
+  {
+    "slug": "bk-bluebird",
+    "name": "BK Bluebird",
+    "make": "BK Bluebird",
+    "status": "closed",
+    "website": "",
+    "based": "Poole, Dorset",
+    "since": "",
+    "about": "BK Bluebird caravans are no longer made. The name goes back to Bluebird Caravans of Poole and was later owned by Willerby. The company behind it was dissolved in 2023.",
+    "rrps": []
+  },
+  {
+    "slug": "cosalt",
+    "name": "Cosalt",
+    "make": "Cosalt",
+    "status": "closed",
+    "website": "",
+    "based": "Grimsby and Hull",
+    "since": "",
+    "about": "Cosalt was a Grimsby company that built static caravans in Hull. Its holiday home business was sold in 2008 and went into administration in 2010, so every Cosalt for sale is an older caravan.",
+    "rrps": []
+  }
+]
