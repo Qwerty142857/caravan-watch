@@ -542,7 +542,18 @@
     background: var(--card);
   }
   .park-map-hint { font-size: 12px; color: var(--muted); margin: 8px 0 0; }
-  .pagination.hidden, .grid.hidden { display: none; }
+  .pagination.hidden, .grid.hidden, .van-table-wrap.hidden { display: none; }
+  .van-table-wrap { background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow-x: auto; }
+  .van-table { width: 100%; min-width: 920px; border-collapse: collapse; font-size: 14px; }
+  .van-table th, .van-table td { padding: 11px 12px; text-align: left; vertical-align: baseline; border-bottom: 1px solid var(--line); }
+  .van-table th { font-size: 12px; font-weight: 600; color: var(--muted); white-space: nowrap; }
+  .van-table tbody tr:last-child td { border-bottom: none; }
+  .van-table tbody tr:hover { background: rgba(31, 111, 110, 0.05); }
+  .van-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+  .van-table .nowrap { white-space: nowrap; }
+  .van-table .vt-model { font-weight: 700; }
+  .van-table .vt-none { color: var(--muted); }
+  .van-table a { color: var(--teal); font-weight: 600; white-space: nowrap; }
 
   .leaflet-popup-content-wrapper {
     background: var(--card);
@@ -854,7 +865,10 @@
   }
 
   @media (max-width: 640px) {
+    /* stacked filters are taller than a phone screen: stuck to the top they would hide the listings */
+    .filter-bar { position: static; }
     .filter-inner { flex-direction: column; align-items: stretch; }
+    .filter-inner > .field { flex: none !important; }
     .field input, .field select { min-width: 0; width: 100%; }
     .ms-toggle { min-width: 0; max-width: none; width: 100%; }
     .ms-panel { width: 100%; }
@@ -1031,6 +1045,7 @@
     <p class="results-label" id="results-label">The caravans</p>
     <div class="view-toggle" role="group" aria-label="Show results as">
       <button type="button" class="view-btn active" data-view="grid">Grid</button>
+      <button type="button" class="view-btn" data-view="table">Table</button>
       <button type="button" class="view-btn" data-view="map">Map</button>
     </div>
   </div>
@@ -1059,6 +1074,14 @@
   </div>
 
   <div class="grid" id="grid"></div>
+  <div class="van-table-wrap hidden" id="van-table-wrap" tabindex="0" role="region" aria-label="Caravans, one per line">
+    <table class="van-table">
+      <thead>
+        <tr><th>Manufacturer</th><th>Model</th><th>Year</th><th>Dimensions</th><th class="num">Bedrooms</th><th>Park</th><th class="num">Price</th><th>Caravan info</th><th>Source listing</th></tr>
+      </thead>
+      <tbody id="van-table-body"></tbody>
+    </table>
+  </div>
 
   <div class="pagination bottom">
     <div class="pagination-info"></div>
@@ -1313,8 +1336,18 @@
     filters: { location: new Set(), region: new Set(), county: new Set(), chain: new Set(), make: new Set(), model: new Set(), bedrooms: new Set() },
     minPrice: '', maxPrice: '', sort: 'price-asc',
     page: 1, pageSize: 48,
-    view: 'grid'            // or 'map'
+    view: null,             // 'grid', 'table' or 'map' once someone picks one
+    linkedMakes: new Set()  // makes that came in on a ?make= link
   };
+
+  // Until someone picks a view: one manufacturer's caravans show as a table, one
+  // per line, and everything else as cards. A link can carry two makes that
+  // share a manufacturer page (Omar and Wessex), which count as one.
+  function currentView() {
+    if (state.view) return state.view;
+    const makes = [...state.filters.make];
+    return makes.length === 1 || (makes.length && makes.every(m => state.linkedMakes.has(m))) ? 'table' : 'grid';
+  }
 
   // Any control that narrows/reorders the results should call this before
   // render() so the user always lands back on page 1 of the new result set.
@@ -1682,6 +1715,22 @@
     `;
   }
 
+  function rowHTML(d) {
+    const none = '<span class="vt-none">&ndash;</span>';
+    const has = v => v !== null && v !== undefined && v !== '';
+    const text = v => has(v) ? escapeHTML(v) : none;
+    return '<tr>' +
+      `<td>${text(d.make)}</td>` +
+      `<td class="vt-model">${text(d.model)}</td>` +
+      `<td>${has(d.year) && !isNaN(d.year) ? Math.round(d.year) : none}</td>` +
+      `<td class="nowrap">${text(d.dimensions)}</td>` +
+      `<td class="num">${text(d.bedrooms)}</td>` +
+      `<td>${text(d.park || d.location)}</td>` +
+      `<td class="num nowrap">${text(d.price_display)}</td>` +
+      `<td><a href="${caravanHref(d)}">Caravan info</a></td>` +
+      `<td>${d.listing_url ? `<a href="${escapeHTML(d.listing_url)}" target="_blank" rel="noopener">Source listing &nearr;</a>` : none}</td></tr>`;
+  }
+
   /* A caravan's age is counted from the year the listings were collected.
      Next year's models are already on sale in the autumn, so a model year one
      ahead counts as new; anything further out is a typo and is left out. */
@@ -1744,12 +1793,17 @@
     countEl.textContent = `Showing ${filtered.length} of ${ALL_DATA.length} caravans`;
     renderChainCompare(filtered);
 
-    const mapMode = state.view === 'map';
+    const view = currentView();
+    const mapMode = view === 'map';
+    const tableWrap = document.getElementById('van-table-wrap');
     document.getElementById('map-view').classList.toggle('hidden', !mapMode);
-    gridEl.classList.toggle('hidden', mapMode);
+    // the "No matches" message lives in the grid, so an empty table shows that
+    const tableMode = view === 'table' && filtered.length > 0;
+    gridEl.classList.toggle('hidden', mapMode || tableMode);
+    tableWrap.classList.toggle('hidden', !tableMode);
     document.querySelectorAll('.pagination').forEach(bar => bar.classList.toggle('hidden', mapMode));
     document.getElementById('results-label').textContent = mapMode ? 'Where they are' : 'The caravans';
-    document.querySelectorAll('.view-btn').forEach(b => b.classList.toggle('active', b.dataset.view === state.view));
+    document.querySelectorAll('.view-btn').forEach(b => b.classList.toggle('active', b.dataset.view === view));
     if (mapMode) {
       buildResultsMap(filtered);
       return;
@@ -1773,7 +1827,8 @@
     const start = (state.page - 1) * state.pageSize;
     const pageItems = filtered.slice(start, start + state.pageSize);
 
-    gridEl.innerHTML = pageItems.map(cardHTML).join('');
+    if (tableMode) document.getElementById('van-table-body').innerHTML = pageItems.map(rowHTML).join('');
+    else gridEl.innerHTML = pageItems.map(cardHTML).join('');
     renderPagination(filtered.length, totalPages);
   }
 
@@ -2117,7 +2172,7 @@
   function wireControls() {
     document.querySelectorAll('.view-btn').forEach(btn => {
       btn.addEventListener('click', () => {
-        if (btn.dataset.view === state.view) return;
+        if (btn.dataset.view === currentView()) return;
         state.view = btn.dataset.view;
         render();
       });
@@ -2229,12 +2284,12 @@
     showParkBanner(park, matches.length > 0);
   }
 
-  // Deep link from manufacturer.html: caravans.html?make=Willerby
+  // Deep link from the manufacturer pages: caravans.html?make=Willerby
   function applyIncomingMake() {
     const want = (new URLSearchParams(window.location.search).get('make') || '').toLowerCase().split(',').map(s => s.trim()).filter(Boolean);
     const hits = filterOptionsData.make.filter(o => want.includes(String(o.value).toLowerCase()));
     if (!hits.length) return;
-    hits.forEach(o => state.filters.make.add(o.value));
+    hits.forEach(o => { state.filters.make.add(o.value); state.linkedMakes.add(o.value); });
     renderMsOptions('make', '');
     updateMsToggleLabel('make');
     syncModelControl();
