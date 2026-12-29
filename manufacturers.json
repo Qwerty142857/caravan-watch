@@ -60,10 +60,9 @@
         "year": 2024,
         "lists": [
           {
-            "kind": "compiled",
-            "label": "Price list, 44 sizes",
-            "url": "rrp/abi-2024-compiled.pdf",
-            "note": "Prices including VAT only"
+            "kind": "original",
+            "label": "Price list for the 2024 models, including twin lodges",
+            "url": "rrp/abi-2024.pdf"
           }
         ]
       },
@@ -193,7 +192,7 @@
             "kind": "compiled",
             "label": "Prices as at 21 May 2025",
             "url": "rrp/victory-2025-compiled.pdf",
-            "note": "Victory's website still called these 2024 models"
+            "note": "The same prices were on Victory's website in September 2024, still headed 2024 models"
           }
         ]
       },
@@ -201,9 +200,10 @@
         "year": 2024,
         "lists": [
           {
-            "kind": "compiled",
-            "label": "Prices as at 11 September 2024",
-            "url": "rrp/victory-2024-compiled.pdf"
+            "kind": "original",
+            "label": "First 2024 price list",
+            "url": "rrp/victory-2024.pdf",
+            "note": "Prices excluding VAT only. Some had gone up by September 2024: see 2025"
           }
         ]
       }
@@ -302,6 +302,16 @@
             "url": "rrp/carnaby-2025.pdf"
           }
         ]
+      },
+      {
+        "year": 2024,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 1 October 2023",
+            "url": "rrp/carnaby-2024.pdf"
+          }
+        ]
       }
     ]
   },
@@ -396,6 +406,16 @@
             "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Delta-2026.pdf"
           }
         ]
+      },
+      {
+        "year": 2024,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list from 1 September 2023",
+            "url": "rrp/delta-2024.pdf"
+          }
+        ]
       }
     ]
   },
@@ -434,10 +454,9 @@
         "year": 2025,
         "lists": [
           {
-            "kind": "compiled",
-            "label": "Price list, 20 sizes",
-            "url": "rrp/europa-2025-compiled.pdf",
-            "note": "Part of the list issued 3 April 2025"
+            "kind": "original",
+            "label": "Price list issued 3 April 2025",
+            "url": "rrp/europa-2025.pdf"
           }
         ]
       }

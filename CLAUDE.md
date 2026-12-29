@@ -598,6 +598,8 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   were put together using historical data, and the source, at the bottom of every page, and carry no maker's logo.
 - Originals the owner sent are hosted in `rrp/`; the others link to Surf Bay Leisure and St Hermans, who may take them down (Europa's
   2025/2026 lists have already gone), so check the links now and then.
+- Owner's originals now replace ours for ABI 2024, Europa 2025 and Victory 2024 (his first 2024 list; prices rose later that year), and add
+  Carnaby 2024 and Delta 2024. Still missing: Europa and Regal 2024, Delta and Regal 2025, Carnaby 2027.
 - **Trade prices must never go on the site or in this repo** (the Carnaby 2026 and 2027 trade sheets the owner has are trade, not RRP).
 - Closed: Atlas (March 2025; name bought by Rix, Victory's owner), Sunseeker (7 September 2026), BK Bluebird, Cosalt.
 - `caravans.html?make=<make>` opens the listings with that make ticked.
