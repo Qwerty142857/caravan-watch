@@ -596,12 +596,15 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   To add a year: add to that maker's `rrps` in `manufacturers.json` (`kind`: `original` = the maker's own list, `compiled` = ours), PDF in `rrp/`.
 - **Owner's rule:** use the maker's original list wherever one exists; only put one together where it doesn't. Ours say the year, that they
   were put together using historical data, and the source, at the bottom of every page, and carry no maker's logo.
-- Originals the owner sent are hosted in `rrp/`; the others link to Surf Bay Leisure and St Hermans, who may take them down (Europa's
-  2025/2026 lists have already gone), so check the links now and then.
+- **Every list is hosted in `rrp/`** (owner, 29 Dec): no links to St Hermans or Surf Bay Leisure. Only Willerby's and Victory's own price pages are
+  linked. The St Hermans and Surf Bay lists that are makers' own documents were copied page by page as pictures from the browser (the cloud
+  environment can't download them), so their text can't be searched. Surf Bay's two ABI sheets with no ABI branding (2023, and later 2027) are ours.
 - Owner's originals now replace ours for ABI 2024, Europa 2025 and Victory 2024 (his first 2024 list; prices rose later that year), and add
   Carnaby 2024 and Delta 2024. Still missing: Europa and Regal 2024, Delta and Regal 2025, Carnaby 2027.
 - **Trade prices must never go on the site or in this repo** (the Carnaby 2026 and 2027 trade sheets the owner has are trade, not RRP).
-- Closed: Atlas (March 2025; name bought by Rix, Victory's owner), Sunseeker (7 September 2026), BK Bluebird, Cosalt.
+- Closed: Atlas (March 2025; name bought by Rix, Victory's owner), Arronbrook (liquidation, December 2025), Tingdene (December 2023), Sunseeker (7 September 2026), BK
+  Bluebird, Cosalt (Victory started in its old Hull factory in 2009; the Cosalt name went on separately until 2010). A closed maker's website
+  can stay up as normal (Arronbrook's does), so check the company's status at Companies House, not just its website.
 - `caravans.html?make=<make>` opens the listings with that make ticked.
 
 ## Open items (as of 1 Nov 2026)

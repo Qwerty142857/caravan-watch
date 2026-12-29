@@ -15,12 +15,12 @@
           {
             "kind": "original",
             "label": "Price list from 1 September 2026",
-            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-ABI-2027.pdf"
+            "url": "rrp/abi-2027.pdf"
           },
           {
-            "kind": "original",
-            "label": "Later price list",
-            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2026-11/2027%20ABI%20Price%20list.pdf",
+            "kind": "compiled",
+            "label": "Later prices, 39 sizes",
+            "url": "rrp/abi-2027-later-compiled.pdf",
             "note": "About 3% higher than the September list"
           }
         ]
@@ -31,7 +31,7 @@
           {
             "kind": "original",
             "label": "Price list from 1 September 2025",
-            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2025-10/ABI%20PRICELIST%202026%20Collection%20V2.pdf"
+            "url": "rrp/abi-2026.pdf"
           },
           {
             "kind": "original",
@@ -46,7 +46,7 @@
           {
             "kind": "original",
             "label": "Price list from 1 September 2024",
-            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2024-10/2025%20ABI%20Price%20Lists%20Caravans.pdf"
+            "url": "rrp/abi-2025.pdf"
           },
           {
             "kind": "compiled",
@@ -70,9 +70,9 @@
         "year": 2023,
         "lists": [
           {
-            "kind": "original",
-            "label": "Price list from 4 July 2022",
-            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2022-09/2023%20RRP%20with%20VAT%20Breakdown.pdf"
+            "kind": "compiled",
+            "label": "Prices from 4 July 2022, 40 sizes",
+            "url": "rrp/abi-2023-compiled.pdf"
           }
         ]
       }
@@ -94,7 +94,7 @@
           {
             "kind": "original",
             "label": "Holiday home price list",
-            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Willerby-2027.pdf"
+            "url": "rrp/willerby-2027.pdf"
           },
           {
             "kind": "original",
@@ -110,7 +110,7 @@
           {
             "kind": "original",
             "label": "Holiday home price list from 1 July 2025",
-            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Willerby-2026.pdf"
+            "url": "rrp/willerby-2026.pdf"
           },
           {
             "kind": "compiled",
@@ -150,7 +150,7 @@
     "website": "https://www.victoryleisurehomes.co.uk/",
     "based": "Gilberdyke, East Yorkshire",
     "since": "2009",
-    "about": "Victory was set up in Hull in 2009 and moved to a new factory at Gilberdyke in 2012. It now also sells some ranges under the Atlas name, which its owner bought in 2025.",
+    "about": "Victory was set up in 2009 in the former Cosalt factory in Hull, and moved to a new factory at Gilberdyke in 2012. It now also sells some ranges under the Atlas name, which its owner bought in 2025.",
     "group": "Rix Group",
     "rrps": [
       {
@@ -159,7 +159,7 @@
           {
             "kind": "original",
             "label": "Price list from 1 July 2026",
-            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2026-11/2027%20Victory%20Pricelist.pdf"
+            "url": "rrp/victory-2027.pdf"
           },
           {
             "kind": "original",
@@ -175,13 +175,13 @@
           {
             "kind": "original",
             "label": "Price list from 13 April 2026",
-            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Victory-2026.pdf",
+            "url": "rrp/victory-2026-april.pdf",
             "note": "About 5% higher than the first 2026 list"
           },
           {
             "kind": "original",
             "label": "First 2026 price list",
-            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2025-11/2026%20RRP%20price%20list.pdf"
+            "url": "rrp/victory-2026.pdf"
           }
         ]
       },
@@ -225,7 +225,7 @@
           {
             "kind": "original",
             "label": "Price list from 1 September 2026",
-            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2026-12/Swift%202027%20RRP%20Prices%20with%20VAT.pdf"
+            "url": "rrp/swift-2027.pdf"
           }
         ]
       },
@@ -235,7 +235,7 @@
           {
             "kind": "original",
             "label": "Price list from 1 September 2025",
-            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2025-10/2026%20Holiday%20Home%20RRP.pdf"
+            "url": "rrp/swift-2026.pdf"
           }
         ]
       },
@@ -256,7 +256,7 @@
           {
             "kind": "original",
             "label": "Price list from 1 September 2023",
-            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2024-09/Holiday%20home%20price%20list%20-%201st%20September%202023.pdf"
+            "url": "rrp/swift-2024.pdf"
           }
         ]
       },
@@ -266,7 +266,8 @@
           {
             "kind": "original",
             "label": "Price list from 1 September 2022",
-            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2022-09/Swift%202023%20RRP.pdf"
+            "url": "rrp/swift-2023.pdf",
+            "note": "The list of optional extras is not included"
           }
         ]
       }
@@ -289,7 +290,7 @@
           {
             "kind": "original",
             "label": "Price list from 1 January 2026",
-            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Carnaby-2026.pdf"
+            "url": "rrp/carnaby-2026.pdf"
           }
         ]
       },
@@ -393,7 +394,7 @@
           {
             "kind": "original",
             "label": "Price list from 7 September 2026",
-            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Delta-2027.pdf"
+            "url": "rrp/delta-2027.pdf"
           }
         ]
       },
@@ -403,7 +404,7 @@
           {
             "kind": "original",
             "label": "Price list from 1 September 2025",
-            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Delta-2026.pdf"
+            "url": "rrp/delta-2026.pdf"
           }
         ]
       },
@@ -435,7 +436,7 @@
           {
             "kind": "original",
             "label": "Price list issued 15 September 2026",
-            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Europa-2027.pdf"
+            "url": "rrp/europa-2027.pdf"
           }
         ]
       },
@@ -479,7 +480,7 @@
           {
             "kind": "original",
             "label": "2027 price list",
-            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Regal-2027.pdf"
+            "url": "rrp/regal-2027.pdf"
           }
         ]
       },
@@ -489,66 +490,11 @@
           {
             "kind": "original",
             "label": "2026 price list",
-            "url": "https://www.sthermans.co.uk/s/Holiday-Price-List-Regal-2026.pdf"
+            "url": "rrp/regal-2026.pdf"
           }
         ]
       }
     ]
-  },
-  {
-    "slug": "atlas",
-    "name": "Atlas Leisure Homes",
-    "make": "Atlas",
-    "status": "closed",
-    "website": "https://www.victoryleisurehomes.co.uk/",
-    "based": "Hull",
-    "since": "1973",
-    "about": "Atlas built static caravans in Hull from 1973 until it went into administration in March 2025. Rix Group, which owns Victory, bought the Atlas name and designs in June 2025, and some Atlas ranges are now sold by Victory.",
-    "websiteLabel": "Victory Leisure Homes, which now sells some Atlas ranges",
-    "rrps": [
-      {
-        "year": 2025,
-        "lists": [
-          {
-            "kind": "compiled",
-            "label": "Price list, 52 sizes",
-            "url": "rrp/atlas-2025-compiled.pdf",
-            "note": "Prices including VAT only"
-          }
-        ]
-      },
-      {
-        "year": 2024,
-        "lists": [
-          {
-            "kind": "original",
-            "label": "Price list dated 4 September 2023",
-            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2024-09/Atlas%20Price%20List%202024.pdf"
-          }
-        ]
-      },
-      {
-        "year": 2023,
-        "lists": [
-          {
-            "kind": "original",
-            "label": "Price list dated 8 August 2022",
-            "url": "https://www.surfbayleisure.co.uk/sites/default/files/2022-09/Atlas%20Price%20List%202023.pdf"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "slug": "arronbrook",
-    "name": "Arronbrook Leisure Homes",
-    "make": "Arronbrook",
-    "status": "active",
-    "website": "https://www.arronbrookcaravans.co.uk/",
-    "based": "Hull",
-    "since": "1987",
-    "about": "Arronbrook is a family-run maker of static caravans, set up in 1987. It sells to parks in the UK and Europe.",
-    "rrps": []
   },
   {
     "slug": "aspire",
@@ -619,17 +565,6 @@
     "rrps": []
   },
   {
-    "slug": "tingdene",
-    "name": "Tingdene Homes",
-    "make": "Tingdene",
-    "status": "active",
-    "website": "https://www.tingdene.co.uk/",
-    "based": "Wellingborough, Northamptonshire",
-    "since": "1969",
-    "about": "Tingdene makes residential park homes and holiday lodges.",
-    "rrps": []
-  },
-  {
     "slug": "wessex",
     "name": "Wessex Unique Lodges & Park Homes",
     "make": "Wessex",
@@ -643,13 +578,80 @@
     "rrps": []
   },
   {
+    "slug": "tingdene",
+    "name": "Tingdene Homes",
+    "make": "Tingdene",
+    "status": "closed",
+    "website": "",
+    "based": "Wellingborough, Northamptonshire",
+    "since": "1969",
+    "about": "Tingdene Homes made residential park homes and holiday lodges in Wellingborough. It stopped trading in December 2023 and went into liquidation.",
+    "rrps": []
+  },
+  {
+    "slug": "atlas",
+    "name": "Atlas Leisure Homes",
+    "make": "Atlas",
+    "status": "closed",
+    "website": "https://www.victoryleisurehomes.co.uk/",
+    "based": "Hull",
+    "since": "1973",
+    "about": "Atlas built static caravans in Hull from 1973 until it went into administration in March 2025. Rix Group, which owns Victory, bought the Atlas name and designs in June 2025, and some Atlas ranges are now sold by Victory.",
+    "websiteLabel": "Victory Leisure Homes, which now sells some Atlas ranges",
+    "rrps": [
+      {
+        "year": 2025,
+        "lists": [
+          {
+            "kind": "compiled",
+            "label": "Price list, 52 sizes",
+            "url": "rrp/atlas-2025-compiled.pdf",
+            "note": "Prices including VAT only"
+          }
+        ]
+      },
+      {
+        "year": 2024,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list dated 4 September 2023",
+            "url": "rrp/atlas-2024.pdf"
+          }
+        ]
+      },
+      {
+        "year": 2023,
+        "lists": [
+          {
+            "kind": "original",
+            "label": "Price list dated 8 August 2022",
+            "url": "rrp/atlas-2023.pdf"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "slug": "arronbrook",
+    "name": "Arronbrook Leisure Homes",
+    "make": "Arronbrook",
+    "status": "closed",
+    "website": "https://www.arronbrookcaravans.co.uk/",
+    "based": "Hull",
+    "since": "1987",
+    "about": "Arronbrook was a family-run maker of static caravans in Hull, set up in 1987. It sold to parks in the UK and Europe. The company went into liquidation in December 2025.",
+    "rrps": [],
+    "websiteLabel": "Arronbrook's old website"
+  },
+  {
     "slug": "sunseeker",
     "name": "Sunseeker Holiday Homes",
     "make": "Sunseeker",
     "status": "closed",
     "website": "https://www.sunseekerholidayhomes.co.uk/",
     "based": "Hull",
-    "since": "",
+    "since": "2019",
     "about": "Sunseeker made static caravans and lodges in Hull. It stopped trading and went into administration on 7 September 2026.",
     "websiteLabel": "Sunseeker's old website",
     "rrps": []
@@ -673,7 +675,7 @@
     "website": "",
     "based": "Grimsby and Hull",
     "since": "",
-    "about": "Cosalt was a Grimsby company that built static caravans in Hull. Its holiday home business was sold in 2008 and went into administration in 2010, so every Cosalt for sale is an older caravan.",
+    "about": "Cosalt was a Grimsby company that built static caravans in Hull. It sold its holiday home business in 2008. Victory Leisure Homes was started in Cosalt's old Hull factory in 2009, led by Cosalt's former managing director. The Cosalt name carried on separately at another Hull factory until that business went into administration in 2010, so every Cosalt for sale is an older caravan.",
     "rrps": []
   }
 ]
