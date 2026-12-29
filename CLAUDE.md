@@ -591,6 +591,11 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
 - History notes in months.json say how many copies came out. Counting homes ACROSS months: park spellings differ between months
   ("Coghurst Hall" / "Coghurst Hall Holiday Park"), so match on postcode or a tidied name, not canonical_park alone.
 
+- **29 Dec:** 8 more December copies removed (9,647 -> **9,639**, `data.json` and the 2026-12 archive): North Wales Caravans and SF Parks share stock
+  numbers (`/caravan/id/<number>/` in both addresses), so the same number = the same caravan even when the park or year differs. Keep the SF Parks
+  advert and take the year from North Wales Caravans (SF Parks' year is often missing; an Atlas Mirage said 2026, really 2008). The scraper does not
+  do this yet: check it after each monthly run.
+
 ## Manufacturers pages (29 Dec 2026)
 - 21 pages (every make with 15+ listings; Omar and Wessex share one, owner's choice, using `makes` and `websites`; "Jubilee" left out: it is a dealer's badge on Willerby, Atlas and Victory models). 10 have RRPs.
   To add a year: add to that maker's `rrps` in `manufacturers.json` (`kind`: `original` = the maker's own list, `compiled` = ours), PDF in `rrp/`.
