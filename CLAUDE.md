@@ -19,7 +19,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `compare.html` | Compare/search a caravan – reads `data.json`, `parks.json`, `counties.json`, `regions.json` |
 | `map.html` | Park search by region/county/chain – reads `parks.json`, `counties.json`, `regions.json`, `towns.json`, `postcodes.json` |
 | `park.html` | One park (`?park=<name>&pc=<postcode>`) – reads `parks.json`, `data.json` |
-| `manufacturers.html` | "Manufacturers" – list of makers, reads `manufacturers.json` |
+| `manufacturers.html` | "Manufacturers" – list of makers with this month's listing count, reads `manufacturers.json`, `data.json` |
 | `manufacturer.html` | One maker (`?maker=<slug>`) – website, about, RRP lists by year; reads `manufacturers.json`, `data.json` (listing count) |
 | `manufacturers.json` / `rrp/` | Maker details and links to each year's RRP lists / the PDFs we host (`*-compiled.pdf` = put together by us) |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |

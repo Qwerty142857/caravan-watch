@@ -510,12 +510,14 @@
   .maker-group .panel-sub { font-size: 13px; color: var(--muted); margin: 0 0 14px; }
   .maker-list { list-style: none; margin: 0; padding: 0; background: var(--card); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
   .maker-list li + li { border-top: 1px solid var(--line); }
-  .maker-list a { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.2fr) minmax(0, 1fr); gap: 4px 18px; align-items: baseline; padding: 15px 20px; text-decoration: none; color: var(--ink); }
+  .maker-list a { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1.2fr) minmax(0, 0.7fr) minmax(0, 0.9fr); gap: 4px 18px; align-items: baseline; padding: 15px 20px; text-decoration: none; color: var(--ink); }
   .maker-list a:hover, .maker-list a:focus-visible { background: rgba(31, 111, 110, 0.07); }
   .maker-list a:focus-visible { outline: 2px solid var(--teal); outline-offset: -2px; }
   .maker-name { font-weight: 700; font-size: 16px; color: var(--teal); }
   .maker-list a:hover .maker-name { text-decoration: underline; }
   .maker-base { font-size: 14px; color: var(--muted); }
+  .maker-count { font-size: 14px; text-align: right; font-variant-numeric: tabular-nums; }
+  .maker-count.none { color: var(--muted); }
   .maker-years { font-size: 14px; text-align: right; }
   .maker-years.none { color: var(--muted); }
   .maker-site { font-size: 16px; font-weight: 600; margin: 0 0 22px; overflow-wrap: anywhere; }
@@ -534,7 +536,7 @@
   .history-status { color: var(--muted); font-size: 14px; }
   @media (max-width: 640px) {
     .maker-list a { grid-template-columns: 1fr; gap: 2px; padding: 14px 16px; }
-    .maker-years { text-align: left; }
+    .maker-count, .maker-years { text-align: left; }
     .history-panel { padding: 18px 16px; }
     .rrp-year { grid-template-columns: 1fr; gap: 10px; }
   }
@@ -564,7 +566,7 @@
 
 <main>
   <h2 class="page-title">All manufacturers</h2>
-  <p class="page-intro">Pick a manufacturer to see who they are, a link to their website, and the recommended retail prices (RRPs) we have for each year.</p>
+  <p class="page-intro">Pick a manufacturer to see who they are, a link to their website, how many of their caravans are listed this month, and the recommended retail prices (RRPs) we have for each year.</p>
   <div id="maker-lists"><p class="history-status">Loading&hellip;</p></div>
 </main>
 
@@ -588,7 +590,7 @@
     return '<section class="maker-group"><h3>' + title + '</h3><p class="panel-sub">' + sub + '</p><ul class="maker-list">' +
       list.sort(byName).map(m => '<li><a href="manufacturer.html?maker=' + encodeURIComponent(m.slug) + '">' +
         '<span class="maker-name">' + esc(m.name) + '</span>' +
-        '<span class="maker-base">' + esc(m.based) + '</span>' + years(m) + '</a></li>').join('') + '</ul></section>';
+        '<span class="maker-base">' + esc(m.based) + '</span><span class="maker-count" data-slug="' + esc(m.slug) + '">&nbsp;</span>' + years(m) + '</a></li>').join('') + '</ul></section>';
   }
 
   fetch('manufacturers.json')
@@ -597,6 +599,20 @@
       box.innerHTML =
         group('Making caravans today', 'New static caravans, lodges and park homes.', all.filter(m => m.status === 'active')) +
         group('No longer trading', 'Their caravans are still bought and sold on parks.', all.filter(m => m.status !== 'active'));
+      // the listings file is large, so the numbers are filled in once it arrives
+      fetch('data.json').then(r => r.ok ? r.text() : Promise.reject()).then(t => {
+        const counts = {};
+        JSON.parse(t.replace(/:\s*NaN/g, ': null')).forEach(d => {
+          const k = String(d.make || '').trim().toLowerCase();
+          counts[k] = (counts[k] || 0) + 1;
+        });
+        box.querySelectorAll('.maker-count').forEach(el => {
+          const m = all.find(x => x.slug === el.dataset.slug);
+          const n = (m.makes || [m.make]).reduce((sum, x) => sum + (counts[x.toLowerCase()] || 0), 0);
+          el.textContent = n ? n.toLocaleString('en-GB') + (n === 1 ? ' listing' : ' listings') : 'No listings';
+          el.classList.toggle('none', !n);
+        });
+      }).catch(() => {});
     })
     .catch(() => { box.innerHTML = '<p class="history-status">Couldn&rsquo;t load the manufacturers &ndash; please try again later.</p>'; });
 })();
