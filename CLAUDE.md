@@ -14,7 +14,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | File | Purpose |
 |---|---|
 | `index.html` | Home page |
-| `caravans.html` | All listings (grid/map, filters, chain price comparison) – reads `data.json`, `parks.json`, `counties.json`, `regions.json` |
+| `caravans.html` | All listings (grid/table/map, filters, chain price comparison) – reads `data.json`, `parks.json`, `counties.json`, `regions.json` |
 | `caravan.html` | One listing (`?id=…&i=<index>`) – reads `data.json`, `parks.json` |
 | `compare.html` | Compare/search a caravan – reads `data.json`, `parks.json`, `counties.json`, `regions.json` |
 | `map.html` | Park search by region/county/chain – reads `parks.json`, `counties.json`, `regions.json`, `towns.json`, `postcodes.json` |
@@ -607,7 +607,8 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
 - Closed: Atlas (March 2025; name bought by Rix, Victory's owner), Arronbrook (liquidation, December 2025), Tingdene (December 2023), Sunseeker (7 September 2026), BK
   Bluebird, Cosalt (Victory started in its old Hull factory in 2009; the Cosalt name went on separately until 2010). A closed maker's website
   can stay up as normal (Arronbrook's does), so check the company's status at Companies House, not just its website.
-- `caravans.html?make=<make>` (or several, comma-separated) opens the listings with those makes ticked.
+- `caravans.html?make=<make>` (or several, comma-separated) opens the listings with those makes ticked,
+  as a table (one caravan per line). `caravans.html` shows a table whenever one manufacturer is picked, until the visitor chooses Grid or Map.
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
