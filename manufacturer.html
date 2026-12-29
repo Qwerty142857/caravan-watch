@@ -594,7 +594,7 @@
       (compiled ? ' Where we couldn&rsquo;t find the manufacturer&rsquo;s own list, we&rsquo;ve put one together from historical prices; its source is at the bottom of each page.' : '') + '</p>';
     html += m.rrps.map(r => '<div class="rrp-year"><h4>' + r.year + '</h4><ul>' + r.lists.map(l =>
       '<li>' + link(l.url, l.label) +
-      '<span class="rrp-kind ' + (l.kind === 'compiled' ? 'compiled">Put together by us' : '">Manufacturer&rsquo;s list') + '</span>' +
+      '<span class="rrp-kind ' + (l.kind === 'compiled' ? 'compiled">Put together by us' : l.kind === 'suggested' ? '">Suggested prices' : '">Manufacturer&rsquo;s list') + '</span>' +
       '<span class="rrp-note">' + [l.note ? esc(l.note) : '', external(l.url) ? 'Opens on another website' : 'PDF'].filter(Boolean).join('. ') + '</span></li>').join('') + '</ul></div>').join('');
     if (m.rrpNote) html += '<p class="rrp-note">' + esc(m.rrpNote) + '</p>';
     return html + '</section>';
