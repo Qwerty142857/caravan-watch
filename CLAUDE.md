@@ -602,7 +602,7 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
 - Owner's originals now replace ours for ABI 2024, Europa 2025 and Victory 2024 (his first 2024 list; prices rose later that year), and add
   Carnaby 2024 and Delta 2024. Still missing: Europa and Regal 2024, Delta and Regal 2025, Carnaby 2027.
 - Swift 2026 and 2027 lists came from Surf Bay Leisure, not Swift, which the owner believes no longer releases RRPs: keep the owner's note on them
-  ("Suggested recommended retail prices, not published by Swift").
+  ("Suggested recommended retail prices, not published by Swift") and their `kind`: `suggested` (tag "Suggested prices").
 - **Trade prices must never go on the site or in this repo** (the Carnaby 2026 and 2027 trade sheets the owner has are trade, not RRP).
 - Closed: Atlas (March 2025; name bought by Rix, Victory's owner), Arronbrook (liquidation, December 2025), Tingdene (December 2023), Sunseeker (7 September 2026), BK
   Bluebird, Cosalt (Victory started in its old Hull factory in 2009; the Cosalt name went on separately until 2010). A closed maker's website
