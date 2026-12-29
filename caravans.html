@@ -2231,11 +2231,10 @@
 
   // Deep link from manufacturer.html: caravans.html?make=Willerby
   function applyIncomingMake() {
-    const want = (new URLSearchParams(window.location.search).get('make') || '').trim().toLowerCase();
-    if (!want) return;
-    const hit = filterOptionsData.make.find(o => String(o.value).toLowerCase() === want);
-    if (!hit) return;
-    state.filters.make.add(hit.value);
+    const want = (new URLSearchParams(window.location.search).get('make') || '').toLowerCase().split(',').map(s => s.trim()).filter(Boolean);
+    const hits = filterOptionsData.make.filter(o => want.includes(String(o.value).toLowerCase()));
+    if (!hits.length) return;
+    hits.forEach(o => state.filters.make.add(o.value));
     renderMsOptions('make', '');
     updateMsToggleLabel('make');
     syncModelControl();

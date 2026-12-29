@@ -580,8 +580,10 @@
 
   function website(m) {
     if (!m.website) return '<p class="maker-site">No website: this manufacturer has closed.</p>';
-    const plain = m.website.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, '');
-    return '<p class="maker-site">' + (m.websiteLabel ? esc(m.websiteLabel) + ': ' : 'Website: ') + link(m.website, plain) + '</p>';
+    const plain = u => u.replace(/^https?:\/\/(www\.)?/i, '').replace(/\/$/, '');
+    // a page that covers two makers (Omar and Wessex) links to both websites
+    const sites = m.websites || [{ label: m.websiteLabel || 'Website', url: m.website }];
+    return sites.map(s => '<p class="maker-site">' + esc(s.label) + ': ' + link(s.url, plain(s.url)) + '</p>').join('');
   }
 
   function rrps(m) {
@@ -606,6 +608,8 @@
         box.innerHTML = '<p class="park-error">We couldn&rsquo;t find that manufacturer. <a href="manufacturers.html">See the full list</a>.</p>';
         return;
       }
+      const makes = m.makes || [m.make];
+      const listings = 'caravans.html?make=' + makes.map(encodeURIComponent).join(',');
       document.title = m.name + ' \u00b7 Static Caravan Watch';
       document.getElementById('hero-title').textContent = m.name;
       document.getElementById('hero-sub').textContent = m.based;
@@ -613,14 +617,14 @@
         (m.status === 'active' ? '' : '<p class="maker-notice">This manufacturer is no longer trading.</p>') +
         '<section class="history-panel"><h3>About ' + esc(m.name) + '</h3><p class="maker-about">' + esc(m.about) + '</p>' +
         row('Based', esc(m.based)) + row('Started', esc(m.since)) + row('Part of', esc(m.group || '')) +
-        '<div class="park-row"><span class="k">For sale</span><span class="v" id="maker-count"><a href="caravans.html?make=' + encodeURIComponent(m.make) + '">See ' + esc(m.name) + ' caravans for sale</a></span></div>' +
+        '<div class="park-row"><span class="k">For sale</span><span class="v" id="maker-count"><a href="' + listings + '">See ' + esc(m.name) + ' caravans for sale</a></span></div>' +
         '</section>' + rrps(m);
       // the listings file is large, so the number is filled in once it arrives
       fetch('data.json').then(r => r.ok ? r.text() : Promise.reject()).then(t => {
-        const key = m.make.toLowerCase();
-        const n = JSON.parse(t.replace(/:\s*NaN/g, ': null')).filter(d => String(d.make || '').trim().toLowerCase() === key).length;
+        const keys = makes.map(x => x.toLowerCase());
+        const n = JSON.parse(t.replace(/:\s*NaN/g, ': null')).filter(d => keys.includes(String(d.make || '').trim().toLowerCase())).length;
         const el = document.getElementById('maker-count');
-        el.innerHTML = n ? '<a href="caravans.html?make=' + encodeURIComponent(m.make) + '">' + n.toLocaleString('en-GB') + ' ' + (n === 1 ? 'listing' : 'listings') + ' this month</a>'
+        el.innerHTML = n ? '<a href="' + listings + '">' + n.toLocaleString('en-GB') + ' ' + (n === 1 ? 'listing' : 'listings') + ' this month</a>'
                          : '<span class="none">None this month</span>';
       }).catch(() => {});
     })

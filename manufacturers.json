@@ -531,13 +531,27 @@
   },
   {
     "slug": "omar",
-    "name": "Omar",
+    "name": "Omar and Wessex",
     "make": "Omar",
+    "makes": [
+      "Omar",
+      "Wessex"
+    ],
     "status": "active",
     "website": "https://www.omar.co.uk/",
+    "websites": [
+      {
+        "label": "Omar",
+        "url": "https://www.omar.co.uk/"
+      },
+      {
+        "label": "Wessex",
+        "url": "https://wessexlodges.co.uk/"
+      }
+    ],
     "based": "Brandon, Suffolk",
-    "since": "1965",
-    "about": "Omar makes park homes, lodges and holiday homes. Omar Group also owns Regal and Wessex.",
+    "since": "1965 (Omar)",
+    "about": "Omar makes park homes, lodges and holiday homes. Omar Group bought Wessex in 2013 and moved production from Dorset to its Suffolk factory. Wessex now makes bespoke lodges. The group also owns Regal, which has its own page.",
     "group": "Omar Group",
     "rrps": []
   },
@@ -562,19 +576,6 @@
     "since": "",
     "about": "Prestige makes holiday lodges and residential park homes. It took over Homeseeker in 2013 and is now part of Rix Group, which also owns Victory.",
     "group": "Rix Group",
-    "rrps": []
-  },
-  {
-    "slug": "wessex",
-    "name": "Wessex Unique Lodges & Park Homes",
-    "make": "Wessex",
-    "status": "active",
-    "website": "https://www.omar.co.uk/about-us/our-brands/",
-    "based": "Brandon, Suffolk",
-    "since": "",
-    "about": "Wessex makes lodges and park homes. Omar Group bought it in 2014 and moved production from Dorset to Suffolk.",
-    "websiteLabel": "Omar Group's brands page",
-    "group": "Omar Group",
     "rrps": []
   },
   {

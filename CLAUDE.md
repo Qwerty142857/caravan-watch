@@ -592,7 +592,7 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   ("Coghurst Hall" / "Coghurst Hall Holiday Park"), so match on postcode or a tidied name, not canonical_park alone.
 
 ## Manufacturers pages (29 Dec 2026)
-- 22 makers (every make with 15+ listings; "Jubilee" left out: it is a dealer's badge on Willerby, Atlas and Victory models). 10 have RRPs.
+- 21 pages (every make with 15+ listings; Omar and Wessex share one, owner's choice, using `makes` and `websites`; "Jubilee" left out: it is a dealer's badge on Willerby, Atlas and Victory models). 10 have RRPs.
   To add a year: add to that maker's `rrps` in `manufacturers.json` (`kind`: `original` = the maker's own list, `compiled` = ours), PDF in `rrp/`.
 - **Owner's rule:** use the maker's original list wherever one exists; only put one together where it doesn't. Ours say the year, that they
   were put together using historical data, and the source, at the bottom of every page, and carry no maker's logo.
@@ -605,7 +605,7 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
 - Closed: Atlas (March 2025; name bought by Rix, Victory's owner), Arronbrook (liquidation, December 2025), Tingdene (December 2023), Sunseeker (7 September 2026), BK
   Bluebird, Cosalt (Victory started in its old Hull factory in 2009; the Cosalt name went on separately until 2010). A closed maker's website
   can stay up as normal (Arronbrook's does), so check the company's status at Companies House, not just its website.
-- `caravans.html?make=<make>` opens the listings with that make ticked.
+- `caravans.html?make=<make>` (or several, comma-separated) opens the listings with those makes ticked.
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
