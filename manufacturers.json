@@ -225,7 +225,8 @@
           {
             "kind": "original",
             "label": "Price list from 1 September 2026",
-            "url": "rrp/swift-2027.pdf"
+            "url": "rrp/swift-2027.pdf",
+            "note": "Suggested recommended retail prices, not published by Swift"
           }
         ]
       },
@@ -235,7 +236,8 @@
           {
             "kind": "original",
             "label": "Price list from 1 September 2025",
-            "url": "rrp/swift-2026.pdf"
+            "url": "rrp/swift-2026.pdf",
+            "note": "Suggested recommended retail prices, not published by Swift"
           }
         ]
       },
