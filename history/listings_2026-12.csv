@@ -1579,6 +1579,7 @@ Willerby,Pinehurst,,40ft x 20ft,2,,,156129,Cheverton Holiday Park,Cheverton Holi
 ABI,Ambleside,ABI Ambleside 2023,40ft x 13ft,3,2023,,110000,Chichester Lakeside,Chichester Lakeside,PO20 1QH,,Park Holidays,,New,Static Caravan
 ABI,Arizona,ABI Arizona 2019,36ft x 12ft,2,2019,,54995,Chichester Lakeside,Chichester Lakeside,PO20 1QH,,Park Holidays,,Pre-Owned,Static Caravan
 ABI,Arizona Premier,ABI Arizona Premier 2024,36ft x 12ft,2,2024,,59995,Chichester Lakeside,Chichester Lakeside,PO20 1QH,,Park Holidays,,New,Static Caravan
+ABI,Beaumont,"ABI, Beaumont Eden",40ft x 20ft,2,2026,,164995,Chichester Lakeside,Chichester Lakeside,PO20 1QH,,My Holiday Caravan - Lakeside Holiday Park,Y,,
 ABI,Belmont Eden,ABI Belmont Eden 2026,40ft x 20ft,2,2026,,164995,Chichester Lakeside,Chichester Lakeside,PO20 1QH,,Park Holidays,Y,New,Lodge
 ABI,Kingston,ABI Kingston 2024,40ft x 14ft,2,2024,,100000,Chichester Lakeside,Chichester Lakeside,PO20 1QH,,Park Holidays,,New,Static Caravan
 ABI,Trieste,ABI Trieste 2022,36ft x 12ft,3,2022,,49995,Chichester Lakeside,Chichester Lakeside,PO20 1QH,,Park Holidays,,Pre-Owned,Static Caravan
@@ -1588,6 +1589,7 @@ Atlas,Heritage,Atlas Heritage 2023,38ft x 12ft,2,2023,,74995,Chichester Lakeside
 Atlas,Moonstone,Atlas Moonstone 2019,36ft x 12ft,3,2019,,39995,Chichester Lakeside,Chichester Lakeside,PO20 1QH,,Park Holidays,,Pre-Owned,Static Caravan
 BK Bluebird,Lymington,BK Bluebird Lymington 2018,35ft x 12ft,3,2018,,44995,Chichester Lakeside,Chichester Lakeside,PO20 1QH,,Park Holidays,,Pre-Owned,Static Caravan
 Carnaby,Cascade,Carnaby Cascade 2015,35ft x 12ft,2,2015,,45995,Chichester Lakeside,Chichester Lakeside,PO20 1QH,,Park Holidays,,Pre-Owned,Static Caravan
+Carnaby,Regis,"Carnaby Regis 2025 sited at Chichester Lakeside Park, West Sussex",,2,2025,,62000,Chichester Lakeside,Chichester Lakeside,PO20 1QH,,Private Sale Caravans,,,
 Delta,Resort Plus,Delta Resort Plus 2014,28ft x 12ft,2,2014,,34995,Chichester Lakeside,Chichester Lakeside,PO20 1QH,,Park Holidays,,Pre-Owned,Static Caravan
 Omar,Westfield,Omar Westfield 2014,34ft x 16ft,2,2014,,84995,Chichester Lakeside,Chichester Lakeside,PO20 1QH,,Park Holidays,Y,Pre-Owned,Lodge
 Pemberton,Brompton,Pemberton Brompton 2016,42ft x 13ft,2,2016,,79995,Chichester Lakeside,Chichester Lakeside,PO20 1QH,,Park Holidays,,Pre-Owned,Static Caravan
@@ -1834,9 +1836,17 @@ Swift,Bordeaux,Swift Bordeaux Static Caravan - 2 Bedroom,38ft x 12ft,2,2022,,494
 Willerby,Brookwood,Willerby Brookwood Static Caravan - 3 Bedroom,36ft x 12ft,3,2022,,68995,Coast Road,Coast Road,TA8 2QS,,Parklink,,For Sale,
 Willerby,Malton,Willerby Malton Static Caravan - 2 Bedroom,35ft x 12ft,2,2023,,64995,Coast Road,Coast Road,TA8 2QS,,Parklink,,For Sale,
 Willerby,Sierra,Willerby Sierra Static Caravan - 2 Bedroom,38ft x 12ft,2,2024,,68995,Coast Road,Coast Road,TA8 2QS,,Parklink,,For Sale,
+Aspire,Geneva,,40ft x 20ft,3,2021,,400000,Coast View Holiday Park,Coast View Holiday Park,TQ14 0BG,,Myholidayparks,Y,,
+Aspire,Nordica,,45ft x 22ft,3,,,650000,Coast View Holiday Park,Coast View Holiday Park,TQ14 0BG,,Myholidayparks,Y,,
+Aspire,Vienna,,45ft x 22ft,2,2021,,530000,Coast View Holiday Park,Coast View Holiday Park,TQ14 0BG,,Myholidayparks,Y,,
 Carnaby,Chantry Lodge,Carnaby Chantry,41ft x 13ft,2,,,180000,Coast View Holiday Park,Coast View Holiday Park,TQ14 0BG,,Harvey Longsons,,,
+Lesko,Shoreline,,40ft x 13ft,2,2021,,169000,Coast View Holiday Park,Coast View Holiday Park,TQ14 0BG,,Myholidayparks,,,
+Prestige,Seascape,,42ft x 14ft,2,,,230000,Coast View Holiday Park,Coast View Holiday Park,TQ14 0BG,,Myholidayparks,,,
 Prestige,Seascape,,44ft x 16ft,2,,,265000,Coast View Holiday Park,Coast View Holiday Park,TQ14 0BG,,Harvey Longsons,Y,,Lodge
+Prestige,Seascape,,44ft x 16ft,2,2021,,300000,Coast View Holiday Park,Coast View Holiday Park,TQ14 0BG,,Myholidayparks,Y,,
+Timberventure,Seaspray,,42ft x 20ft,3,,,405000,Coast View Holiday Park,Coast View Holiday Park,TQ14 0BG,,Myholidayparks,Y,,
 Victory,Lakewood Lodge,Victory Lakewood,42ft x 14ft,2,2022,,99995,Coast View Holiday Park,Coast View Holiday Park,TQ14 0BG,,Harvey Longsons,,,Lodge
+Wessex,Classic,,45ft x 22ft,3,,,415000,Coast View Holiday Park,Coast View Holiday Park,TQ14 0BG,,Myholidayparks,Y,,
 Willerby,Gainsborough,,38ft x 12ft,2,2026,,185000,Coast View Holiday Park,Coast View Holiday Park,TQ14 0BG,,Harvey Longsons,,,
 ABI,Arizona,2000 ABI Arizona 2 bed,30ft x 12ft,2,2000,,16995,Coastfields Holiday Village,Coastfields Holiday Village,PE25 1JU,,Coastfields Leisure,,,
 ABI,Colorado,2006 ABI Colorado 2 bed,28ft x 10ft,2,2006,,19995,Coastfields Holiday Village,Coastfields Holiday Village,PE25 1JU,,Coastfields Leisure,,,
@@ -1860,14 +1870,6 @@ Willerby,Malton,2025 Willerby Malton 3 bed,37ft x 12ft,3,2025,,49995,Coastfields
 Willerby,Malton,2026 Willerby Malton 3 bed,37ft x 12ft,3,2026,,54995,Coastfields Holiday Village,Coastfields Holiday Village,PE25 1JU,,Coastfields Leisure,,,
 Willerby,Richmond,2007 Willerby Richmond 2 bed,37ft x 12ft,2,2007,,21995,Coastfields Holiday Village,Coastfields Holiday Village,PE25 1JU,,Coastfields Leisure,,,
 Willerby,Salisbury,2001 Willerby Salisbury 2 bed,35ft x 12ft,2,2001,,17995,Coastfields Holiday Village,Coastfields Holiday Village,PE25 1JU,,Coastfields Leisure,,,
-Aspire,Geneva,,40ft x 20ft,3,2021,,400000,Coastview Shaldon,Coastview Shaldon,TQ14 0BG,,Myholidayparks,Y,,
-Aspire,Nordica,,45ft x 22ft,3,,,650000,Coastview Shaldon,Coastview Shaldon,TQ14 0BG,,Myholidayparks,Y,,
-Aspire,Vienna,,45ft x 22ft,2,2021,,530000,Coastview Shaldon,Coastview Shaldon,TQ14 0BG,,Myholidayparks,Y,,
-Lesko,Shoreline,,40ft x 13ft,2,2021,,169000,Coastview Shaldon,Coastview Shaldon,TQ14 0BG,,Myholidayparks,,,
-Prestige,Seascape,,42ft x 14ft,2,,,230000,Coastview Shaldon,Coastview Shaldon,TQ14 0BG,,Myholidayparks,,,
-Prestige,Seascape,,44ft x 16ft,2,2021,,300000,Coastview Shaldon,Coastview Shaldon,TQ14 0BG,,Myholidayparks,Y,,
-Timberventure,Seaspray,,42ft x 20ft,3,,,405000,Coastview Shaldon,Coastview Shaldon,TQ14 0BG,,Myholidayparks,Y,,
-Wessex,Classic,,45ft x 22ft,3,,,415000,Coastview Shaldon,Coastview Shaldon,TQ14 0BG,,Myholidayparks,Y,,
 ABI,Islay II,Abi Islay II*  2026,37ft x 12ft,2,2026,,64995,Cockburnspath Holiday Park,Cockburnspath Holiday Park,TD13 5YH,,Meridian Parks,,,
 ABI,Montrose,,37ft x 12ft,2,,,14995,Cockburnspath Holiday Park,Cockburnspath Holiday Park,TD13 5YH,,Meridian Parks,,,
 ABI,Roecliffe,ABI Roecliffe 2023,37ft x 12ft,2,2023,,47995,Cockburnspath Holiday Park,Cockburnspath Holiday Park,TD13 5YH,,Meridian Parks,,,
@@ -4439,8 +4441,6 @@ Carnaby,Oakdale,2023 Carnaby Oakdale,37ft x 12ft,2,2023,,68995,Lakeside Caravan 
 Willerby,Vacation,2012 Willerby Vacation,35ft x 12ft,2,2012,,19995,Lakeside Caravan Park,Lakeside Caravan Park,CW7 4EF,,Thornley Leisure,,,
 Willerby,Mapleton,,42ft x 20ft,2,,,149995,Lakeside Country Park,Lakeside Country Park,DY14 8HQ,,Parkmove,Y,,Lodge
 Willerby,Portland,Willerby Portland Lodge,40ft x 20ft,2,,,115000,Lakeside Country Park,Lakeside Country Park,DY14 8HQ,,Parkmove,Y,,Lodge
-ABI,Beaumont,"ABI, Beaumont Eden",40ft x 20ft,2,2026,,164995,Lakeside Holiday Park,Lakeside Holiday Park,PO20 1QH,,My Holiday Caravan - Lakeside Holiday Park,Y,,
-Carnaby,Regis,"Carnaby Regis 2025 sited at Chichester Lakeside Park, West Sussex",,2,2025,,62000,Lakeside Holiday Park,Lakeside Holiday Park,PO20 1QH,,Private Sale Caravans,,,
 ABI,Coworth,ABI Coworth LW,28ft x 12ft,2,2024,,50000,Lakesway Holiday Home And Lodge Park,Lakesway Holiday Home And Lodge Park,LA8 8EQ,,Pure Leisure,,,
 ABI,Wimbledon,ABI Wimbledon LW,38ft x 12ft,2,2023,,74995,Lakesway Holiday Home And Lodge Park,Lakesway Holiday Home And Lodge Park,LA8 8EQ,,Pure Leisure,,,
 Atlas,Heritage,Atlas Heritage LW,38ft x 13ft,2,2023,,87500,Lakesway Holiday Home And Lodge Park,Lakesway Holiday Home And Lodge Park,LA8 8EQ,,Pure Leisure,,,
@@ -4766,20 +4766,20 @@ Willerby,Winchester,"Willerby, Winchester",38ft x 12ft,2,2018,,49995,Longbeach L
 Carnaby,Siesta,Carnaby Siesta 2005,35ft x 12ft,2,2005,,16995,Longframlington Holiday Park,Longframlington Holiday Park,NE65 8AJ,,Meridian Parks,,,
 Swift,Burgundy,Swift Burgundy NEW,33ft x 12ft,2,,,,Longframlington Holiday Park,Longframlington Holiday Park,NE65 8AJ,,Meridian Parks,,,
 Willerby,Westmorland,Willerby Westmorland 2001,35ft x 12ft,2,2001,,8995,Longframlington Holiday Park,Longframlington Holiday Park,NE65 8AJ,,Meridian Parks,,,
-ABI,Summer Breeze,,36ft x 12ft,3,2017,,36995,Lossiemouth,Lossiemouth,IV31 6SP,,Harvey Longsons,,,
-Atlas,Moonstone,,38ft x 12ft,2,2014,,24995,Lossiemouth,Lossiemouth,IV31 6SP,,Harvey Longsons,,,
-Cambrian,Horizon,Cambrian Horizon Static Caravan - 3 Bedroom,40ft x 20ft,3,2015,,109995,Lossiemouth,Lossiemouth,IV31 6SP,,Parklink,Y,For Sale,
-Willerby,Magnum,,30ft x 10ft,2,2012,,19995,Lossiemouth,Lossiemouth,IV31 6SP,,Harvey Longsons,,,
-ABI,Horizon,ABI New Horizon 2018,36ft x 12ft,3,2018,,38995,Lossiemouth Bay Caravan Park,Lossiemouth Bay Caravan Park,IV31 6NW,,Park Holidays,,Pre-Owned,Static Caravan
-ABI,Trieste,ABI Trieste 2021,36ft x 12ft,3,2021,,41500,Lossiemouth Bay Caravan Park,Lossiemouth Bay Caravan Park,IV31 6NW,,Park Holidays,,Pre-Owned,Static Caravan
-Stellar,Daybreak,Stellar Daybreak 2012,35ft x 12ft,2,2012,,24995,Lossiemouth Bay Caravan Park,Lossiemouth Bay Caravan Park,IV31 6NW,,Park Holidays,,Pre-Owned,Static Caravan
-Swift,Burgundy,Swift Burgundy 2026,36ft x 12ft,2,2026,,64995,Lossiemouth Bay Caravan Park,Lossiemouth Bay Caravan Park,IV31 6NW,,Park Holidays,,New,Static Caravan
-Swift,Provence,Swift Provence 2025,35ft x 12ft,2,2025,,58995,Lossiemouth Bay Caravan Park,Lossiemouth Bay Caravan Park,IV31 6NW,,Park Holidays,,New,Static Caravan
-Victory,Lifestyle,Victory Lifestyle 2024,35ft x 12ft,2,2024,,49995,Lossiemouth Bay Caravan Park,Lossiemouth Bay Caravan Park,IV31 6NW,,Park Holidays,,New,Static Caravan
-Willerby,Jevington,Willerby Jevington 2026,35ft x 12ft,2,2026,,57995,Lossiemouth Bay Caravan Park,Lossiemouth Bay Caravan Park,IV31 6NW,,Park Holidays,,New,Static Caravan
-Willerby,Malton,Willerby Malton 2026,35ft x 12ft,2,2026,,59995,Lossiemouth Bay Caravan Park,Lossiemouth Bay Caravan Park,IV31 6NW,,Park Holidays,,New,Static Caravan
-Willerby,Rio,Willerby Rio 2025,36ft x 12ft,2,2025,,54995,Lossiemouth Bay Caravan Park,Lossiemouth Bay Caravan Park,IV31 6NW,,Park Holidays,,Pre-Owned,Static Caravan
-Willerby,Salisbury,Willerby Salisbury 2026,38ft x 12ft,2,2026,,68995,Lossiemouth Bay Caravan Park,Lossiemouth Bay Caravan Park,IV31 6NW,,Park Holidays,,Pre-Owned,Static Caravan
+ABI,Horizon,ABI New Horizon 2018,36ft x 12ft,3,2018,,38995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Park Holidays,,Pre-Owned,Static Caravan
+ABI,Summer Breeze,,36ft x 12ft,3,2017,,36995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Harvey Longsons,,,
+ABI,Trieste,ABI Trieste 2021,36ft x 12ft,3,2021,,41500,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Park Holidays,,Pre-Owned,Static Caravan
+Atlas,Moonstone,,38ft x 12ft,2,2014,,24995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Harvey Longsons,,,
+Cambrian,Horizon,Cambrian Horizon Static Caravan - 3 Bedroom,40ft x 20ft,3,2015,,109995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Parklink,Y,For Sale,
+Stellar,Daybreak,Stellar Daybreak 2012,35ft x 12ft,2,2012,,24995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Park Holidays,,Pre-Owned,Static Caravan
+Swift,Burgundy,Swift Burgundy 2026,36ft x 12ft,2,2026,,64995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Park Holidays,,New,Static Caravan
+Swift,Provence,Swift Provence 2025,35ft x 12ft,2,2025,,58995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Park Holidays,,New,Static Caravan
+Victory,Lifestyle,Victory Lifestyle 2024,35ft x 12ft,2,2024,,49995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Park Holidays,,New,Static Caravan
+Willerby,Jevington,Willerby Jevington 2026,35ft x 12ft,2,2026,,57995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Park Holidays,,New,Static Caravan
+Willerby,Magnum,,30ft x 10ft,2,2012,,19995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Harvey Longsons,,,
+Willerby,Malton,Willerby Malton 2026,35ft x 12ft,2,2026,,59995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Park Holidays,,New,Static Caravan
+Willerby,Rio,Willerby Rio 2025,36ft x 12ft,2,2025,,54995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Park Holidays,,Pre-Owned,Static Caravan
+Willerby,Salisbury,Willerby Salisbury 2026,38ft x 12ft,2,2026,,68995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Park Holidays,,Pre-Owned,Static Caravan
 ABI,Beverley,ABI Beverley L33* includes next year site fee*,39ft x 12ft,2,,,69995,Low Bridge Holiday Park,Low Bridge Holiday Park,HG5 8HY,,Meridian Parks,,,
 Pemberton,Abingdon,Pemberton Abingdon L12*,39ft x 12ft,2,,,29995,Low Bridge Holiday Park,Low Bridge Holiday Park,HG5 8HY,,Meridian Parks,,,
 ABI,Ashridge,"ABI, Ashridge",38ft x 12ft,2,2013,,27995,Lower Hyde Holiday Park,Lower Hyde Holiday Park,PO37 7LL,,My Holiday Caravan - Lower Hyde Holiday Park,,,

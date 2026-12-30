@@ -3824,7 +3824,7 @@
     "website": "https://www.mcdonnellcaravans.co.uk",
     "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/cumbria/white-horse-caravan-park",
     "telephone": "01931 714 226",
-    "no_pitches": null,
+    "no_pitches": 388.0,
     "pitch_fees": null,
     "season_pitches_box_found": "False",
     "data_source": "original 643-park reference table",
@@ -4197,25 +4197,6 @@
     "chain": "Haven",
     "Latitude": 54.157798,
     "Longitude": -2.96578
-  },
-  {
-    "park_name": "Lakeside Holiday Park",
-    "postcode": "PO20 1QH",
-    "website": "https://www.thornleyleisure.co.uk",
-    "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/cheshire/lakeside-caravan-park",
-    "telephone": "01606 861 043",
-    "no_pitches": 460.0,
-    "pitch_fees": null,
-    "season_pitches_box_found": "False",
-    "data_source": "original 643-park reference table",
-    "county": "West Sussex",
-    "town": "North Mundham",
-    "region": "South East",
-    "region_fallback_used": "no",
-    "status": "listings",
-    "chain": "Thornley Leisure",
-    "Latitude": 50.82362,
-    "Longitude": -0.750658
   },
   {
     "park_name": "Lakesway Holiday Home And Lodge Park",
@@ -4596,25 +4577,6 @@
     "chain": "Parkdean",
     "Latitude": 50.371444,
     "Longitude": -4.445031
-  },
-  {
-    "park_name": "Lossiemouth",
-    "postcode": "IV31 6SP",
-    "website": "https://www.parkholidays.com",
-    "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/scotland/lossiemouth-bay-caravan-park",
-    "telephone": "01343813980",
-    "no_pitches": null,
-    "pitch_fees": null,
-    "season_pitches_box_found": "False",
-    "data_source": "original 643-park reference table",
-    "county": "Moray",
-    "town": "Moray",
-    "region": "Scotland",
-    "region_fallback_used": "no",
-    "status": "listings",
-    "chain": "Park Holidays",
-    "Latitude": 57.721344,
-    "Longitude": -3.341227
   },
   {
     "park_name": "Low Bridge Holiday Park",
@@ -15884,25 +15846,6 @@
     "Longitude": 1.352312
   },
   {
-    "park_name": "White Horse Caravan Park",
-    "postcode": "PE36 6LH",
-    "website": "https://www.mcdonnellcaravans.co.uk",
-    "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/norfolk/white-horse-caravan-park",
-    "telephone": null,
-    "no_pitches": 388.0,
-    "pitch_fees": null,
-    "season_pitches_box_found": null,
-    "data_source": "master_parks_working.csv (Confirmed - ukparks.com directory)",
-    "county": "Norfolk",
-    "town": "Holme next the Sea",
-    "region": "General East",
-    "region_fallback_used": "yes",
-    "status": "listings",
-    "chain": "McDonnell Caravans",
-    "Latitude": 52.960971,
-    "Longitude": 0.537835
-  },
-  {
     "park_name": "Woodhill Park",
     "postcode": "NR27 9PX",
     "website": "https://www.woodhill-park.com",
@@ -18031,9 +17974,9 @@
     "Longitude": -5.190603
   },
   {
-    "park_name": "Lossiemouth Bay Caravan Park",
+    "park_name": "Lossiemouth Holiday Park",
     "postcode": "IV31 6NW",
-    "website": "https://www.parkholidays.com",
+    "website": "https://www.parkholidays.com/our-parks/scotland/lossiemouth",
     "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/scotland/lossiemouth-bay-caravan-park",
     "telephone": "01343813980",
     "no_pitches": null,
@@ -18044,7 +17987,7 @@
     "town": "Moray",
     "region": "Scotland",
     "region_fallback_used": "no",
-    "status": "enquire",
+    "status": "listings",
     "chain": "Park Holidays",
     "Latitude": 57.714123,
     "Longitude": -3.282999

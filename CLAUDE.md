@@ -24,7 +24,7 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `manufacturers.json` / `rrp/` | Maker details and links to each year's RRP lists / the PDFs we host (`*-compiled.pdf` = put together by us) |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~9.6k rows, list of objects) |
-| `parks.json` / `parks_for_website.csv` | Master parks list (2,578 parks on 30 Dec 2026): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
+| `parks.json` / `parks_for_website.csv` | Master parks list (2,575 parks on 30 Dec 2026): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug to Dec 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
 | `tidy_park_names.py` | `python tidy_park_names.py data.json` – gives every listing its park's name from `parks.json` (location, park, canonical_park), so each park is one entry in the park filter. Run after postcodes, before `build_places.py` and `build_history.py` |
@@ -619,17 +619,20 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
 
 ## One name per park (30 Dec 2026)
 - Owner found Eryl Hall and Highview each showing as two parks. The park filter on `caravans.html` lists `location`, which was the advert's own
-  wording. `tidy_park_names.py` now sets it to the parks-list name: 6,346 listings renamed, filter 1,257 -> **816** entries. Parks sharing a name keep
+  wording. `tidy_park_names.py` now sets it to the parks-list name: 6,343 listings renamed, filter 1,257 -> **813** entries. Parks sharing a name keep
   the county ("Riverside Caravan Park, Denbighshire"). It matches on postcode + distinctive words, never on a shared name alone; misspellings go in its
   `ALIASES`. Cards show the county after the park, and the search box looks at county and region (they used to be in the advert's wording).
-- parks.json: 58 duplicate rows merged (same postcode plus the same website, phone or operator; gaps filled from the removed row; the Kaims pair had
-  neighbouring postcodes), and names that had lost their "&" or carried a plot number fixed. 2,636 -> **2,578**. Listings found the right county as a
+- parks.json: 61 duplicate rows merged (same postcode plus the same website, phone or operator; gaps filled from the removed row; the Kaims pair had
+  neighbouring postcodes), and names that had lost their "&" or carried a plot number fixed. 2,636 -> **2,575**. Listings found the right county as a
   result (12 at Golden Sands Rhyl were in Devon).
 - The 2026-12 archive was rebuilt from the tidied data; its park count fell (962 -> 799) because each park is counted once. Older months not changed.
 - **Lyons prices:** Lyons' page description can hold "available from £200000" while the page shows POA. Four Eryl Hall homes set to P.O.A. The Lyons
   reader on the owner's stick still needs fixing: use the price shown on the page, never the page description.
-- Same postcode but left separate, for the owner to decide: Chichester Lakeside / Lakeside Holiday Park PO20 1QH, Coast View / Coastview Shaldon
-  TQ14 0BG, Silver Sands / Lossiemouth IV31 6SP, White Horse / Holme-Next-The-Sea (The White Horse) PE36 6LH.
+- **Owner's rule:** parks with two different websites are different parks. Two sites for one park (an old address, or a group's second website, with the
+  same phone or operator) don't count: Par Sands, Rye Harbour, Waterside (Paignton), Wood Farm, Praa Sands, Seven Lakes, Spring Willows, Heathergate.
+- Decided with the owner: "Lakeside Holiday Park" PO20 1QH = Chichester Lakeside (the row had the contact details of Thornley's Lakeside in Winsford,
+  CW7 4EF, which is separate); White Horse = Holme-Next-The-Sea (The White Horse). Coastview Shaldon = Coast View Holiday Park. Silver Sands (IV31 6SP)
+  and Lossiemouth Holiday Park (IV31 6NW) are two parks; adverts give Lossiemouth its neighbour's postcode (`WRONG_POSTCODES` puts it right).
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have

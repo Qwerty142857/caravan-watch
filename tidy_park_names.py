@@ -43,6 +43,14 @@ ALIASES = {
     ("EX6 6EW", "springfield retreat"): "Springfield Retreat Lodge Park",
     ("TA8 2SF", "happy days caravan pak"): "Happy Days Caravan Park",
     (None, "kaims country park"): "The Kaims",
+    ("TQ14 0BG", "coastview shaldon"): "Coast View Holiday Park",
+}
+
+# Parks that adverts give a neighbour's postcode: (postcode, name) -> the right one.
+# Lossiemouth Holiday Park is not Silver Sands (IV31 6SP), seven minutes away.
+WRONG_POSTCODES = {
+    ("IV31 6SP", "lossiemouth"): "IV31 6NW",
+    ("IV31 6SP", "lossiemouth holiday park"): "IV31 6NW",
 }
 
 
@@ -155,6 +163,7 @@ def best_spelling(names):
 def tidy(rows, parks):
     for r in rows:
         r["postcode"] = tidy_postcode(r.get("postcode"))
+        r["postcode"] = WRONG_POSTCODES.get((r["postcode"], norm(r.get("canonical_park"))), r["postcode"])
     lookup = Parks(parks)
     chosen, loose = {}, collections.defaultdict(collections.Counter)
     for i, r in enumerate(rows):
