@@ -24,9 +24,10 @@ into `main`, live within a few minutes (users may need Ctrl+F5).
 | `manufacturers.json` / `rrp/` | Maker details and links to each year's RRP lists / the PDFs we host (`*-compiled.pdf` = put together by us) |
 | `history.html` | "Past months" – reads `history/months.json`, links `history/listings_YYYY-MM.csv` |
 | `data.json` | This month's listings (~9.6k rows, list of objects) |
-| `parks.json` / `parks_for_website.csv` | Master parks list (2,636 parks on 28 Dec 2026, after the red-park clean-up went region by region): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
+| `parks.json` / `parks_for_website.csv` | Master parks list (2,575 parks on 30 Dec 2026): name, postcode, website, telephone, county, town, region, status, chain, Latitude/Longitude (json only). Keep both in step. |
 | `history/` | Condensed monthly archive (Aug to Dec 2026 so far) + `months.json` summary |
 | `build_history.py` | `python build_history.py data.json YYYY-MM` – adds/replaces a month in `history/` |
+| `tidy_park_names.py` | `python tidy_park_names.py data.json` – gives every listing its park's name from `parks.json` (location, park, canonical_park), so each park is one entry in the park filter. Run after postcodes, before `build_places.py` and `build_history.py` |
 | `build_places.py` | `python build_places.py data.json` – sets each listing's `county`/`region` (park → postcode district → town → county in advert; same outlines as the pages). Run by `website_update.py` |
 | `build_postcodes.py`, `build_towns.py`, `build_county_map.py` | One-off builders for the map data files |
 
@@ -68,6 +69,7 @@ given to the owner as `Caravan_Watch_Complete_Nov2026.zip`, with a README). The 
    to the parks list; tell the owner what was added.
 2. Postcodes + `data.json` + archive: same steps as `website_update.py` (it can be copied in and run here
    against a checkout).
+   Between the postcodes and `build_places.py`, run `tidy_park_names.py` (not in the owner's `website_update.py` yet).
 3. Test (below), commit, and publish when the owner says "make it live".
 
 ## Rules agreed with the owner
@@ -614,6 +616,23 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   can stay up as normal (Arronbrook's does), so check the company's status at Companies House, not just its website.
 - `caravans.html?make=<make>` (or several, comma-separated) opens the listings with those makes ticked,
   as a table (one caravan per line). `caravans.html` shows a table whenever one manufacturer is picked, until the visitor chooses Grid or Map.
+
+## One name per park (30 Dec 2026)
+- Owner found Eryl Hall and Highview each showing as two parks. The park filter on `caravans.html` lists `location`, which was the advert's own
+  wording. `tidy_park_names.py` now sets it to the parks-list name: 6,343 listings renamed, filter 1,257 -> **813** entries. Parks sharing a name keep
+  the county ("Riverside Caravan Park, Denbighshire"). It matches on postcode + distinctive words, never on a shared name alone; misspellings go in its
+  `ALIASES`. Cards show the county after the park, and the search box looks at county and region (they used to be in the advert's wording).
+- parks.json: 61 duplicate rows merged (same postcode plus the same website, phone or operator; gaps filled from the removed row; the Kaims pair had
+  neighbouring postcodes), and names that had lost their "&" or carried a plot number fixed. 2,636 -> **2,575**. Listings found the right county as a
+  result (12 at Golden Sands Rhyl were in Devon).
+- The 2026-12 archive was rebuilt from the tidied data; its park count fell (962 -> 799) because each park is counted once. Older months not changed.
+- **Lyons prices:** Lyons' page description can hold "available from £200000" while the page shows POA. Four Eryl Hall homes set to P.O.A. The Lyons
+  reader on the owner's stick still needs fixing: use the price shown on the page, never the page description.
+- **Owner's rule:** parks with two different websites are different parks. Two sites for one park (an old address, or a group's second website, with the
+  same phone or operator) don't count: Par Sands, Rye Harbour, Waterside (Paignton), Wood Farm, Praa Sands, Seven Lakes, Spring Willows, Heathergate.
+- Decided with the owner: "Lakeside Holiday Park" PO20 1QH = Chichester Lakeside (the row had the contact details of Thornley's Lakeside in Winsford,
+  CW7 4EF, which is separate); White Horse = Holme-Next-The-Sea (The White Horse). Coastview Shaldon = Coast View Holiday Park. Silver Sands (IV31 6SP)
+  and Lossiemouth Holiday Park (IV31 6NW) are two parks; adverts give Lossiemouth its neighbour's postcode (`WRONG_POSTCODES` puts it right).
 
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have

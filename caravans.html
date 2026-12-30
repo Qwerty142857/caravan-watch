@@ -1403,6 +1403,14 @@
     ));
   }
 
+  // "Eryl Hall Holiday Park, Denbighshire" - the park's name, plus its county
+  // unless the name already says it.
+  function placeLabel(d) {
+    const place = String(d.location || '');
+    const county = String(d.county || '');
+    return county && !place.toLowerCase().includes(county.toLowerCase()) ? (place ? place + ', ' : '') + county : place;
+  }
+
   function formatDate(iso) {
     if (!iso) return 'unknown date';
     const d = new Date(iso + 'T00:00:00');
@@ -1637,7 +1645,7 @@
   function applyFilters(data) {
     return data.filter(d => {
       if (state.search) {
-        const hay = `${d.name} ${d.make} ${d.model} ${d.make_canon} ${d.model_canon} ${d.location}`.toLowerCase();
+        const hay = `${d.name} ${d.make} ${d.model} ${d.make_canon} ${d.model_canon} ${d.location} ${d.county || ''} ${d.region || ''}`.toLowerCase();
         if (!hay.includes(state.search.toLowerCase())) return false;
       }
       if (state.filters.location.size && !state.filters.location.has(d.location)) return false;
@@ -1699,7 +1707,7 @@
           <div class="price-tag">${escapeHTML(d.price_display)}</div>
         </div>
         <ul class="card-meta">
-          <li>${ICONS.pin} ${escapeHTML(d.location)}</li>
+          <li>${ICONS.pin} ${escapeHTML(placeLabel(d))}</li>
           ${yearLi}
           <li>${ICONS.ruler} ${dims}</li>
           <li>${ICONS.bed} ${beds}</li>
