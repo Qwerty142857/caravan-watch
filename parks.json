@@ -52,7 +52,7 @@
     "region": "South Wales",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": "Vale Holiday Parks",
+    "chain": "Allens Caravans",
     "Latitude": 52.435859,
     "Longitude": -4.067338
   },
@@ -147,7 +147,7 @@
     "region": "North East",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": null,
+    "chain": "Meridian Parks",
     "Latitude": 54.846576,
     "Longitude": -1.880939
   },
@@ -337,7 +337,7 @@
     "region": "General East",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": null,
+    "chain": "Lovat Parks",
     "Latitude": 52.511841,
     "Longitude": 1.74957
   },
@@ -394,7 +394,7 @@
     "region": "Scotland",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": null,
+    "chain": "Verdant Leisure",
     "Latitude": 56.675135,
     "Longitude": -3.462932
   },
@@ -679,7 +679,7 @@
     "region": "Central England",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": null,
+    "chain": "Meadow Bay",
     "Latitude": 52.245734,
     "Longitude": -0.815667
   },
@@ -1902,7 +1902,7 @@
   {
     "park_name": "Cockburnspath Holiday Park",
     "postcode": "TD13 5YH",
-    "website": "https://www.verdantleisure.co.uk",
+    "website": "https://meridianparks.co.uk",
     "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/scotland/cockburnspath-park",
     "telephone": "01368 830 433",
     "no_pitches": null,
@@ -1914,7 +1914,7 @@
     "region": "Scotland",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": "Verdant Leisure",
+    "chain": "Meridian Parks",
     "Latitude": 55.922916,
     "Longitude": -2.367013
   },
@@ -3080,7 +3080,7 @@
   {
     "park_name": "Golden Sands Holiday Park Rhyl",
     "postcode": "LL18 5NA",
-    "website": "https://www.parkholidays.com",
+    "website": "https://www.awayresorts.co.uk/parks/north-wales/golden-sands/",
     "staticcaravanparks_url": null,
     "telephone": null,
     "no_pitches": null,
@@ -3092,7 +3092,7 @@
     "region": "North Wales",
     "region_fallback_used": "yes",
     "status": "listings",
-    "chain": "Park Holidays",
+    "chain": "Away Resorts",
     "Latitude": 53.308091,
     "Longitude": -3.531703
   },
@@ -4201,7 +4201,7 @@
   {
     "park_name": "Lakesway Holiday Home And Lodge Park",
     "postcode": "LA8 8EQ",
-    "website": "https://leisureresorts.co.uk",
+    "website": "https://www.pure-leisure.co.uk",
     "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/cumbria/lakesway-holiday-home-lodge-park",
     "telephone": null,
     "no_pitches": null,
@@ -4213,7 +4213,7 @@
     "region": "North West",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": "Leisure Resorts",
+    "chain": "Pure Leisure",
     "Latitude": 54.255025,
     "Longitude": -2.796411
   },
@@ -4410,7 +4410,7 @@
   {
     "park_name": "Littondale (North Yorkshire)",
     "postcode": "BD23 5PX",
-    "website": "https://www.parkleisure.co.uk/littondale",
+    "website": "https://greenwoodparks.net",
     "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/yorkshire/littondale-country-and-leisure-park",
     "telephone": "01756 770226",
     "no_pitches": null,
@@ -4422,7 +4422,7 @@
     "region": "Yorkshire and Humber",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": "Park Leisure",
+    "chain": "Green Wood Parks",
     "Latitude": 54.129421,
     "Longitude": -2.079129
   },
@@ -5436,7 +5436,7 @@
   {
     "park_name": "Newperran Holiday Park",
     "postcode": "TR8 5QJ",
-    "website": "https://www.valeholidayparks.com",
+    "website": "https://www.awayresorts.co.uk",
     "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/cornwall/newperran-holiday-park",
     "telephone": "01872 572 407",
     "no_pitches": null,
@@ -5448,14 +5448,14 @@
     "region": "South West",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": "Vale Holiday Parks",
+    "chain": "Away Resorts",
     "Latitude": 50.350605,
     "Longitude": -5.101362
   },
   {
     "park_name": "Newquay Bay Resort",
     "postcode": "TR8 4AS",
-    "website": "https://www.parkdeanresorts.co.uk",
+    "website": "https://www.awayresorts.co.uk",
     "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/cornwall/newquay-view-resort",
     "telephone": null,
     "no_pitches": null,
@@ -5467,7 +5467,7 @@
     "region": "South West",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": "Parkdean",
+    "chain": "Away Resorts",
     "Latitude": 50.430362,
     "Longitude": -5.045496
   },
@@ -5600,7 +5600,7 @@
     "region": "Yorkshire and Humber",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": null,
+    "chain": "Green Wood Parks",
     "Latitude": 54.458232,
     "Longitude": -0.554512
   },
@@ -5683,7 +5683,7 @@
   {
     "park_name": "Oaklands Holiday Park",
     "postcode": "CO16 8HW",
-    "website": "https://www.oaklands-park.co.uk",
+    "website": "https://www.parkholidays.com",
     "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/cornwall/oaklands-park",
     "telephone": "01503262640",
     "no_pitches": null,
@@ -5695,7 +5695,7 @@
     "region": "General East",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": "Oaklands Park",
+    "chain": "Park Holidays",
     "Latitude": 51.814002,
     "Longitude": 1.075564
   },
@@ -5752,7 +5752,7 @@
     "region": "South Wales",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": "Thornley Leisure",
+    "chain": "Vale Holiday Parks",
     "Latitude": 52.200005,
     "Longitude": -4.363621
   },
@@ -6645,7 +6645,7 @@
     "region": "North East",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": null,
+    "chain": "Meridian Parks",
     "Latitude": 54.53513,
     "Longitude": -1.915998
   },
@@ -7260,7 +7260,7 @@
   {
     "park_name": "Seaview Holiday Park Sennen",
     "postcode": "TR19 7AD",
-    "website": "https://www.parkholidays.com",
+    "website": "https://wyldecrestholidayparks.co.uk",
     "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/cornwall/seaview-holiday-park",
     "telephone": "01736 871 266",
     "no_pitches": null,
@@ -7272,7 +7272,7 @@
     "region": "South West",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": "Park Holidays",
+    "chain": "Wyldecrest Holiday Parks",
     "Latitude": 50.071421,
     "Longitude": -5.694712
   },
@@ -7633,7 +7633,7 @@
     "region": "North West",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": null,
+    "chain": "UK Leisure Parks",
     "Latitude": 53.936319,
     "Longitude": -2.780436
   },
@@ -7918,7 +7918,7 @@
     "region": "General East",
     "region_fallback_used": "yes",
     "status": "listings",
-    "chain": null,
+    "chain": "Wyldecrest Holiday Parks",
     "Latitude": 51.714723,
     "Longitude": 0.827557
   },
@@ -9920,7 +9920,7 @@
   {
     "park_name": "Woodside Coastal Retreat",
     "postcode": "PO33 4JT",
-    "website": "https://www.woodside-caravanpark.com",
+    "website": "https://darwinescapes.co.uk",
     "staticcaravanparks_url": "https://www.staticcaravanparks.co.uk/parks/cumbria/woodside-caravan-park",
     "telephone": "017684 83253",
     "no_pitches": null,
@@ -9932,7 +9932,7 @@
     "region": "South East",
     "region_fallback_used": "no",
     "status": "listings",
-    "chain": "Woodside Caravan Park",
+    "chain": "Darwin Escapes",
     "Latitude": 50.740952,
     "Longitude": -1.229076
   },
@@ -26690,7 +26690,7 @@
     "region": "Central England",
     "region_fallback_used": "no",
     "status": "listings not scraped",
-    "chain": null,
+    "chain": "Arden Parks",
     "Latitude": 52.228498,
     "Longitude": -2.622042
   },
@@ -28825,7 +28825,7 @@
   {
     "park_name": "Fir Tree Holiday Park",
     "postcode": "YO16 6YG",
-    "website": "https://www.parklink.uk",
+    "website": "https://flowerofmay.com",
     "staticcaravanparks_url": null,
     "telephone": null,
     "no_pitches": null,
@@ -28837,14 +28837,14 @@
     "region": null,
     "region_fallback_used": null,
     "status": "listings",
-    "chain": null,
+    "chain": "Flower of May",
     "Latitude": 54.114013,
     "Longitude": -0.176173
   },
   {
     "park_name": "The Lighthouse Holiday Park",
     "postcode": "YO15 1AJ",
-    "website": null,
+    "website": "https://flowerofmay.com",
     "staticcaravanparks_url": null,
     "telephone": null,
     "no_pitches": null,
@@ -28856,14 +28856,14 @@
     "region": null,
     "region_fallback_used": null,
     "status": "listings",
-    "chain": null,
+    "chain": "Flower of May",
     "Latitude": 54.117595,
     "Longitude": -0.094064
   },
   {
     "park_name": "Cleethorpes Beach",
     "postcode": "DN35 0PW",
-    "website": null,
+    "website": "https://www.haven.com/parks/lincolnshire/cleethorpes-beach",
     "staticcaravanparks_url": null,
     "telephone": null,
     "no_pitches": null,
@@ -28875,7 +28875,7 @@
     "region": null,
     "region_fallback_used": null,
     "status": "listings",
-    "chain": null,
+    "chain": "Haven",
     "Latitude": 53.534548,
     "Longitude": 0.004268
   },
@@ -29357,7 +29357,7 @@
   {
     "park_name": "Flower Of May Holiday Park",
     "postcode": "YO11 3NU",
-    "website": "https://www.parklink.uk",
+    "website": "https://flowerofmay.com",
     "staticcaravanparks_url": null,
     "telephone": null,
     "no_pitches": null,
@@ -29369,7 +29369,7 @@
     "region": null,
     "region_fallback_used": null,
     "status": "listings",
-    "chain": null,
+    "chain": "Flower of May",
     "Latitude": 54.234417,
     "Longitude": -0.339099
   },
@@ -29509,7 +29509,7 @@
   {
     "park_name": "Poulton Plaiz Leisure Park",
     "postcode": "FY6 8AR",
-    "website": null,
+    "website": "https://ukleisureparks.co.uk/",
     "staticcaravanparks_url": null,
     "telephone": "01253 888930",
     "no_pitches": null,
@@ -29521,7 +29521,7 @@
     "region": "North West",
     "region_fallback_used": null,
     "status": "listings",
-    "chain": null,
+    "chain": "UK Leisure Parks",
     "Latitude": 53.841516,
     "Longitude": -3.000547
   },
@@ -29604,7 +29604,7 @@
   {
     "park_name": "Loch Ness Highland Lodges",
     "postcode": "IV63 7YE",
-    "website": "https://www.parklink.uk",
+    "website": "https://www.pure-leisure.co.uk",
     "staticcaravanparks_url": null,
     "telephone": null,
     "no_pitches": null,
@@ -29616,7 +29616,7 @@
     "region": null,
     "region_fallback_used": null,
     "status": "listings",
-    "chain": null,
+    "chain": "Pure Leisure",
     "Latitude": 57.199333,
     "Longitude": -4.608796
   },
@@ -33632,7 +33632,7 @@
   {
     "park_name": "Docker Holiday Park",
     "postcode": "LA6 1AR",
-    "website": "https://www.pitchup.com/campsites/England/North_West/Cumbria/Kirkby_Lonsdale/docker_park_holiday_homes",
+    "website": "https://www.pure-leisure.co.uk",
     "staticcaravanparks_url": null,
     "telephone": null,
     "no_pitches": null,
@@ -33644,7 +33644,7 @@
     "region": "North West",
     "region_fallback_used": "no",
     "status": "listings not scraped",
-    "chain": null,
+    "chain": "Pure Leisure",
     "Latitude": 54.151231,
     "Longitude": -2.65435
   },
@@ -33784,7 +33784,7 @@
   {
     "park_name": "Glenfield Leisure Park",
     "postcode": "PR3 6HE",
-    "website": null,
+    "website": "https://ukleisureparks.co.uk/",
     "staticcaravanparks_url": null,
     "telephone": "07871 650151",
     "no_pitches": null,
@@ -33796,7 +33796,7 @@
     "region": "North West",
     "region_fallback_used": null,
     "status": "listings",
-    "chain": null,
+    "chain": "UK Leisure Parks",
     "Latitude": 53.92678,
     "Longitude": -2.912232
   },
@@ -33860,7 +33860,7 @@
   {
     "park_name": "Waters Edge Country Park (formerly Kneps Farm)",
     "postcode": "FY5 5LR",
-    "website": null,
+    "website": "https://ukleisureparks.co.uk/",
     "staticcaravanparks_url": null,
     "telephone": "01253 823632",
     "no_pitches": null,
@@ -33872,7 +33872,7 @@
     "region": "North West",
     "region_fallback_used": "yes",
     "status": "no website found",
-    "chain": null,
+    "chain": "UK Leisure Parks",
     "Latitude": 53.878981,
     "Longitude": -2.985089
   },
@@ -33974,7 +33974,7 @@
   {
     "park_name": "Moor Lane Leisure Park",
     "postcode": "PR8 3NZ",
-    "website": null,
+    "website": "https://ukleisureparks.co.uk/",
     "staticcaravanparks_url": null,
     "telephone": "01704 573259",
     "no_pitches": null,
@@ -33986,7 +33986,7 @@
     "region": "North West",
     "region_fallback_used": "no",
     "status": "no website found",
-    "chain": null,
+    "chain": "UK Leisure Parks",
     "Latitude": 53.586049,
     "Longitude": -3.035171
   },
@@ -34031,7 +34031,7 @@
   {
     "park_name": "Oaklands Caravan Park",
     "postcode": "PR4 1AH",
-    "website": null,
+    "website": "https://ukleisureparks.co.uk/",
     "staticcaravanparks_url": null,
     "telephone": "01772 634459",
     "no_pitches": null,
@@ -34043,7 +34043,7 @@
     "region": "North West",
     "region_fallback_used": "no",
     "status": "no website found",
-    "chain": null,
+    "chain": "UK Leisure Parks",
     "Latitude": 53.748892,
     "Longitude": -2.898397
   },
@@ -34468,7 +34468,7 @@
   {
     "park_name": "Wharf Cottage Holiday Caravan Park",
     "postcode": "PR3 1AA",
-    "website": null,
+    "website": "https://ukleisureparks.co.uk/",
     "staticcaravanparks_url": null,
     "telephone": "01995 603271",
     "no_pitches": null,
@@ -34480,7 +34480,7 @@
     "region": "North West",
     "region_fallback_used": "no",
     "status": "no website found",
-    "chain": null,
+    "chain": "UK Leisure Parks",
     "Latitude": 53.936319,
     "Longitude": -2.780436
   },
