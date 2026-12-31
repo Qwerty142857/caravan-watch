@@ -639,6 +639,16 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   CW7 4EF, which is separate); White Horse = Holme-Next-The-Sea (The White Horse). Coastview Shaldon = Coast View Holiday Park. Silver Sands (IV31 6SP)
   and Lossiemouth Holiday Park (IV31 6NW) are two parks; adverts give Lossiemouth its neighbour's postcode (`WRONG_POSTCODES` puts it right).
 
+## Parks under the wrong chain (31 Dec 2026)
+- Cause: the original 643-park list named owners as they were years ago, and nothing re-checked them when parks were sold. Lakesway was sold by Leisure
+  Resorts to Pure Leisure in February 2023. Found by comparing each operator's own website listings with the chain on our parks list; repeat after each run.
+- Chain corrected on 11 parks (Lakesway, Littondale, Golden Sands Rhyl, Newquay Bay, Newperran, Aber Bay, Cockburnspath, Seaview Sennen, Woodside Coastal
+  Retreat, Ocean Heights, Oaklands St Osyth) and filled in on 21 that had none although a listed chain sells there from its own website.
+- Same-name mix-ups: Away Resorts' "Golden Sands" is Rhyl LL18 5NA (not Dawlish) and Verdant's "Kingfisher" is DL13 2SJ (not Scotton HG5 9JB); 18 listings
+  moved. The scraper will repeat both next month: put them right after the run.
+- Not confirmed: Springfield/Woodleigh (Meadows Retreat), Snettisham Holiday Park (Coastfields), Mouswald (Border Caravans), Pentre Mawr (Lloyds), Thornley's 3
+  adverts at Ocean Heights. McCarthy, SF Parks and Sunnyvale Holiday Parks have no chain on the parks list.
+
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
   no-year "new" listings) – owner to decide.
