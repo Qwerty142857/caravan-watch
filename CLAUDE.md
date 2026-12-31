@@ -649,6 +649,11 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
 - Not confirmed: Springfield/Woodleigh (Meadows Retreat), Snettisham Holiday Park (Coastfields), Mouswald (Border Caravans), Pentre Mawr (Lloyds), Thornley's 3
   adverts at Ocean Heights. McCarthy, SF Parks and Sunnyvale Holiday Parks have no chain on the parks list.
 
+## New Horizon is its own model (31 Dec 2026)
+- The model tidy-up drops the word "New", so ABI New Horizons were shown as "Horizon" (a different, older model). Owner: show "New Horizon" as its own model.
+  Put right in `data.json` and the 2026-12 archive from the advert's name; the scraper's clean-up still does it, so check after each run (or fix
+  `make_model_cleanup.py`). Seasons MK2 stays under "Seasons" (owner: a MK2 is just a later version of the same model).
+
 ## Open items (as of 1 Nov 2026)
 - Apply the "new = current year" rule to all sites? (Holgates, St David's, Larkham, Wood Leisure have
   no-year "new" listings) – owner to decide.
