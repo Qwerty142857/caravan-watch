@@ -606,10 +606,10 @@ ABI,Ambleside Premier,,40ft x 14ft,2,2027,,83995,Berwick Holiday Park,Berwick Ho
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Berwick Holiday Park,Berwick Holiday Park,TD15 1NE,,Haven,,New,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Berwick Holiday Park,Berwick Holiday Park,TD15 1NE,,Haven,,Pre-order,Static Caravan
 ABI,Coworth,,28ft x 10ft,2,2020,,22495,Berwick Holiday Park,Berwick Holiday Park,TD15 1NE,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Berwick Holiday Park,Berwick Holiday Park,TD15 1NE,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Berwick Holiday Park,Berwick Holiday Park,TD15 1NE,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Berwick Holiday Park,Berwick Holiday Park,TD15 1NE,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Berwick Holiday Park,Berwick Holiday Park,TD15 1NE,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Berwick Holiday Park,Berwick Holiday Park,TD15 1NE,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Berwick Holiday Park,Berwick Holiday Park,TD15 1NE,,Haven,,Pre-order,Static Caravan
 ABI,Sailmaker Alum,,42ft x 14ft,3,2022,,52995,Berwick Holiday Park,Berwick Holiday Park,TD15 1NE,,Haven,,Used,Static Caravan
 ABI,Sandcastle,,36ft x 12ft,2,2019,,22495,Berwick Holiday Park,Berwick Holiday Park,TD15 1NE,,Haven,,Used,Static Caravan
 ABI,Sandcastle,,36ft x 12ft,3,2019,,22495,Berwick Holiday Park,Berwick Holiday Park,TD15 1NE,,Haven,,Used,Static Caravan
@@ -774,14 +774,14 @@ ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Blue Dolphin Holiday Park,Blue 
 ABI,Coworth,,28ft x 10ft,2,2021,,18995,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
 ABI,Coworth,,36ft x 12ft,3,2021,,20495,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
 ABI,Coworth,,36ft x 12ft,3,2020,,23995,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2018,,14686,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,15495,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2018,,14686,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,15495,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Pre-order,Static Caravan
 ABI,Summerhouse,,36ft x 12ft,2,2020,,22995,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
 ABI,Trieste,,36ft x 12ft,3,2017,,19495,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
 ABI,Trieste,,36ft x 12ft,3,2017,,19525,Blue Dolphin Holiday Park,Blue Dolphin Holiday Park,YO14 9PU,,Haven,,Used,Static Caravan
@@ -934,11 +934,11 @@ Swift,Bordeaux,,42ft x 14ft,,,,65000,Broadbeck Holiday Park,Broadbeck Holiday Pa
 Swift,Vendee,,42ft x 14ft,,,,79000,Broadbeck Holiday Park,Broadbeck Holiday Park,YO7 4AL,,Broadbeck Holiday Park,,,Lodge
 ABI,Arizona Premier,ABI Arizona Premier 2024,36ft x 12ft,3,2024,,54995,Broadland Sands,Broadland Sands,NR32 5LQ,,Park Holidays,,New,Static Caravan
 ABI,Beverley,ABI Beverley 2027,39ft x 13ft,2,2027,,97995,Broadland Sands,Broadland Sands,NR32 5LQ,,Park Holidays,,New,Static Caravan
-ABI,Horizon,ABI New Horizon 2010,36ft x 12ft,2,2010,,23995,Broadland Sands,Broadland Sands,NR32 5LQ,,Park Holidays,,Pre-Owned,Static Caravan
 ABI,Keswick,ABI Keswick 2025,36ft x 12ft,2,2025,,59995,Broadland Sands,Broadland Sands,NR32 5LQ,,Park Holidays,,New,Static Caravan
 ABI,Kielder,ABI Kielder 2027,40ft x 20ft,3,2027,,179995,Broadland Sands,Broadland Sands,NR32 5LQ,,Park Holidays,Y,New,Lodge
 ABI,Kingston,ABI Kingston 2025,40ft x 14ft,2,2025,,94995,Broadland Sands,Broadland Sands,NR32 5LQ,,Park Holidays,,New,Static Caravan
 ABI,Langdale,ABI Langdale 2025,40ft x 13ft,2,2025,,89995,Broadland Sands,Broadland Sands,NR32 5LQ,,Park Holidays,,New,Static Caravan
+ABI,New Horizon,ABI New Horizon 2010,36ft x 12ft,2,2010,,23995,Broadland Sands,Broadland Sands,NR32 5LQ,,Park Holidays,,Pre-Owned,Static Caravan
 ABI,Superior,ABI Superior 2011,38ft x 12ft,2,2011,,27995,Broadland Sands,Broadland Sands,NR32 5LQ,,Park Holidays,,Pre-Owned,Static Caravan
 ABI,Superior,ABI Superior 2026,40ft x 20ft,2,2026,,149995,Broadland Sands,Broadland Sands,NR32 5LQ,,Park Holidays,Y,New,Static Caravan
 ABI,Ticehurst,ABI Ticehurst 2025,40ft x 13ft,3,2025,,84995,Broadland Sands,Broadland Sands,NR32 5LQ,,Park Holidays,,Pre-Owned,Static Caravan
@@ -1098,9 +1098,9 @@ Swift,Loire,Swift Loire - 2026,28ft x 10ft,2,2026,,54999,Bude Holiday Resort,Bud
 Swift,Morlaix,Swift Morlaix - 2026,38ft x 12ft,2,2026,,72499,Bude Holiday Resort,Bude Holiday Resort,EX23 9EE,,Away Resorts,,,
 Willerby,Rio Premier,,35ft x 12ft,2,2017,,34995,Bude Holiday Resort,Bude Holiday Resort,EX23 9EE,,Harvey Longsons,,,
 Willerby,Vacation,Willerby Vacation - 2015,35ft x 12ft,3,2015,,39999,Bude Holiday Resort,Bude Holiday Resort,EX23 9EE,,Away Resorts,,,
-ABI,Horizon,ABI New Horizon 2018,36ft x 12ft,3,2018,,39995,Burghead Holiday Park,Burghead Holiday Park,IV30 5RP,,Park Holidays,,Pre-Owned,Static Caravan
 ABI,Hudson Summer Breeze,,36ft x 12ft,3,2017,,36995,Burghead Holiday Park,Burghead Holiday Park,IV30 5RP,,Harvey Longsons,,,
 ABI,Ingleton,,40ft x 13ft,2,2025,,102995,Burghead Holiday Park,Burghead Holiday Park,IV30 5RP,,Harvey Longsons,,,
+ABI,New Horizon,ABI New Horizon 2018,36ft x 12ft,3,2018,,39995,Burghead Holiday Park,Burghead Holiday Park,IV30 5RP,,Park Holidays,,Pre-Owned,Static Caravan
 Atlas,Moonstone,,36ft x 12ft,2,2014,,29995,Burghead Holiday Park,Burghead Holiday Park,IV30 5RP,,Harvey Longsons,,,
 Delta,Hailsham,Delta Hailsham Static Caravan - 2 Bedroom,35ft x 12ft,2,2023,,42995,Burghead Holiday Park,Burghead Holiday Park,IV30 5RP,,Parklink,,For Sale,
 Stellar,Daybreak,Stellar Daybreak 2012,35ft x 12ft,2,2012,,24995,Burghead Holiday Park,Burghead Holiday Park,IV30 5RP,,Park Holidays,,Pre-Owned,Static Caravan
@@ -1116,18 +1116,18 @@ ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Burnham On Sea Holiday Park,Bur
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Pre-order,Static Caravan
 ABI,Coworth,,36ft x 12ft,3,2020,,28686,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2018,,18686,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,20186,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,20186,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,23186,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,23495,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,29686,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,29686,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,29995,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,32995,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,20186,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,20186,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,23186,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,23495,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,29686,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,29686,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,29995,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,32995,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Pre-order,Static Caravan
 ABI,Sailmaker Alum,,40ft x 14ft,2,2022,,51995,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
 ABI,Sandcastle,,36ft x 12ft,3,2018,,20840,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
 ABI,Sandcastle,,36ft x 12ft,3,2019,,22340,Burnham On Sea Holiday Park,Burnham On Sea Holiday Park,TA8 1LA,,Haven,,Used,Static Caravan
@@ -1198,15 +1198,15 @@ Atlas,Ruby,Atlas Ruby 2 bed with Large Wrap around decking,,2,,,26950,Butterflow
 ABI,Ambleside Premier,,40ft x 14ft,2,2026,,87995,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,New,Static Caravan
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,88995,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,89995,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Pre-order,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2018,,18686,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2018,,18995,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,20031,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,20495,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,23495,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,71995,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,72995,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2018,,18686,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2018,,18995,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,20031,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,20495,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,23495,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Pre-order,Static Caravan
 Swift,Bordeaux,,38ft x 12ft,3,2025,,54995,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Used,Static Caravan
 Swift,Bordeaux,,38ft x 12ft,2,2026,,56995,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Pre-order,Static Caravan
 Swift,Bordeaux,,38ft x 12ft,3,2026,,57995,Caister Holiday Park,Caister Holiday Park,NR30 5NQ,,Haven,,Pre-order,Static Caravan
@@ -1227,9 +1227,9 @@ Willerby,Malton,Willerby Malton 2023,37ft x 12ft,3,2023,,59995,Cakes and Ale Hol
 Willerby,Seasons,Willerby Seasons 2019,35ft x 12ft,2,2019,,39995,Cakes and Ale Holiday Park,Cakes and Ale Holiday Park,IP16 4TE,"Cakes and Ale Holiday Park, Suffolk",Harrison Holidays,,,
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,83995,Cala Gran Holiday Home Park,Cala Gran Holiday Home Park,FY7 8JY,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Cala Gran Holiday Home Park,Cala Gran Holiday Home Park,FY7 8JY,,Haven,,Pre-order,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Cala Gran Holiday Home Park,Cala Gran Holiday Home Park,FY7 8JY,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Cala Gran Holiday Home Park,Cala Gran Holiday Home Park,FY7 8JY,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Cala Gran Holiday Home Park,Cala Gran Holiday Home Park,FY7 8JY,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Cala Gran Holiday Home Park,Cala Gran Holiday Home Park,FY7 8JY,,Haven,,Pre-order,Static Caravan
 ABI,Sandcastle,,36ft x 12ft,3,2018,,20995,Cala Gran Holiday Home Park,Cala Gran Holiday Home Park,FY7 8JY,,Haven,,Used,Static Caravan
 Atlas,Coral,,36ft x 10ft,3,2017,,20495,Cala Gran Holiday Home Park,Cala Gran Holiday Home Park,FY7 8JY,,Haven,,Used,Static Caravan
 Atlas,Festival,,35ft x 12ft,2,2022,,30995,Cala Gran Holiday Home Park,Cala Gran Holiday Home Park,FY7 8JY,,Haven,,Used,Static Caravan
@@ -1291,8 +1291,8 @@ Willerby,Buxton,NEW Willerby Buxton,40ft x 12ft,2,,,82500,Callander Woods,Callan
 ABI,Brisbane,"ABI, Brisbane",38ft x 12ft,3,2010,,23995,Camber Sands Holiday Park,Camber Sands Holiday Park,TN31 7RT,,My Holiday Caravan - Camber Sands Holiday Park,,,
 ABI,Brisbane,"ABI, Brisbane",38ft x 12ft,3,2010,,25495,Camber Sands Holiday Park,Camber Sands Holiday Park,TN31 7RT,,My Holiday Caravan - Camber Sands Holiday Park,,,
 ABI,Horizon,"ABI, Horizon",36ft x 12ft,3,2010,,6000,Camber Sands Holiday Park,Camber Sands Holiday Park,TN31 7RT,,My Holiday Caravan - Camber Sands Holiday Park,,,
-ABI,Horizon,"ABI, New Horizon",36ft x 12ft,3,2021,,34995,Camber Sands Holiday Park,Camber Sands Holiday Park,TN31 7RT,,My Holiday Caravan - Camber Sands Holiday Park,,,
 ABI,Kentmere,"ABI, Kentmere",40ft x 12ft,2,2011,,27995,Camber Sands Holiday Park,Camber Sands Holiday Park,TN31 7RT,,My Holiday Caravan - Camber Sands Holiday Park,,,
+ABI,New Horizon,"ABI, New Horizon",36ft x 12ft,3,2021,,34995,Camber Sands Holiday Park,Camber Sands Holiday Park,TN31 7RT,,My Holiday Caravan - Camber Sands Holiday Park,,,
 ABI,Prestige,"ABI, Prestige",36ft x 12ft,2,2010,,25495,Camber Sands Holiday Park,Camber Sands Holiday Park,TN31 7RT,,My Holiday Caravan - Camber Sands Holiday Park,,,
 ABI,Prestige,"ABI, Prestige",38ft x 12ft,2,2012,,29995,Camber Sands Holiday Park,Camber Sands Holiday Park,TN31 7RT,,My Holiday Caravan - Camber Sands Holiday Park,,,
 ABI,Sensation,"ABI, Sensation",36ft x 12ft,3,2011,,26995,Camber Sands Holiday Park,Camber Sands Holiday Park,TN31 7RT,,My Holiday Caravan - Camber Sands Holiday Park,,,
@@ -1340,9 +1340,9 @@ Delta,Ocean Lodge,Delta Ocean Lodge Static Caravan - 2 Bedroom,37ft x 12ft,2,201
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,83995,Cardigan View Holiday Park,Cardigan View Holiday Park,LL49 9YA,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Cardigan View Holiday Park,Cardigan View Holiday Park,LL49 9YA,,Haven,,Pre-order,Static Caravan
 ABI,Coworth,,28ft x 10ft,2,2021,,18995,Cardigan View Holiday Park,Cardigan View Holiday Park,LL49 9YA,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Cardigan View Holiday Park,Cardigan View Holiday Park,LL49 9YA,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Cardigan View Holiday Park,Cardigan View Holiday Park,LL49 9YA,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Cardigan View Holiday Park,Cardigan View Holiday Park,LL49 9YA,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Cardigan View Holiday Park,Cardigan View Holiday Park,LL49 9YA,,Haven,,Pre-order,Static Caravan
 Swift,Bordeaux,,38ft x 12ft,2,2026,,51995,Cardigan View Holiday Park,Cardigan View Holiday Park,LL49 9YA,,Haven,,Pre-order,Static Caravan
 Swift,Bordeaux,,38ft x 12ft,3,2026,,52995,Cardigan View Holiday Park,Cardigan View Holiday Park,LL49 9YA,,Haven,,Pre-order,Static Caravan
 Swift,Loire,,35ft x 12ft,3,2026,,37995,Cardigan View Holiday Park,Cardigan View Holiday Park,LL49 9YA,,Haven,,New,Static Caravan
@@ -1628,15 +1628,15 @@ ABI,Beaumont MK2,,42ft x 14ft,2,2018,,61531,Church Farm Holiday Village,Church F
 ABI,Coworth,,28ft x 12ft,2,2021,,18995,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2016,,14995,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2016,,14995,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,15495,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2020,,16840,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,61995,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2026,,62995,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,New,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,62995,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Pre-order,Static Caravan
 ABI,Marina,,28ft x 10ft,2,2020,,17495,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,15495,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2020,,16840,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Pre-order,Static Caravan
 ABI,Sandcastle,,36ft x 12ft,3,2018,,15840,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Used,Static Caravan
 ABI,Sandcastle,,36ft x 12ft,3,2019,,17495,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Used,Static Caravan
 ABI,Summerhouse,,36ft x 12ft,3,2018,,20995,Church Farm Holiday Village,Church Farm Holiday Village,PO21 4NR,,Haven,,Used,Static Caravan
@@ -1769,12 +1769,12 @@ ABI,Ambleside Premier,,41ft x 14ft,3,2025,,71995,Cleethorpes Beach,Cleethorpes B
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,78995,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,79995,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Pre-order,Static Caravan
 ABI,Coworth,,28ft x 10ft,2,2020,,17340,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,15495,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,61995,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,62995,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,15495,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Pre-order,Static Caravan
 ABI,Oakley,,36ft x 10ft,3,2016,,14995,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Used,Static Caravan
 ABI,Trieste,,36ft x 12ft,2,2020,,22995,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Used,Static Caravan
 ABI,Wimbledon,,38ft x 12ft,2,2023,,39995,Cleethorpes Beach,Cleethorpes Beach,DN35 0PW,,Haven,,Used,Static Caravan
@@ -1970,18 +1970,18 @@ ABI,Ambleside Premier,,40ft x 14ft,2,2027,,78995,Combe Haven Holiday Park,Combe 
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,79995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,New,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,79995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Pre-order,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2016,,14686,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18186,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,61995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,62995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18186,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Pre-order,Static Caravan
 ABI,Sailmaker Alum,,40ft x 14ft,2,2022,,46840,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
 Atlas,Cavern,,35ft x 12ft,2,2019,,17495,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
 Atlas,Cavern,,35ft x 12ft,2,2019,,17495,Combe Haven Holiday Park,Combe Haven Holiday Park,TN38 8BZ,,Haven,,Used,Static Caravan
@@ -2132,29 +2132,29 @@ ABI,Horizon,,36ft x 12ft,3,2017,,14686,Craig Tara Holiday Park,Craig Tara Holida
 ABI,Horizon,,36ft x 12ft,3,2016,,14840,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2016,,14840,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2016,,14995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2018,,14995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,15340,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,15495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2020,,16995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2019,,17495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
 ABI,Horizon,"ABI, Horizon",36ft x 12ft,3,2013,,19500,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,My Holiday Caravan - Craig Tara Holiday Park,,,
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2026,,61995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,New,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,61995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,62995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,New,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,62995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Pre-order,Static Caravan
 ABI,Malham,,40ft x 13ft,2,2018,,42495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2018,,14995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,15340,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,15495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2020,,16995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Pre-order,Static Caravan
 ABI,Wimbledon,,39ft x 12ft,3,2023,,40995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
 Atlas,Chorus,,40ft x 12ft,3,2022,,30995,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
 Atlas,Image,Atlas Image 3,41ft x 13ft,3,2016,,40495,Craig Tara Holiday Park,Craig Tara Holiday Park,KA7 4LB,,Haven,,Used,Static Caravan
@@ -2351,15 +2351,15 @@ Willerby,Mapleton,,40ft x 20ft,3,2026,,190000,Delamere Lake Sailing & Holiday Pa
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,83995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Pre-order,Static Caravan
 ABI,Beaumont,,42ft x 14ft,2,2019,,63686,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2018,,18686,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,20186,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2022,,24995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,29995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,29995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2018,,18686,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,20186,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2022,,24995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,29995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,29995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Pre-order,Static Caravan
 ABI,Sandcastle,,36ft x 12ft,3,2023,,28495,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Used,Static Caravan
 ABI,Summerhouse,,36ft x 12ft,2,2022,,33995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Used,Static Caravan
 ABI,Summerhouse,,39ft x 12ft,3,2021,,41995,Devon Cliffs Holiday Park,Devon Cliffs Holiday Park,EX8 5BT,,Haven,,Used,Static Caravan
@@ -2454,17 +2454,17 @@ ABI,Coworth,ABI Coworth Exclusive,36ft x 12ft,3,2021,,25031,Doniford Bay Holiday
 ABI,Coworth,ABI Coworth Exclusive,36ft x 12ft,3,2022,,26686,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2015,,14686,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
 ABI,Horizon,,32ft x 10ft,2,2016,,14995,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,15495,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18186,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Pre-order,Static Caravan
 ABI,Malham,,40ft x 13ft,2,2019,,49031,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
 ABI,Malham,,40ft x 13ft,3,2019,,50495,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
 ABI,Milano,,40ft x 13ft,2,2015,,42686,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,15495,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18186,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Pre-order,Static Caravan
 ABI,St David,ABI St David Premier ES,41ft x 14ft,3,2026,,66995,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
 ABI,St. David,,37ft x 12ft,2,2022,,42995,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
 ABI,Summerhouse,,36ft x 12ft,3,2018,,20840,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,Used,Static Caravan
@@ -2516,10 +2516,10 @@ Willerby,The Pier,,35ft x 12ft,2,2020,,18995,Doniford Bay Holiday Park,Doniford 
 Willerby,Woodbridge,,40ft x 14ft,3,2027,,64995,Doniford Bay Holiday Park,Doniford Bay Holiday Park,TA23 0TJ,,Haven,,New,Static Caravan
 ABI,Alderley,ABI Alderley 2015,38ft x 12ft,3,2015,,33995,Dovercourt Caravan Park,Dovercourt Caravan Park,CO12 3TZ,,Park Holidays,,Pre-Owned,Static Caravan
 ABI,Driftwood,ABI Driftwood 2016,40ft x 14ft,3,2016,,49995,Dovercourt Caravan Park,Dovercourt Caravan Park,CO12 3TZ,,Park Holidays,,Pre-Owned,Static Caravan
-ABI,Horizon,ABI New Horizon 2017,36ft x 12ft,3,2017,,34995,Dovercourt Caravan Park,Dovercourt Caravan Park,CO12 3TZ,,Park Holidays,,Pre-Owned,Static Caravan
 ABI,Ingleton,ABI Ingleton 2025,40ft x 13ft,2,2025,,79995,Dovercourt Caravan Park,Dovercourt Caravan Park,CO12 3TZ,,Park Holidays,,New,Static Caravan
 ABI,Kingston,ABI Kingston 2025,41ft x 14ft,3,2025,,79995,Dovercourt Caravan Park,Dovercourt Caravan Park,CO12 3TZ,,Park Holidays,,New,Static Caravan
 ABI,Leyburn,ABI Leyburn 2026,41ft x 14ft,3,2026,,79995,Dovercourt Caravan Park,Dovercourt Caravan Park,CO12 3TZ,,Park Holidays,,New,Static Caravan
+ABI,New Horizon,ABI New Horizon 2017,36ft x 12ft,3,2017,,34995,Dovercourt Caravan Park,Dovercourt Caravan Park,CO12 3TZ,,Park Holidays,,Pre-Owned,Static Caravan
 ABI,New Horizon,ABI New Horizon 2017 (Static Caravan),36ft x 12ft,3,2017,,34995,Dovercourt Caravan Park,Dovercourt Caravan Park,CO12 3TZ,,Myholidayparks,,,Static Caravan
 ABI,St David,ABI St David 2018,38ft x 12ft,2,2018,,39995,Dovercourt Caravan Park,Dovercourt Caravan Park,CO12 3TZ,,Park Holidays,,Pre-Owned,Static Caravan
 ABI,Summerhouse,ABI Summerhouse 2019,36ft x 12ft,3,2019,,39995,Dovercourt Caravan Park,Dovercourt Caravan Park,CO12 3TZ,,Park Holidays,,Pre-Owned,Static Caravan
@@ -2681,12 +2681,12 @@ ABI,Ambleside Premier,,41ft x 14ft,3,2027,,79995,Far Grange Holiday Park,Far Gra
 ABI,Beaumont,,42ft x 14ft,2,2017,,55686,Far Grange Holiday Park,Far Grange Holiday Park,YO25 8SY,,Haven,,Used,Static Caravan
 ABI,Beaumont,ABI Beaumont Residential,42ft x 14ft,3,2021,,71186,Far Grange Holiday Park,Far Grange Holiday Park,YO25 8SY,,Haven,,Used,Static Caravan
 ABI,Coworth,ABI Coworth Exclusive,36ft x 12ft,3,2023,,28495,Far Grange Holiday Park,Far Grange Holiday Park,YO25 8SY,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Far Grange Holiday Park,Far Grange Holiday Park,YO25 8SY,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2027,,29995,Far Grange Holiday Park,Far Grange Holiday Park,YO25 8SY,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Far Grange Holiday Park,Far Grange Holiday Park,YO25 8SY,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,61995,Far Grange Holiday Park,Far Grange Holiday Park,YO25 8SY,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,62995,Far Grange Holiday Park,Far Grange Holiday Park,YO25 8SY,,Haven,,Pre-order,Static Caravan
 ABI,Kielder,ABI Kielder Lodge,41ft x 20ft,3,2027,,119995,Far Grange Holiday Park,Far Grange Holiday Park,YO25 8SY,,Haven,Y,New,Lodge
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Far Grange Holiday Park,Far Grange Holiday Park,YO25 8SY,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2027,,29995,Far Grange Holiday Park,Far Grange Holiday Park,YO25 8SY,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Far Grange Holiday Park,Far Grange Holiday Park,YO25 8SY,,Haven,,Pre-order,Static Caravan
 ABI,Ticehurst,,40ft x 13ft,3,2023,,53495,Far Grange Holiday Park,Far Grange Holiday Park,YO25 8SY,,Haven,,Used,Static Caravan
 Atlas,Sahara,Atlas Sahara FD,39ft x 12ft,3,2024,,33995,Far Grange Holiday Park,Far Grange Holiday Park,YO25 8SY,,Haven,,Used,Static Caravan
 Atlas,Sahara,Atlas Sahara FD,39ft x 12ft,3,2025,,37995,Far Grange Holiday Park,Far Grange Holiday Park,YO25 8SY,,Haven,,New,Static Caravan
@@ -2725,7 +2725,7 @@ ABI,Wimbledon,ABI Wimbledon 2021,39ft x 12ft,3,2021,,46500,Faskally Woods,Faskal
 Victory,Lochwood,Victory Lochwood 2022,38ft x 12ft,2,2022,,47500,Faskally Woods,Faskally Woods,PH16 5LD,,Wood Leisure Holiday Parks,,,
 Willerby,Castleton,Willerby Castleton 2022,38ft x 12ft,3,2022,,47000,Faskally Woods,Faskally Woods,PH16 5LD,,Wood Leisure Holiday Parks,,,
 ABI,Arizona Premier,ABI Arizona Premier 2022,36ft x 12ft,3,2022,,38995,Felixstowe Beach Holiday Park,Felixstowe Beach Holiday Park,IP11 2HA,,Park Holidays,,Pre-Owned,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2013,,24995,Felixstowe Beach Holiday Park,Felixstowe Beach Holiday Park,IP11 2HA,,Harvey Longsons,,,
+ABI,New Horizon,,36ft x 12ft,3,2013,,24995,Felixstowe Beach Holiday Park,Felixstowe Beach Holiday Park,IP11 2HA,,Harvey Longsons,,,
 Atlas,Hollington,Atlas Hollington 2025,35ft x 12ft,2,2025,,48995,Felixstowe Beach Holiday Park,Felixstowe Beach Holiday Park,IP11 2HA,,Park Holidays,,Ex-Demo,Static Caravan
 Delta,Sofia,Delta Sofia 2015,29ft x 12ft,2,2015,,28500,Felixstowe Beach Holiday Park,Felixstowe Beach Holiday Park,IP11 2HA,,Park Holidays,,Pre-Owned,Static Caravan
 Delta,Wadhurst,,36ft x 12ft,3,2020,,43995,Felixstowe Beach Holiday Park,Felixstowe Beach Holiday Park,IP11 2HA,,Harvey Longsons,,,
@@ -2950,9 +2950,9 @@ ABI,Ambleside Premier,"ABI, Ambleside Premier",40ft x 14ft,2,2020,,39950,Garreg 
 ABI,Ambleside Premier,,40ft x 14ft,2,2026,,82995,Garreg Wen Holiday Park,Garreg Wen Holiday Park,LL49 9YF,,Haven,,New,Static Caravan
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,83995,Garreg Wen Holiday Park,Garreg Wen Holiday Park,LL49 9YF,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Garreg Wen Holiday Park,Garreg Wen Holiday Park,LL49 9YF,,Haven,,Pre-order,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Garreg Wen Holiday Park,Garreg Wen Holiday Park,LL49 9YF,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Garreg Wen Holiday Park,Garreg Wen Holiday Park,LL49 9YF,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Garreg Wen Holiday Park,Garreg Wen Holiday Park,LL49 9YF,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Garreg Wen Holiday Park,Garreg Wen Holiday Park,LL49 9YF,,Haven,,Pre-order,Static Caravan
 Atlas,Mirage,,36ft x 12ft,3,2024,,44025,Garreg Wen Holiday Park,Garreg Wen Holiday Park,LL49 9YF,,Haven,,Used,Static Caravan
 Swift,Bordeaux,,38ft x 12ft,2,2026,,51995,Garreg Wen Holiday Park,Garreg Wen Holiday Park,LL49 9YF,,Haven,,Pre-order,Static Caravan
 Swift,Bordeaux,,38ft x 12ft,3,2026,,52995,Garreg Wen Holiday Park,Garreg Wen Holiday Park,LL49 9YF,,Haven,,Pre-order,Static Caravan
@@ -3068,7 +3068,7 @@ ABI,Beachcomber gg,,36ft x 12ft,2,2013,,28995,Golden Gate Holiday Park,Golden Ga
 ABI,Brisbane,,37ft x 12ft,2,2003,,13995,Golden Gate Holiday Park,Golden Gate Holiday Park,LL22 9HU,,North Wales Caravans,,,
 ABI,Harrogate,"ABI, Harrogate",41ft x 20ft,2,2017,,104995,Golden Gate Holiday Park,Golden Gate Holiday Park,LL22 9HU,,My Holiday Caravan - Golden Gate Holiday Park,Y,,
 ABI,Horizon,"ABI, Horizon",36ft x 12ft,3,2017,,19995,Golden Gate Holiday Park,Golden Gate Holiday Park,LL22 9HU,,My Holiday Caravan - Golden Gate Holiday Park,,,
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2020,,24995,Golden Gate Holiday Park,Golden Gate Holiday Park,LL22 9HU,,SF Parks,,,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2020,,24995,Golden Gate Holiday Park,Golden Gate Holiday Park,LL22 9HU,,SF Parks,,,Static Caravan
 ABI,Sunningdale,"ABI, Sunningdale",38ft x 12ft,3,2015,,29995,Golden Gate Holiday Park,Golden Gate Holiday Park,LL22 9HU,,My Holiday Caravan - Golden Gate Holiday Park,,,
 ABI,Tebay Platinum,"ABI Tebay Platinum 2012 static caravan at Golden Gate, Towyn",,3,2012,,15750,Golden Gate Holiday Park,Golden Gate Holiday Park,LL22 9HU,,Private Sale Caravans,,,
 ABI,Trieste,"ABI, Trieste",36ft x 12ft,3,2018,,29995,Golden Gate Holiday Park,Golden Gate Holiday Park,LL22 9HU,,My Holiday Caravan - Golden Gate Holiday Park,,,
@@ -3106,7 +3106,7 @@ Willerby,Summer,,35ft x 10ft,3,2008,,12995,Golden Gate Holiday Park,Golden Gate 
 Willerby,Summer,,35ft x 10ft,3,2010,,12995,Golden Gate Holiday Park,Golden Gate Holiday Park,LL22 9HU,,SF Parks,,,Static Caravan
 Willerby,Summer,,35ft x 10ft,3,2011,,12995,Golden Gate Holiday Park,Golden Gate Holiday Park,LL22 9HU,,SF Parks,,,Static Caravan
 ABI,Elegance,"ABI, Elegance",35ft x 12ft,2,2012,,27799,Golden Leas Holiday Park,Golden Leas Holiday Park,ME12 4JF,,My Holiday Caravan - Golden Leas Holiday Park,,,
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2018,,35500,Golden Leas Holiday Park,Golden Leas Holiday Park,ME12 4JF,,Harvey Longsons,,,
+ABI,New Horizon,,36ft x 12ft,3,2018,,35500,Golden Leas Holiday Park,Golden Leas Holiday Park,ME12 4JF,,Harvey Longsons,,,
 ABI,Trieste,,36ft x 12ft,3,2019,,26995,Golden Leas Holiday Park,Golden Leas Holiday Park,ME12 4JF,,Harvey Longsons,,,
 Atlas,Mirage,"Atlas, Mirage",36ft x 12ft,3,2024,,53395,Golden Leas Holiday Park,Golden Leas Holiday Park,ME12 4JF,,My Holiday Caravan - Golden Leas Holiday Park,,,
 Atlas,Moonstone Deluxe,,37ft x 12ft,3,2013,,31995,Golden Leas Holiday Park,Golden Leas Holiday Park,ME12 4JF,,Harvey Longsons,,,
@@ -3152,21 +3152,21 @@ ABI,Horizon,,36ft x 12ft,3,2013,,14995,Golden Sands Holiday Park,Golden Sands Ho
 ABI,Horizon,,36ft x 12ft,3,2015,,14995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2016,,14995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2017,,14995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18186,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18186,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2022,,19995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2022,,19995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18186,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18186,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2022,,19995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2022,,19995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Pre-order,Static Caravan
 ABI,Oakley,,36ft x 10ft,3,2016,,14995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
 Atlas,Cavern,,38ft x 12ft,2,2022,,35995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
 Atlas,Cavern,,38ft x 12ft,2,2022,,35995,Golden Sands Holiday Park,Golden Sands Holiday Park,LN12 1QJ,,Haven,,Used,Static Caravan
@@ -3355,12 +3355,12 @@ ABI,Ambleside Premier,,40ft x 14ft,2,2027,,83995,Greenacres Holiday Park,Greenac
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Greenacres Holiday Park,Greenacres Holiday Park,LL49 9YF,,Haven,,New,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Greenacres Holiday Park,Greenacres Holiday Park,LL49 9YF,,Haven,,Pre-order,Static Caravan
 ABI,Clarendon,,40ft x 12ft,3,2017,,42495,Greenacres Holiday Park,Greenacres Holiday Park,LL49 9YF,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Greenacres Holiday Park,Greenacres Holiday Park,LL49 9YF,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Greenacres Holiday Park,Greenacres Holiday Park,LL49 9YF,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Greenacres Holiday Park,Greenacres Holiday Park,LL49 9YF,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Greenacres Holiday Park,Greenacres Holiday Park,LL49 9YF,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Greenacres Holiday Park,Greenacres Holiday Park,LL49 9YF,,Haven,,Pre-order,Static Caravan
 ABI,Malham,,40ft x 13ft,3,2019,,50340,Greenacres Holiday Park,Greenacres Holiday Park,LL49 9YF,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Greenacres Holiday Park,Greenacres Holiday Park,LL49 9YF,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Greenacres Holiday Park,Greenacres Holiday Park,LL49 9YF,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Greenacres Holiday Park,Greenacres Holiday Park,LL49 9YF,,Haven,,Pre-order,Static Caravan
 ABI,Windermere,,40ft x 12ft,2,2019,,35304,Greenacres Holiday Park,Greenacres Holiday Park,LL49 9YF,,Haven,,Used,Static Caravan
 Carnaby,Bayview,,36ft x 12ft,3,2026,,32995,Greenacres Holiday Park,Greenacres Holiday Park,LL49 9YF,,Haven,,Used,Static Caravan
 Regal,Hemsworth,,40ft x 14ft,3,2025,,58995,Greenacres Holiday Park,Greenacres Holiday Park,LL49 9YF,,Haven,,Used,Static Caravan
@@ -3432,17 +3432,17 @@ ABI,Beaumont,,42ft x 14ft,2,2020,,65686,Hafan Y Mor Holiday Park,Hafan Y Mor Hol
 ABI,Horizon,,36ft x 12ft,3,2017,,14686,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2017,,14686,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2016,,14995,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,15031,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2026,,67995,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,New,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,15031,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Pre-order,Static Caravan
 ABI,Sailmaker Canexel,,41ft x 14ft,3,2019,,46840,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
 ABI,Sailmaker Canexel,,40ft x 14ft,2,2021,,49840,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
 ABI,Sandcastle,,36ft x 12ft,3,2019,,17031,Hafan Y Mor Holiday Park,Hafan Y Mor Holiday Park,LL53 6HX,,Haven,,Used,Static Caravan
@@ -3485,10 +3485,10 @@ ABI,Coworth,ABI Coworth Exclusive,36ft x 12ft,3,2022,,26995,Haggerston Castle Ho
 ABI,Horizon,,36ft x 12ft,3,2016,,14686,Haggerston Castle Holiday Park,Haggerston Castle Holiday Park,TD15 2PA,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2016,,14995,Haggerston Castle Holiday Park,Haggerston Castle Holiday Park,TD15 2PA,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2018,,14995,Haggerston Castle Holiday Park,Haggerston Castle Holiday Park,TD15 2PA,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Haggerston Castle Holiday Park,Haggerston Castle Holiday Park,TD15 2PA,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Haggerston Castle Holiday Park,Haggerston Castle Holiday Park,TD15 2PA,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,61995,Haggerston Castle Holiday Park,Haggerston Castle Holiday Park,TD15 2PA,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,62995,Haggerston Castle Holiday Park,Haggerston Castle Holiday Park,TD15 2PA,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Haggerston Castle Holiday Park,Haggerston Castle Holiday Park,TD15 2PA,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Haggerston Castle Holiday Park,Haggerston Castle Holiday Park,TD15 2PA,,Haven,,Pre-order,Static Caravan
 ABI,St David,ABI St David Premier,41ft x 14ft,3,2025,,59995,Haggerston Castle Holiday Park,Haggerston Castle Holiday Park,TD15 2PA,,Haven,,Used,Static Caravan
 ABI,Summerhouse,,39ft x 12ft,3,2018,,28995,Haggerston Castle Holiday Park,Haggerston Castle Holiday Park,TD15 2PA,,Haven,,Used,Static Caravan
 Atlas,Coral,,36ft x 10ft,3,2017,,15495,Haggerston Castle Holiday Park,Haggerston Castle Holiday Park,TD15 2PA,,Haven,,Used,Static Caravan
@@ -3541,7 +3541,7 @@ Europa,Rosewood,,26ft x 10ft,,2026,,36500,Happy Days Caravan Park,Happy Days Car
 ABI,Arizona Premier,ABI Arizona Premier 2021,36ft x 12ft,2,2021,,32995,Harts,Harts,ME12 4RG,,Park Holidays,,Pre-Owned,Static Caravan
 ABI,Arizona Premier,ABI Arizona Premier Static Caravan - 2 Bedroom,36ft x 12ft,2,2024,,36995,Harts,Harts,ME12 4RG,,Parklink,,For Sale,
 ABI,Fairlight,ABI Fairlight 2018,38ft x 12ft,2,2018,,39995,Harts,Harts,ME12 4RG,,Park Holidays,,Pre-Owned,Static Caravan
-ABI,Horizon,ABI New Horizon 2024,36ft x 12ft,3,2024,,33995,Harts,Harts,ME12 4RG,,Park Holidays,,Pre-Owned,Static Caravan
+ABI,New Horizon,ABI New Horizon 2024,36ft x 12ft,3,2024,,33995,Harts,Harts,ME12 4RG,,Park Holidays,,Pre-Owned,Static Caravan
 ABI,Vista,ABI Vista 2012,36ft x 12ft,3,2012,,14995,Harts,Harts,ME12 4RG,,Park Holidays,,Pre-Owned,Static Caravan
 Atlas,Eden,Atlas Eden Static Caravan - 3 Bedroom,36ft x 12ft,3,2021,,32995,Harts,Harts,ME12 4RG,,Parklink,,For Sale,
 Atlas,Fanfare,Atlas Fanfare 2024,35ft x 12ft,2,2024,,34995,Harts,Harts,ME12 4RG,,Park Holidays,,New,Static Caravan
@@ -4014,11 +4014,11 @@ ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Hopton Holiday Village,Hopton H
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Hopton Holiday Village,Hopton Holiday Village,NR31 9BW,,Haven,,Pre-order,Static Caravan
 ABI,Beaumont,,42ft x 14ft,3,2022,,70995,Hopton Holiday Village,Hopton Holiday Village,NR31 9BW,,Haven,,Used,Static Caravan
 ABI,Driftwood,,40ft x 14ft,3,2016,,42995,Hopton Holiday Village,Hopton Holiday Village,NR31 9BW,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Hopton Holiday Village,Hopton Holiday Village,NR31 9BW,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Hopton Holiday Village,Hopton Holiday Village,NR31 9BW,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Hopton Holiday Village,Hopton Holiday Village,NR31 9BW,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2026,,67995,Hopton Holiday Village,Hopton Holiday Village,NR31 9BW,,Haven,,New,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Hopton Holiday Village,Hopton Holiday Village,NR31 9BW,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Hopton Holiday Village,Hopton Holiday Village,NR31 9BW,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Hopton Holiday Village,Hopton Holiday Village,NR31 9BW,,Haven,,Pre-order,Static Caravan
 ABI,Summerhouse,,39ft x 12ft,3,2020,,28995,Hopton Holiday Village,Hopton Holiday Village,NR31 9BW,,Haven,,Used,Static Caravan
 ABI,Trieste,,36ft x 12ft,2,2022,,30995,Hopton Holiday Village,Hopton Holiday Village,NR31 9BW,,Haven,,Used,Static Caravan
 Atlas,Cove,,35ft x 12ft,2,2020,,23995,Hopton Holiday Village,Hopton Holiday Village,NR31 9BW,,Haven,,Used,Static Caravan
@@ -4158,13 +4158,13 @@ ABI,Coworth,ABI Coworth Exclusive,36ft x 12ft,2,2021,,29495,Kent Coast Holiday P
 ABI,Coworth,ABI Coworth Exclusive,36ft x 12ft,3,2021,,30186,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,Used,Static Caravan
 ABI,Coworth,ABI Coworth Exclusive,36ft x 12ft,2,2022,,30531,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,Used,Static Caravan
 ABI,Elan,,38ft x 12ft,2,2016,,29686,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2018,,18995,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,23031,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2022,,24686,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2018,,18995,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,23031,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2022,,24686,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,Pre-order,Static Caravan
 ABI,Oakley,,32ft x 12ft,2,2016,,16995,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,Used,Static Caravan
 ABI,Westwood,"ABI Westwood Lodge 2022 sited at Allhallows, Kent. Great condition and stunning pitch",,2,2022,,95000,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Private Sale Caravans,,,
 Atlas,Debonair,,38ft x 12ft,2,2019,,34995,Kent Coast Holiday Park,Kent Coast Holiday Park,ME3 9QD,,Haven,,Used,Static Caravan
@@ -4251,13 +4251,13 @@ Willerby,Manor,,35ft x 12ft,2,2022,,34995,Killigarth Manor Holiday Park,Killigar
 Willerby,Manor,,35ft x 12ft,2,,,36995,Killigarth Manor Holiday Park,Killigarth Manor Holiday Park,PL13 2HT,,John Fowler Holidays,,,
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,88995,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,89995,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,Pre-order,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,25186,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2023,,33495,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,34686,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,39995,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,39995,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,71995,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,72995,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,25186,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2023,,33495,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,34686,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,39995,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,39995,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,Pre-order,Static Caravan
 ABI,Oakley,,38ft x 12ft,3,2015,,27186,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,Used,Static Caravan
 ABI,Oakley,ABI Oakley Exclusive,39ft x 12ft,3,2019,,32186,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,Used,Static Caravan
 ABI,Oakley,ABI Oakley Exclusive,39ft x 12ft,3,2019,,32495,Kiln Park Holiday Centre,Kiln Park Holiday Centre,SA70 7RB,,Haven,,Used,Static Caravan
@@ -4394,11 +4394,11 @@ ABI,Ashcroft,"ABI Ashcroft 2015 static caravan sited Haven Lakeland Leisure Park
 ABI,Beaumont,,42ft x 14ft,2,2017,,60686,Lakeland Leisure Park,Lakeland Leisure Park,LA11 7LT,,Haven,,Used,Static Caravan
 ABI,Clarendon,,40ft x 12ft,2,2017,,41495,Lakeland Leisure Park,Lakeland Leisure Park,LA11 7LT,,Haven,,Used,Static Caravan
 ABI,Harewood,,40ft x 12ft,2,2016,,29531,Lakeland Leisure Park,Lakeland Leisure Park,LA11 7LT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Lakeland Leisure Park,Lakeland Leisure Park,LA11 7LT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Lakeland Leisure Park,Lakeland Leisure Park,LA11 7LT,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Lakeland Leisure Park,Lakeland Leisure Park,LA11 7LT,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Lakeland Leisure Park,Lakeland Leisure Park,LA11 7LT,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Lakeland Leisure Park,Lakeland Leisure Park,LA11 7LT,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Lakeland Leisure Park,Lakeland Leisure Park,LA11 7LT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Lakeland Leisure Park,Lakeland Leisure Park,LA11 7LT,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Lakeland Leisure Park,Lakeland Leisure Park,LA11 7LT,,Haven,,Pre-order,Static Caravan
 ABI,Sailmaker Alum,,40ft x 14ft,2,2022,,51840,Lakeland Leisure Park,Lakeland Leisure Park,LA11 7LT,,Haven,,Used,Static Caravan
 ABI,St David,ABI St David Premier,41ft x 14ft,3,2025,,64995,Lakeland Leisure Park,Lakeland Leisure Park,LA11 7LT,,Haven,,Used,Static Caravan
 ABI,Summerhouse,,38ft x 12ft,2,2025,,40495,Lakeland Leisure Park,Lakeland Leisure Park,LA11 7LT,,Haven,,Used,Static Caravan
@@ -4600,14 +4600,14 @@ ABI,Ambleside Premier,,40ft x 14ft,2,2027,,83995,Littlesea Holiday Park,Littlese
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Pre-order,Static Caravan
 ABI,Coworth,,28ft x 10ft,2,2021,,18995,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Used,Static Caravan
 ABI,Coworth,,28ft x 10ft,2,2024,,23495,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2018,,14995,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2018,,14995,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Pre-order,Static Caravan
 ABI,Marina,,36ft x 10ft,3,2017,,15495,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2018,,14995,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2018,,14995,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Pre-order,Static Caravan
 ABI,Oakley,ABI Oakley Exclusive,28ft x 12ft,2,2019,,15995,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Used,Static Caravan
 ABI,Sailmaker Alum,,40ft x 14ft,2,2021,,49840,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Used,Static Caravan
 ABI,Sandcastle,,36ft x 12ft,3,2019,,17340,Littlesea Holiday Park,Littlesea Holiday Park,DT4 9DT,,Haven,,Used,Static Caravan
@@ -4766,7 +4766,7 @@ Willerby,Winchester,"Willerby, Winchester",38ft x 12ft,2,2018,,49995,Longbeach L
 Carnaby,Siesta,Carnaby Siesta 2005,35ft x 12ft,2,2005,,16995,Longframlington Holiday Park,Longframlington Holiday Park,NE65 8AJ,,Meridian Parks,,,
 Swift,Burgundy,Swift Burgundy NEW,33ft x 12ft,2,,,,Longframlington Holiday Park,Longframlington Holiday Park,NE65 8AJ,,Meridian Parks,,,
 Willerby,Westmorland,Willerby Westmorland 2001,35ft x 12ft,2,2001,,8995,Longframlington Holiday Park,Longframlington Holiday Park,NE65 8AJ,,Meridian Parks,,,
-ABI,Horizon,ABI New Horizon 2018,36ft x 12ft,3,2018,,38995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Park Holidays,,Pre-Owned,Static Caravan
+ABI,New Horizon,ABI New Horizon 2018,36ft x 12ft,3,2018,,38995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Park Holidays,,Pre-Owned,Static Caravan
 ABI,Summer Breeze,,36ft x 12ft,3,2017,,36995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Harvey Longsons,,,
 ABI,Trieste,ABI Trieste 2021,36ft x 12ft,3,2021,,41500,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Park Holidays,,Pre-Owned,Static Caravan
 Atlas,Moonstone,,38ft x 12ft,2,2014,,24995,Lossiemouth Holiday Park,Lossiemouth Holiday Park,IV31 6NW,,Harvey Longsons,,,
@@ -4829,10 +4829,10 @@ ABI,Ambleside Premier,,40ft x 14ft,2,2025,,85845,Lydstep Beach Holiday Village,L
 ABI,Ambleside Premier,,41ft x 14ft,3,2025,,86845,Lydstep Beach Holiday Village,Lydstep Beach Holiday Village,SA70 7SA,,Haven,,Used,Static Caravan
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,93995,Lydstep Beach Holiday Village,Lydstep Beach Holiday Village,SA70 7SA,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,94995,Lydstep Beach Holiday Village,Lydstep Beach Holiday Village,SA70 7SA,,Haven,,Pre-order,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,39845,Lydstep Beach Holiday Village,Lydstep Beach Holiday Village,SA70 7SA,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,39995,Lydstep Beach Holiday Village,Lydstep Beach Holiday Village,SA70 7SA,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,76995,Lydstep Beach Holiday Village,Lydstep Beach Holiday Village,SA70 7SA,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,77995,Lydstep Beach Holiday Village,Lydstep Beach Holiday Village,SA70 7SA,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,39845,Lydstep Beach Holiday Village,Lydstep Beach Holiday Village,SA70 7SA,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,39995,Lydstep Beach Holiday Village,Lydstep Beach Holiday Village,SA70 7SA,,Haven,,Pre-order,Static Caravan
 ABI,St David,ABI St David Premier,41ft x 14ft,3,2026,,76845,Lydstep Beach Holiday Village,Lydstep Beach Holiday Village,SA70 7SA,,Haven,,Used,Static Caravan
 Atlas,Chorus,,40ft x 12ft,3,2021,,44345,Lydstep Beach Holiday Village,Lydstep Beach Holiday Village,SA70 7SA,,Haven,,Used,Static Caravan
 Regal,Harlington,Regal Harlington Lodge,40ft x 16ft,2,2026,,138144,Lydstep Beach Holiday Village,Lydstep Beach Holiday Village,SA70 7SA,,Haven,Y,Used,Lodge
@@ -5024,21 +5024,21 @@ ABI,Horizon,,36ft x 12ft,3,2017,,14531,Marton Mere Holiday Village,Marton Mere H
 ABI,Horizon,,36ft x 12ft,3,2018,,14531,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2016,,14686,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2017,,14686,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2018,,14686,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2015,,14995,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2015,,14995,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2016,,14995,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2016,,14995,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2017,,15025,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2018,,15025,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2022,,19995,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24686,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Pre-order,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2022,,37388,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Pre-order,Static Caravan
 ABI,Malham,,40ft x 13ft,2,2019,,49340,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2018,,14686,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2022,,19995,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24686,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2022,,37388,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
 ABI,Sailmaker Alum,,42ft x 14ft,3,2022,,52840,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
 Atlas,Cavern,,38ft x 12ft,2,2022,,35840,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
 Atlas,Cavern,,38ft x 12ft,3,2023,,37495,Marton Mere Holiday Village,Marton Mere Holiday Village,FY4 4XN,,Haven,,Used,Static Caravan
@@ -5844,9 +5844,9 @@ Willerby,Malton Special,Willerby Malton Special 2026,50ft x 12ft,2,2026,,56000,P
 Carnaby,Ashdale Outlook,2027 Carnaby Ashdale Outlook,36ft x 12ft,3,2027,,,Pen Y Berth Caravan Park (Pwllheli),Pen Y Berth Caravan Park (Pwllheli),,,Lloyds Caravans,,New,
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,88995,Penally Court,Penally Court,SA70 7RB,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,89995,Penally Court,Penally Court,SA70 7RB,,Haven,,Pre-order,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,39995,Penally Court,Penally Court,SA70 7RB,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,71995,Penally Court,Penally Court,SA70 7RB,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,72995,Penally Court,Penally Court,SA70 7RB,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,39995,Penally Court,Penally Court,SA70 7RB,,Haven,,Pre-order,Static Caravan
 Swift,Bordeaux,,38ft x 12ft,2,2026,,58995,Penally Court,Penally Court,SA70 7RB,,Haven,,Pre-order,Static Caravan
 Swift,Bordeaux,,38ft x 12ft,3,2026,,59995,Penally Court,Penally Court,SA70 7RB,,Haven,,Pre-order,Static Caravan
 Swift,Morlaix,Swift Swift Morlaix,38ft x 12ft,2,2027,,55869,Penally Court,Penally Court,SA70 7RB,,Haven,,Pre-order,Static Caravan
@@ -5978,12 +5978,12 @@ Willerby,Winchester,Willerby Winchester 38 x 12 3 bed,38ft x 12ft,3,2013,,39995,
 ABI,Ambleside Premier,,41ft x 14ft,3,2020,,67095,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,Used,Static Caravan
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,83995,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,Pre-order,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,23595,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,33095,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,23595,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,33095,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,Pre-order,Static Caravan
 ABI,St. David,,37ft x 12ft,2,2022,,43095,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,Used,Static Caravan
 Atlas,Cavern,,38ft x 12ft,3,2022,,36095,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,Used,Static Caravan
 Atlas,Chorus,,40ft x 12ft,3,2019,,31595,Perran Sands Holiday Park,Perran Sands Holiday Park,TR6 0AQ,,Haven,,Used,Static Caravan
@@ -6175,18 +6175,18 @@ Sunseeker,Spirit Coastal,,39ft x 12ft,2,2025,,79995,Praa Sands Holiday Park,Praa
 Victory,Silverwood,,35ft x 12ft,2,2025,,54995,Praa Sands Holiday Park,Praa Sands Holiday Park,TR20 9SH,"Praa Sands Holiday Park, Cornwall",Haulfryn Holidays,,Available,Caravan
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,83995,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Pre-order,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18031,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18340,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18340,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2022,,19840,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2022,,19995,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,61995,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2026,,62995,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,New,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,62995,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18031,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18340,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18340,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2022,,19840,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2022,,19995,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Pre-order,Static Caravan
 ABI,Sandcastle,,36ft x 12ft,3,2018,,15840,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
 ABI,Summerhouse,,39ft x 12ft,3,2022,,38840,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
 Atlas,Heritage,,40ft x 12ft,3,2022,,38840,Presthaven Sands,Presthaven Sands,LL19 9TT,,Haven,,Used,Static Caravan
@@ -6228,24 +6228,24 @@ ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Primrose Valley Holiday Park,Pr
 ABI,Beaumont,,42ft x 14ft,3,2018,,62840,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
 ABI,Beaumont,,42ft x 14ft,3,2019,,64686,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2017,,14531,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2018,,14840,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2017,,14995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2017,,15025,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2020,,16995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2022,,19995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2026,,67995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,New,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Pre-order,Static Caravan
 ABI,Malham,,40ft x 13ft,2,2019,,49495,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2018,,14840,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2020,,16995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2022,,19995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Pre-order,Static Caravan
 ABI,Wimbledon,,39ft x 12ft,3,2021,,41995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
 Atlas,Chorus,,40ft x 12ft,3,2022,,35840,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
 Atlas,Sahara,Atlas Sahara FD,39ft x 12ft,3,2024,,38995,Primrose Valley Holiday Park,Primrose Valley Holiday Park,YO14 9RF,,Haven,,Used,Static Caravan
@@ -6327,12 +6327,12 @@ Willerby,Sheraton,Willerby Sheraton Static Caravan - 2 Bedroom,40ft x 13ft,2,201
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,78995,Quay West Holiday Park,Quay West Holiday Park,SA45 9SE,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,79995,Quay West Holiday Park,Quay West Holiday Park,SA45 9SE,,Haven,,New,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,79995,Quay West Holiday Park,Quay West Holiday Park,SA45 9SE,,Haven,,Pre-order,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Quay West Holiday Park,Quay West Holiday Park,SA45 9SE,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Quay West Holiday Park,Quay West Holiday Park,SA45 9SE,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Quay West Holiday Park,Quay West Holiday Park,SA45 9SE,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,61995,Quay West Holiday Park,Quay West Holiday Park,SA45 9SE,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,62995,Quay West Holiday Park,Quay West Holiday Park,SA45 9SE,,Haven,,Pre-order,Static Caravan
 ABI,Malham,,40ft x 13ft,3,2019,,45495,Quay West Holiday Park,Quay West Holiday Park,SA45 9SE,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Quay West Holiday Park,Quay West Holiday Park,SA45 9SE,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Quay West Holiday Park,Quay West Holiday Park,SA45 9SE,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Quay West Holiday Park,Quay West Holiday Park,SA45 9SE,,Haven,,Pre-order,Static Caravan
 ABI,Sandcastle,,36ft x 12ft,3,2019,,17495,Quay West Holiday Park,Quay West Holiday Park,SA45 9SE,,Haven,,Used,Static Caravan
 ABI,Sandcastle,,36ft x 12ft,3,2019,,17495,Quay West Holiday Park,Quay West Holiday Park,SA45 9SE,,Haven,,Used,Static Caravan
 ABI,Summerhouse,,36ft x 12ft,2,2020,,22995,Quay West Holiday Park,Quay West Holiday Park,SA45 9SE,,Haven,,Used,Static Caravan
@@ -6440,13 +6440,13 @@ ABI,Ambleside Premier,,41ft x 14ft,3,2027,,79995,Reighton Sands Holiday Park,Rei
 ABI,Beaumont,"ABI Beaumont 2018 luxury caravan sited at Reighton Sands, near Filey in North Yorkshire",,2,2018,,44995,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Private Sale Caravans,,,
 ABI,Beaumont,"ABI Beaumont 2023 luxury caravan suited at Haven's Reighton Sands, East Yorkshire",,2,2023,,65000,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Private Sale Caravans,,,
 ABI,Horizon,,36ft x 12ft,3,2017,,14995,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2022,,19995,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2023,,23495,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,61995,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,62995,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2022,,19995,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2023,,23495,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Pre-order,Static Caravan
 ABI,Summerhouse,,36ft x 12ft,2,2018,,19995,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Used,Static Caravan
 ABI,Summerhouse,,36ft x 12ft,2,2019,,21495,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Used,Static Caravan
 Atlas,Cavern,,35ft x 12ft,2,2019,,17495,Reighton Sands Holiday Park,Reighton Sands Holiday Park,YO14 9SH,,Haven,,Used,Static Caravan
@@ -6736,12 +6736,12 @@ ABI,Ambleside Premier,,40ft x 14ft,2,2025,,75995,Rockley Park,Rockley Park,BH15 
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,83995,Rockley Park,Rockley Park,BH15 4LZ,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Rockley Park,Rockley Park,BH15 4LZ,,Haven,,Pre-order,Static Caravan
 ABI,Beaumont,,42ft x 14ft,3,2018,,62531,Rockley Park,Rockley Park,BH15 4LZ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2022,,19686,Rockley Park,Rockley Park,BH15 4LZ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Rockley Park,Rockley Park,BH15 4LZ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Rockley Park,Rockley Park,BH15 4LZ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Rockley Park,Rockley Park,BH15 4LZ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Rockley Park,Rockley Park,BH15 4LZ,,Haven,,Pre-order,Static Caravan
 ABI,Malham,,40ft x 13ft,3,2020,,52495,Rockley Park,Rockley Park,BH15 4LZ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2022,,19686,Rockley Park,Rockley Park,BH15 4LZ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Rockley Park,Rockley Park,BH15 4LZ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Rockley Park,Rockley Park,BH15 4LZ,,Haven,,Pre-order,Static Caravan
 ABI,Oakley,ABI Oakley Exclusive,39ft x 12ft,3,2018,,20531,Rockley Park,Rockley Park,BH15 4LZ,,Haven,,Used,Static Caravan
 Atlas,Moonstone,,36ft x 12ft,3,2015,,14531,Rockley Park,Rockley Park,BH15 4LZ,,Haven,,Used,Static Caravan
 Atlas,Moonstone,,36ft x 12ft,3,2017,,14531,Rockley Park,Rockley Park,BH15 4LZ,,Haven,,Used,Static Caravan
@@ -7010,11 +7010,11 @@ Victory,Stonewood,,35ft x 12ft,2,2022,,49995,Seal Bay Resort,Seal Bay Resort,PO2
 Victory,Stonewood,"Victory, Stonewood",36ft x 12ft,2,2022,,64995,Seal Bay Resort,Seal Bay Resort,PO20 0ND,,My Holiday Caravan - Seal Bay Peaceful Retreats,,,
 Willerby,Brookwood,,36ft x 12ft,3,2021,,47995,Seal Bay Resort,Seal Bay Resort,PO20 9EL,,Seal Bay Resort,,Pre-Owned,Static Caravan
 Willerby,Brookwood,"Willerby, Brookwood",38ft x 12ft,3,2021,,54995,Seal Bay Resort,Seal Bay Resort,PO20 0ND,,My Holiday Caravan - Seal Bay Peaceful Retreats,,,
-Willerby,Horizon,Willerby New Horizon,37ft x 12ft,2,2021,,47995,Seal Bay Resort,Seal Bay Resort,PO20 9EL,,Seal Bay Resort,,Pre-Owned,Static Caravan
 Willerby,Kelston,,36ft x 12ft,3,2020,,39995,Seal Bay Resort,Seal Bay Resort,PO20 9EL,,Seal Bay Resort,,Pre-Owned,Static Caravan
 Willerby,Malton,,35ft x 12ft,2,2023,,49995,Seal Bay Resort,Seal Bay Resort,PO20 9EL,,Seal Bay Resort,,Pre-Owned,Static Caravan
 Willerby,Manor,"Willerby, Manor",38ft x 12ft,2,2021,,49995,Seal Bay Resort,Seal Bay Resort,PO20 0ND,,My Holiday Caravan - Seal Bay Peaceful Retreats,,,
 Willerby,New Holland,,40ft x 20ft,3,2026,,249995,Seal Bay Resort,Seal Bay Resort,PO20 9EL,,Seal Bay Resort,Y,New,Static Caravan
+Willerby,New Horizon,,37ft x 12ft,2,2021,,47995,Seal Bay Resort,Seal Bay Resort,PO20 9EL,,Seal Bay Resort,,Pre-Owned,Static Caravan
 Willerby,Seasons,,38ft x 12ft,2,2022,,39995,Seal Bay Resort,Seal Bay Resort,PO20 9EL,,Seal Bay Resort,,Pre-Owned,Static Caravan
 Willerby,Sierra,,38ft x 12ft,2,2020,,47995,Seal Bay Resort,Seal Bay Resort,PO20 9EL,,Seal Bay Resort,,Pre-Owned,Static Caravan
 ABI,Arizona,ABI Arizona 2020,36ft x 12ft,3,2020,,29995,Searles Leisure Resort,Searles Leisure Resort,PE36 5BB,,Searles Leisure Resort,,,Caravans
@@ -7046,12 +7046,12 @@ Willerby,Sierra,Willerby Sierra 2023,38ft x 12ft,3,2023,,49995,Searles Leisure R
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,93995,Seashore Holiday Park,Seashore Holiday Park,NR30 4HG,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,94995,Seashore Holiday Park,Seashore Holiday Park,NR30 4HG,,Haven,,Pre-order,Static Caravan
 ABI,Coworth,ABI Coworth Exclusive,36ft x 12ft,2,2022,,36055,Seashore Holiday Park,Seashore Holiday Park,NR30 4HG,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,35055,Seashore Holiday Park,Seashore Holiday Park,NR30 4HG,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,35055,Seashore Holiday Park,Seashore Holiday Park,NR30 4HG,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,39995,Seashore Holiday Park,Seashore Holiday Park,NR30 4HG,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,76995,Seashore Holiday Park,Seashore Holiday Park,NR30 4HG,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,77995,Seashore Holiday Park,Seashore Holiday Park,NR30 4HG,,Haven,,Pre-order,Static Caravan
 ABI,Marina,,36ft x 10ft,3,2017,,25400,Seashore Holiday Park,Seashore Holiday Park,NR30 4HG,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,35055,Seashore Holiday Park,Seashore Holiday Park,NR30 4HG,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,35055,Seashore Holiday Park,Seashore Holiday Park,NR30 4HG,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,39995,Seashore Holiday Park,Seashore Holiday Park,NR30 4HG,,Haven,,Pre-order,Static Caravan
 ABI,Sandcastle,,36ft x 12ft,3,2020,,29055,Seashore Holiday Park,Seashore Holiday Park,NR30 4HG,,Haven,,Used,Static Caravan
 ABI,St. David,,37ft x 12ft,2,2022,,53055,Seashore Holiday Park,Seashore Holiday Park,NR30 4HG,,Haven,,Used,Static Caravan
 ABI,Summerhouse,,36ft x 12ft,2,2019,,31555,Seashore Holiday Park,Seashore Holiday Park,NR30 4HG,,Haven,,Used,Static Caravan
@@ -7126,10 +7126,10 @@ ABI,Arizona Premier,ABI Arizona Premier 2021,36ft x 12ft,2,2021,,54995,Seaview H
 ABI,Beaumont,ABI Beaumont 2027,42ft x 14ft,2,2027,,159995,Seaview Holiday Park,Seaview Holiday Park,CT5 2RY,"Seaview Holiday Park, Kent",Park Holidays,,New,Static Caravan
 ABI,Beverley,ABI Beverley 2019,38ft x 12ft,2,2019,,60995,Seaview Holiday Park,Seaview Holiday Park,CT5 2RY,"Seaview Holiday Park, Kent",Park Holidays,,Pre-Owned,Static Caravan
 ABI,Elegance,ABI Elegance 2015,36ft x 12ft,2,2015,,40995,Seaview Holiday Park,Seaview Holiday Park,CT5 2RY,"Seaview Holiday Park, Kent",Park Holidays,,Pre-Owned,Static Caravan
-ABI,Horizon,ABI New Horizon 2015,36ft x 12ft,3,2015,,39995,Seaview Holiday Park,Seaview Holiday Park,CT5 2RY,"Seaview Holiday Park, Kent",Park Holidays,,Pre-Owned,Static Caravan
 ABI,Ingleton,,40ft x 13ft,2,2025,,113995,Seaview Holiday Park,Seaview Holiday Park,CT5 2RY,"Seaview Holiday Park, Kent",Harvey Longsons,,,
 ABI,Langdale,ABI Langdale 2026,40ft x 13ft,2,2026,,117495,Seaview Holiday Park,Seaview Holiday Park,CT5 2RY,"Seaview Holiday Park, Kent",Park Holidays,,New,Static Caravan
 ABI,Leyburn,,40ft x 14ft,2,2026,,124995,Seaview Holiday Park,Seaview Holiday Park,CT5 2RY,"Seaview Holiday Park, Kent",Harvey Longsons,,,Lodge
+ABI,New Horizon,ABI New Horizon 2015,36ft x 12ft,3,2015,,39995,Seaview Holiday Park,Seaview Holiday Park,CT5 2RY,"Seaview Holiday Park, Kent",Park Holidays,,Pre-Owned,Static Caravan
 ABI,Oakley,ABI Oakley 2024,38ft x 12ft,2,2024,,79995,Seaview Holiday Park,Seaview Holiday Park,CT5 2RY,"Seaview Holiday Park, Kent",Park Holidays,,New,Static Caravan
 ABI,Sunningdale,ABI Sunningdale 2017,38ft x 12ft,2,2017,,59995,Seaview Holiday Park,Seaview Holiday Park,CT5 2RY,"Seaview Holiday Park, Kent",Park Holidays,,Pre-Owned,Static Caravan
 ABI,Trieste,ABI Trieste 2021,28ft x 10ft,2,2021,,29995,Seaview Holiday Park,Seaview Holiday Park,CT5 2RY,"Seaview Holiday Park, Kent",Park Holidays,,Pre-Owned,Static Caravan
@@ -7239,10 +7239,10 @@ Willerby,Vacation,Willerby Vacation 2008,35ft x 12ft,2,2008,,19995,Seawick,Seawi
 ABI,Ambleside Premier,,41ft x 14ft,3,2025,,76995,Seton Sands Holiday Village,Seton Sands Holiday Village,EH32 0QF,,Haven,,Used,Static Caravan
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,83995,Seton Sands Holiday Village,Seton Sands Holiday Village,EH32 0QF,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Seton Sands Holiday Village,Seton Sands Holiday Village,EH32 0QF,,Haven,,Pre-order,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Seton Sands Holiday Village,Seton Sands Holiday Village,EH32 0QF,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Seton Sands Holiday Village,Seton Sands Holiday Village,EH32 0QF,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2026,,67995,Seton Sands Holiday Village,Seton Sands Holiday Village,EH32 0QF,,Haven,,New,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Seton Sands Holiday Village,Seton Sands Holiday Village,EH32 0QF,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Seton Sands Holiday Village,Seton Sands Holiday Village,EH32 0QF,,Haven,,Pre-order,Static Caravan
 ABI,Sailmaker Alum,,40ft x 14ft,2,2022,,51995,Seton Sands Holiday Village,Seton Sands Holiday Village,EH32 0QF,,Haven,,Used,Static Caravan
 Swift,Bordeaux,,38ft x 12ft,2,2026,,51995,Seton Sands Holiday Village,Seton Sands Holiday Village,EH32 0QF,,Haven,,Pre-order,Static Caravan
 Swift,Bordeaux,,38ft x 12ft,3,2026,,52995,Seton Sands Holiday Village,Seton Sands Holiday Village,EH32 0QF,,Haven,,Pre-order,Static Caravan
@@ -7439,11 +7439,11 @@ Willerby,Mapleton,2021 Willerby Mapleton 3 bed,40ft x 20ft,3,2021,,99995,Skegnes
 Willerby,Rio Gold,2018 Willerby Rio Gold 2 bed,28ft x 12ft,2,2018,,24995,Skegness Fields,Skegness Fields,PE25 2LG,,Coastfields Leisure,,,
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,83995,Skegness Holiday Park,Skegness Holiday Park,PE25 3TQ,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Skegness Holiday Park,Skegness Holiday Park,PE25 3TQ,,Haven,,Pre-order,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,29995,Skegness Holiday Park,Skegness Holiday Park,PE25 3TQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Skegness Holiday Park,Skegness Holiday Park,PE25 3TQ,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,34995,Skegness Holiday Park,Skegness Holiday Park,PE25 3TQ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Skegness Holiday Park,Skegness Holiday Park,PE25 3TQ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Skegness Holiday Park,Skegness Holiday Park,PE25 3TQ,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,29995,Skegness Holiday Park,Skegness Holiday Park,PE25 3TQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Skegness Holiday Park,Skegness Holiday Park,PE25 3TQ,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,34995,Skegness Holiday Park,Skegness Holiday Park,PE25 3TQ,,Haven,,Pre-order,Static Caravan
 ABI,St David,ABI St David Premier,40ft x 14ft,2,2024,,55995,Skegness Holiday Park,Skegness Holiday Park,PE25 3TQ,,Haven,,Used,Static Caravan
 ABI,Summerhouse,,39ft x 12ft,3,2024,,47995,Skegness Holiday Park,Skegness Holiday Park,PE25 3TQ,,Haven,,Used,Static Caravan
 Atlas,Image,,41ft x 12ft,2,2022,,55156,Skegness Holiday Park,Skegness Holiday Park,PE25 3TQ,,Haven,,Used,Static Caravan
@@ -7976,7 +7976,7 @@ Victory,Wisteria,Wisteria Lodge,40ft x 20ft,2,,,199000,Stewart's Resort,Stewart'
 Willerby,Sheraton,,40ft x 13ft,2,,,175000,Stewart's Resort,Stewart's Resort,KY16 8PE,,Stewart's Resort Group,,,Static Caravan
 Willerby,Woodbridge,,40ft x 13ft,2,,,175000,Stewart's Resort,Stewart's Resort,KY16 8PE,,Stewart's Resort Group,,,Static Caravan
 ABI,Harrogate,ABI Harrogate 2027,41ft x 20ft,2,2027,,229995,Stowford Village,Stowford Village,EX34 0PW,,Park Holidays,Y,New,Lodge
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2017,,24995,Stowford Village,Stowford Village,EX34 0PW,,Harvey Longsons,,,
+ABI,New Horizon,,36ft x 12ft,3,2017,,24995,Stowford Village,Stowford Village,EX34 0PW,,Harvey Longsons,,,
 ABI,Trieste,ABI Trieste 2021,36ft x 12ft,3,2021,,32995,Stowford Village,Stowford Village,EX34 0PW,,Park Holidays,,Pre-Owned,Static Caravan
 ABI,Wimbledon,ABI Wimbledon 2026,39ft x 13ft,2,2026,,89995,Stowford Village,Stowford Village,EX34 0PW,,Park Holidays,,New,Static Caravan
 Atlas,Eden,Atlas Eden 2022,35ft x 12ft,2,2022,,34995,Stowford Village,Stowford Village,EX34 0PW,,Park Holidays,,Pre-Owned,Static Caravan
@@ -8116,8 +8116,8 @@ ABI,Horizon,2012 ABI Horizon,36ft x 12ft,3,2012,,19995,Sunnysands Holiday Park,S
 ABI,Horizon,"ABI, Horizon",33ft x 12ft,2,2013,,24995,Sunnysands Holiday Park,Sunnysands Holiday Park,LL43 2LQ,,My Holiday Caravan - Lyons Sunnysands Holiday Park,,,
 ABI,Horizon,"ABI, Horizon",36ft x 12ft,3,2015,,25995,Sunnysands Holiday Park,Sunnysands Holiday Park,LL43 2LQ,,My Holiday Caravan - Lyons Sunnysands Holiday Park,,,
 ABI,Horizon,2018 ABI Horizon,36ft x 12ft,3,2018,,29995,Sunnysands Holiday Park,Sunnysands Holiday Park,LL43 2LQ,,Lyons Holiday Parks,,,
-ABI,Horizon,2019 ABI New Horizon,36ft x 12ft,3,2019,,32995,Sunnysands Holiday Park,Sunnysands Holiday Park,LL43 2LQ,,Lyons Holiday Parks,,,
 ABI,Keswick,2027 ABI Keswick,40ft x 12ft,3,2027,,69995,Sunnysands Holiday Park,Sunnysands Holiday Park,LL43 2LQ,,Lyons Holiday Parks,,,
+ABI,New Horizon,2019 ABI New Horizon,36ft x 12ft,3,2019,,32995,Sunnysands Holiday Park,Sunnysands Holiday Park,LL43 2LQ,,Lyons Holiday Parks,,,
 Atlas,Moonstone,2016 Atlas Moonstone,35ft x 12ft,2,2016,,32995,Sunnysands Holiday Park,Sunnysands Holiday Park,LL43 2LQ,,Lyons Holiday Parks,,,
 Carnaby,Breakaway,2025 Carnaby Breakaway,36ft x 12ft,3,2025,,45995,Sunnysands Holiday Park,Sunnysands Holiday Park,LL43 2LQ,,Lyons Holiday Parks,,,
 Carnaby,Cascade,2014 Carnaby Cascade,28ft x 12ft,2,2014,,26995,Sunnysands Holiday Park,Sunnysands Holiday Park,LL43 2LQ,,Lyons Holiday Parks,,,
@@ -8360,16 +8360,16 @@ ABI,Ambleside Premier,,40ft x 14ft,2,2027,,78995,The Orchards Holiday Village,Th
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,79995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,New,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,79995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Pre-order,Static Caravan
 ABI,Coworth,ABI Coworth Exclusive,36ft x 12ft,3,2022,,26686,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18186,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2022,,19995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2022,,19995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,61995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,62995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18186,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2022,,19995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2022,,19995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Pre-order,Static Caravan
 ABI,St David,ABI St David Premier,41ft x 14ft,3,2025,,59995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
 ABI,Summerhouse,,39ft x 12ft,3,2022,,38995,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
 Atlas,Heritage,,39ft x 12ft,2,2022,,37686,The Orchards Holiday Village,The Orchards Holiday Village,CO16 8LJ,,Haven,,Used,Static Caravan
@@ -8497,14 +8497,14 @@ ABI,Ambleside Premier,,41ft x 14ft,3,2027,,84995,Thornwick Bay Holiday Village,T
 ABI,Horizon,,36ft x 12ft,3,2017,,14686,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
 ABI,Horizon,,28ft x 10ft,2,2016,,14995,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2017,,15025,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,15495,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2020,,16995,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2024,,24995,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,15495,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2020,,16995,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2024,,24995,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Pre-order,Static Caravan
 ABI,Oakley,ABI Oakley Exclusive,28ft x 12ft,2,2019,,15995,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
 ABI,St. David,,37ft x 12ft,2,2022,,42995,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
 Atlas,Amethyst,,28ft x 12ft,2,2017,,15025,Thornwick Bay Holiday Village,Thornwick Bay Holiday Village,YO15 1AU,,Haven,,Used,Static Caravan
@@ -9098,20 +9098,20 @@ ABI,Coworth,ABI Coworth Exclusive,36ft x 12ft,3,2022,,26995,Weymouth Bay Holiday
 ABI,Coworth,ABI Coworth Exclusive,36ft x 12ft,3,2023,,28186,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
 ABI,Derwent WC,,38ft x 12ft,2,2026,,36995,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,New,Static Caravan
 ABI,Horizon,,36ft x 12ft,3,2017,,14686,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2018,,14995,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,15186,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,15495,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2019,,15495,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2020,,16995,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18186,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18186,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2022,,19686,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2023,,23495,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,66995,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,67995,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2018,,14995,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,15186,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,15495,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2019,,15495,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2020,,16995,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18186,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18186,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2022,,19686,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2023,,23495,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Pre-order,Static Caravan
 ABI,Oakley,,39ft x 12ft,3,2017,,19340,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
 ABI,Summerhouse,,36ft x 12ft,3,2018,,20995,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
 Atlas,Everglade,,28ft x 12ft,2,2017,,14686,Weymouth Bay Holiday Park,Weymouth Bay Holiday Park,DT3 6BQ,,Haven,,Used,Static Caravan
@@ -9258,9 +9258,9 @@ ABI,Horizon,"ABI, Horizon",36ft x 12ft,3,2011,,16995,Whitehouse Leisure Park,Whi
 ABI,Horizon,"ABI, Horizon",36ft x 12ft,3,2010,,16995,Whitehouse Leisure Park,Whitehouse Leisure Park,LL22 9EY,,My Holiday Caravan - Whitehouse Leisure Park,,,
 ABI,Horizon,"ABI, Horizon",36ft x 12ft,3,2016,,19995,Whitehouse Leisure Park,Whitehouse Leisure Park,LL22 9EY,,My Holiday Caravan - Whitehouse Leisure Park,,,
 ABI,Horizon,"ABI, Horizon",36ft x 12ft,3,2012,,19995,Whitehouse Leisure Park,Whitehouse Leisure Park,LL22 9EY,,My Holiday Caravan - Whitehouse Leisure Park,,,
-ABI,Horizon,"ABI, New Horizon",36ft x 12ft,3,2018,,19995,Whitehouse Leisure Park,Whitehouse Leisure Park,LL22 9EY,,My Holiday Caravan - Whitehouse Leisure Park,,,
 ABI,Horizon,"ABI, Horizon",36ft x 12ft,3,2020,,24995,Whitehouse Leisure Park,Whitehouse Leisure Park,LL22 9EY,,My Holiday Caravan - Whitehouse Leisure Park,,,
-ABI,Horizon,"ABI, New Horizon",36ft x 12ft,3,2018,,24995,Whitehouse Leisure Park,Whitehouse Leisure Park,LL22 9EY,,My Holiday Caravan - Whitehouse Leisure Park,,,
+ABI,New Horizon,"ABI, New Horizon",36ft x 12ft,3,2018,,19995,Whitehouse Leisure Park,Whitehouse Leisure Park,LL22 9EY,,My Holiday Caravan - Whitehouse Leisure Park,,,
+ABI,New Horizon,"ABI, New Horizon",36ft x 12ft,3,2018,,24995,Whitehouse Leisure Park,Whitehouse Leisure Park,LL22 9EY,,My Holiday Caravan - Whitehouse Leisure Park,,,
 ABI,Sunscape,"ABI, Sunscape",36ft x 12ft,3,2013,,19995,Whitehouse Leisure Park,Whitehouse Leisure Park,LL22 9EY,,My Holiday Caravan - Whitehouse Leisure Park,,,
 Atlas,Everglade,"Atlas, Everglade",35ft x 10ft,3,2008,,12995,Whitehouse Leisure Park,Whitehouse Leisure Park,LL22 9EY,,My Holiday Caravan - Whitehouse Leisure Park,,,
 Atlas,Festival,"Atlas, Festival",35ft x 12ft,3,2009,,14995,Whitehouse Leisure Park,Whitehouse Leisure Park,LL22 9EY,,My Holiday Caravan - Whitehouse Leisure Park,,,
@@ -9362,14 +9362,14 @@ Victory,Baywood,Victory Baywood Static Caravan - 2 Bedroom,38ft x 12ft,2,2025,,5
 ABI,Ambleside Premier,,40ft x 14ft,2,2027,,78995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Pre-order,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,79995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,New,Static Caravan
 ABI,Ambleside Premier,,41ft x 14ft,3,2027,,79995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Pre-order,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2018,,14995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2018,,14995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2021,,18495,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,27995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Used,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,New,Static Caravan
-ABI,Horizon,ABI New Horizon,36ft x 12ft,3,2026,,29995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,2,2027,,61995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Pre-order,Static Caravan
 ABI,Ingleton,,41ft x 13ft,3,2027,,62995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Pre-order,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2018,,14995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2018,,14995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2021,,18495,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,27995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Used,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,New,Static Caravan
+ABI,New Horizon,,36ft x 12ft,3,2026,,29995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Pre-order,Static Caravan
 ABI,Summerhouse,,39ft x 12ft,3,2020,,23995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Used,Static Caravan
 Atlas,Cavern,,43ft x 12ft,3,2020,,27995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Used,Static Caravan
 Atlas,Cove,,36ft x 12ft,3,2020,,18995,Wild Duck Holiday Park,Wild Duck Holiday Park,NR31 9NE,,Haven,,Used,Static Caravan
