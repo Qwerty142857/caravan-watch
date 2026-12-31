@@ -617,6 +617,11 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
 - `caravans.html?make=<make>` (or several, comma-separated) opens the listings with those makes ticked,
   as a table (one caravan per line). `caravans.html` shows a table whenever one manufacturer is picked, until the visitor chooses Grid or Map.
 
+- **Older lists (31 Dec 2026):** ABI 2017, 2019 and 2021, Swift 2018 and 2021, Atlas 2021 (from ABI's and Surf Bay Leisure's websites, copied page by page as pictures). **Owner's rule:** makers' own
+  lists are the primary source for RRPs; any other figure is replaced by the maker's list where the two differ. No lists found for 2012-2016, or before 2023 for the other makers.
+- Atlas prices exclude double glazing and central heating, which its lists sell as extras (£3,353.44 inc VAT in November 2020; Florida £3,130.31, Festival £3,327.19). Image and the lodges include them.
+  Atlas figures from other sources often include them, so check before comparing.
+
 ## One name per park (30 Dec 2026)
 - Owner found Eryl Hall and Highview each showing as two parks. The park filter on `caravans.html` lists `location`, which was the advert's own
   wording. `tidy_park_names.py` now sets it to the parks-list name: 6,343 listings renamed, filter 1,257 -> **813** entries. Parks sharing a name keep
