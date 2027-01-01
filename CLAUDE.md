@@ -607,7 +607,7 @@ October 2026 analysis (`data.json`, parks matched by canonical_park / postcode /
   linked. The St Hermans and Surf Bay lists that are makers' own documents were copied page by page as pictures from the browser (the cloud
   environment can't download them), so their text can't be searched. Surf Bay's two ABI sheets with no ABI branding (2023, and later 2027) are ours.
 - Owner's originals now replace ours for ABI 2024, Europa 2025 and Victory 2024 (his first 2024 list; prices rose later that year), and add
-  Carnaby 2024 and Delta 2024. Willerby 2023 (31 Dec 2026): the owner's print of an archived copy of Willerby's price page, effective 3 October 2022. Still missing: Europa and Regal 2024, Delta and Regal 2025, Carnaby 2027.
+  Carnaby 2024 and Delta 2024. Willerby 2023 (31 Dec 2026): the owner's print of an archived copy of Willerby's price page, effective 3 October 2022. Swift 2022 (1 Jan 2027): page pictures from the owner's prints of a dealer's copy, effective 1 September 2021. Still missing: Europa and Regal 2024, Delta and Regal 2025, Carnaby 2027.
 - Swift 2026 and 2027 lists came from Surf Bay Leisure, not Swift, which the owner believes no longer releases RRPs: keep the owner's note on them
   ("Suggested recommended retail prices, not published by Swift") and their `kind`: `suggested` (tag "Suggested prices").
 - **Trade prices must never go on the site or in this repo** (the Carnaby 2026 and 2027 trade sheets the owner has are trade, not RRP).
